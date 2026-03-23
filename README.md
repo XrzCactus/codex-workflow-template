@@ -15,7 +15,7 @@
 
 ## 目录概览
 
-- `docs/`：原则、架构、接入、维护、隐私边界、任务模板、计划模板、plan 分层、review 清单、分流决策表、skills 说明
+- `docs/`：原则、架构、接入、维护、隐私边界、任务模板、计划模板、plan 分层、review 清单、分流决策表、skills 说明、第三方能力接入规则
 - `templates/`：全局模板、项目模板、记忆骨架、知识骨架、忽略规则
 - `skills/`：repo-managed skills，本仓库当前包含首个 `read-pdf` skill
 - `examples/demo-project/`：一个脱敏示例项目
@@ -31,7 +31,8 @@
 6. [docs/plan-template.md](docs/plan-template.md)
 7. [docs/review-checklist.md](docs/review-checklist.md)
 8. [docs/skills.md](docs/skills.md)
-9. [docs/onboarding.md](docs/onboarding.md)
+9. [docs/third-party-intake.md](docs/third-party-intake.md)
+10. [docs/onboarding.md](docs/onboarding.md)
 
 ## 当前默认约定
 

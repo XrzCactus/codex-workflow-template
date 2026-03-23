@@ -8,6 +8,7 @@
 - 真正使用时，再安装到本机 `~/.codex/skills/`
 - 当前仓库不自动安装 skill
 - 当前仓库也不要求在本机和模板仓里长期维护双份副本
+- 对第三方来源的 skill，建议先登记到全局候选清单，再决定是否试装
 
 ## 路径约定
 
@@ -41,3 +42,9 @@
 3. 如果 skill 带 `agents/openai.yaml`，一起保留
 4. 进入项目时，按项目规则决定是否调用 skill
 
+## 第三方来源
+
+如果你希望从上游目录型仓库中挑选 skill 或 subagent，建议先查看：
+
+- [third-party-intake.md](third-party-intake.md)
+- `templates/global/THIRD_PARTY_CATALOG.md`

@@ -36,6 +36,7 @@
 1. 复制 `templates/global/AGENTS.md` 到 `~/.codex/AGENTS.md`
 2. 参考 `templates/global/config.toml` 整理全局配置
 3. 在 `~/.codex/local/` 保存个人 provider、机器差异、私有说明
+4. 如需维护第三方能力候选清单，可复制 `templates/global/THIRD_PARTY_CATALOG.md` 到 `~/.codex/THIRD_PARTY_CATALOG.md`
 
 ## Skills 接入
 

@@ -7,6 +7,7 @@
 - 如果当前目录存在项目级 `AGENTS.md`，先遵循项目规则
 - 项目若定义了 `.codex/WORKSPACE_RULES.md`，应继续读取
 - 当前机器默认使用 `~/.codex`，除非项目明确要求使用其他路径约定
+- 如果你正在寻找可复用的第三方 skill 或 subagent，先查看 `~/.codex/THIRD_PARTY_CATALOG.md`
 
 ## 记忆与知识
 
