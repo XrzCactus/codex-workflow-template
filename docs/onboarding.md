@@ -22,12 +22,14 @@
 3. 在项目的 `docs/` 中复制以下模板文档：
    - [task-template.md](task-template.md)
    - [plan-template.md](plan-template.md)
+   - [plan-hierarchy.md](plan-hierarchy.md)
    - [review-checklist.md](review-checklist.md)
 4. 在本机创建项目级 `.codex/local/`
 5. 根据项目实际情况修改项目根 `AGENTS.md`
 6. 根据项目实际情况修改 `.codex/WORKSPACE_RULES.md`
 7. 保留 `.codex-memory/` 骨架，但不要把真实当前状态写进版本库
 8. 开始把稳定知识整理到 `docs/knowledge/`
+9. 如果项目已经有中长期推进需要，创建 `docs/plans/` 并建立至少一份项目总 plan
 
 ## 全局层接入
 
@@ -58,7 +60,7 @@
 3. `.codex/WORKSPACE_RULES.md`
 4. `docs/task-template.md`
 5. `docs/plan-template.md`
-6. `docs/review-checklist.md`
-7. `docs/knowledge/index.md`
-8. `.codex-memory/README.md`
-
+6. `docs/plan-hierarchy.md`
+7. `docs/review-checklist.md`
+8. `docs/knowledge/index.md`
+9. `.codex-memory/README.md`

@@ -24,12 +24,16 @@
 
 对应模板见 [plan-template.md](plan-template.md)。
 
+如果要判断不同层级的 plan 该放在哪里，继续看 [plan-hierarchy.md](plan-hierarchy.md)。
+
 ## 规则沉淀
 
 - 反复出现的长期规则，应进入 `AGENTS.md` 或 `.codex/WORKSPACE_RULES.md`
 - 只在当前任务有用的信息，应留在 `.codex-memory`
 - 已经稳定、未来还会查的知识，应升级到 `docs/knowledge/`
 - 反复出现的稳定工作流，应先文档化，再考虑做成 skill
+
+如果不确定该分流到哪里，先看 [routing-decision-table.md](routing-decision-table.md)。
 
 ## 文档职责
 
@@ -57,4 +61,3 @@
 - 如果一次提交包含 PDF、`.doc` 或 `.docx` 文件，应先征求用户意见
 - 未经用户明确同意，不自动提交这类文档
 - `.ppt`、`.pptx` 默认不提交
-

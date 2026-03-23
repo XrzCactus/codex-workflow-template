@@ -15,7 +15,7 @@
 
 ## 目录概览
 
-- `docs/`：原则、架构、接入、维护、隐私边界、任务模板、计划模板、review 清单、skills 说明
+- `docs/`：原则、架构、接入、维护、隐私边界、任务模板、计划模板、plan 分层、review 清单、分流决策表、skills 说明
 - `templates/`：全局模板、项目模板、记忆骨架、知识骨架、忽略规则
 - `skills/`：repo-managed skills，本仓库当前包含首个 `read-pdf` skill
 - `examples/demo-project/`：一个脱敏示例项目
@@ -25,11 +25,13 @@
 
 1. [docs/architecture.md](docs/architecture.md)
 2. [docs/principles.md](docs/principles.md)
-3. [docs/task-template.md](docs/task-template.md)
-4. [docs/plan-template.md](docs/plan-template.md)
-5. [docs/review-checklist.md](docs/review-checklist.md)
-6. [docs/skills.md](docs/skills.md)
-7. [docs/onboarding.md](docs/onboarding.md)
+3. [docs/routing-decision-table.md](docs/routing-decision-table.md)
+4. [docs/plan-hierarchy.md](docs/plan-hierarchy.md)
+5. [docs/task-template.md](docs/task-template.md)
+6. [docs/plan-template.md](docs/plan-template.md)
+7. [docs/review-checklist.md](docs/review-checklist.md)
+8. [docs/skills.md](docs/skills.md)
+9. [docs/onboarding.md](docs/onboarding.md)
 
 ## 当前默认约定
 
@@ -52,4 +54,3 @@
 - 不默认公开真实项目记忆
 - 不把 skill 自动安装到本机
 - 不要求第一次接入就完成深度知识建模
-
