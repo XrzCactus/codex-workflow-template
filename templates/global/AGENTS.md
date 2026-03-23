@@ -19,3 +19,6 @@
 - 真实 provider、端点、密钥和机器差异放在 `~/.codex/local/`
 - 不要把这些信息原样复制到可提交仓库
 
+## Commit Safety
+
+- 如果一次提交包含 PDF、`.doc` 或 `.docx` 文件，提交前必须先征求用户意见
