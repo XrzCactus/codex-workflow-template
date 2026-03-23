@@ -22,3 +22,4 @@
 ## Commit Safety
 
 - 如果一次提交包含 PDF、`.doc` 或 `.docx` 文件，提交前必须先征求用户意见
+- 不要自动提交 `.ppt` 或 `.pptx` 文件
