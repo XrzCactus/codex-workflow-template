@@ -1,0 +1,28 @@
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Local project overrides
+.codex/local/*
+!.codex/local/README.md
+
+# Commit only the working-memory skeleton
+.codex-memory/*
+!.codex-memory/README.md
+!.codex-memory/spec/
+!.codex-memory/tasks/
+!.codex-memory/archive/
+
+.codex-memory/spec/*
+!.codex-memory/spec/index.md
+
+.codex-memory/tasks/*
+!.codex-memory/tasks/index.md
+
+.codex-memory/archive/*
+!.codex-memory/archive/README.md
+
+# Temporary files
+*.log
+*.tmp
+

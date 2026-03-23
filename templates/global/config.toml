@@ -1,0 +1,19 @@
+# Safe starter template for ~/.codex/config.toml
+# Copy locally, then adjust based on your machine and provider setup.
+
+model = "gpt-5.4"
+model_reasoning_effort = "medium"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+disable_response_storage = true
+file_opener = "vscode"
+
+[history]
+persistence = "save-all"
+
+[sandbox_workspace_write]
+network_access = true
+
+# Sensitive provider configuration belongs in ~/.codex/local/
+# Example MCP servers can be declared here if they are safe to share.
+

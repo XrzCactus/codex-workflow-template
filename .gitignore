@@ -1,0 +1,47 @@
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Local scratch
+*.log
+*.tmp
+
+# Keep local overrides private when using the template repo itself
+.codex/local/*
+!.codex/local/README.md
+
+# Keep committed skeleton only for working-memory examples
+.codex-memory/*
+!.codex-memory/README.md
+!.codex-memory/spec/
+!.codex-memory/tasks/
+!.codex-memory/archive/
+
+.codex-memory/spec/*
+!.codex-memory/spec/index.md
+
+.codex-memory/tasks/*
+!.codex-memory/tasks/index.md
+
+.codex-memory/archive/*
+!.codex-memory/archive/README.md
+
+# Apply the same policy to bundled examples
+examples/**/.codex/local/*
+!examples/**/.codex/local/README.md
+
+examples/**/.codex-memory/*
+!examples/**/.codex-memory/README.md
+!examples/**/.codex-memory/spec/
+!examples/**/.codex-memory/tasks/
+!examples/**/.codex-memory/archive/
+
+examples/**/.codex-memory/spec/*
+!examples/**/.codex-memory/spec/index.md
+
+examples/**/.codex-memory/tasks/*
+!examples/**/.codex-memory/tasks/index.md
+
+examples/**/.codex-memory/archive/*
+!examples/**/.codex-memory/archive/README.md
+

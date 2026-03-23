@@ -1,0 +1,9 @@
+[mcp_servers.notion]
+url = "https://mcp.notion.com/mcp"
+
+# Project-specific operating constraints are documented in:
+# .codex/WORKSPACE_RULES.md
+#
+# Keep personal provider choices, secrets, and machine-specific overrides
+# outside the committed project template.
+
