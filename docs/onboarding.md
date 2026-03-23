@@ -11,22 +11,37 @@
 - 本机私有配置放哪里
 - 当前工作记忆放哪里
 - 长期知识沉淀放哪里
+- 新任务如何描述
+- 复杂任务何时先写计划
+- 任务收口前如何做 review
 
-## 步骤
+## 项目层接入步骤
 
 1. 在项目根目录复制 `templates/project/` 中的文件与目录结构
 2. 把 `templates/project/.gitignore` 合并到项目根 `.gitignore`
-3. 在本机创建项目级 `.codex/local/`
-4. 根据项目实际情况修改项目根 `AGENTS.md`
-5. 根据项目实际情况修改 `.codex/WORKSPACE_RULES.md`
-6. 保留 `.codex-memory/` 骨架，但不要把真实当前状态写进版本库
-7. 开始把稳定知识整理到 `docs/knowledge/`
+3. 在项目的 `docs/` 中复制以下模板文档：
+   - [task-template.md](task-template.md)
+   - [plan-template.md](plan-template.md)
+   - [review-checklist.md](review-checklist.md)
+4. 在本机创建项目级 `.codex/local/`
+5. 根据项目实际情况修改项目根 `AGENTS.md`
+6. 根据项目实际情况修改 `.codex/WORKSPACE_RULES.md`
+7. 保留 `.codex-memory/` 骨架，但不要把真实当前状态写进版本库
+8. 开始把稳定知识整理到 `docs/knowledge/`
 
 ## 全局层接入
 
 1. 复制 `templates/global/AGENTS.md` 到 `~/.codex/AGENTS.md`
 2. 参考 `templates/global/config.toml` 整理全局配置
 3. 在 `~/.codex/local/` 保存个人 provider、机器差异、私有说明
+
+## Skills 接入
+
+1. skills 作为仓库资产保存在 `skills/`
+2. 真正使用时，将目标 skill 目录复制到 `~/.codex/skills/`
+3. 当前环境默认使用 `~/.codex/skills`
+4. 如果参考官方文档，也可以把这理解为与你环境兼容的 `.agents/skills` 对应层
+5. 本轮不自动安装 skill，也不在本机和仓库两边长期维护双份副本
 
 ## 私有边界
 
@@ -41,6 +56,9 @@
 1. 全局 `AGENTS.md`
 2. 项目根 `AGENTS.md`
 3. `.codex/WORKSPACE_RULES.md`
-4. `docs/knowledge/index.md`
-5. `.codex-memory/README.md`
+4. `docs/task-template.md`
+5. `docs/plan-template.md`
+6. `docs/review-checklist.md`
+7. `docs/knowledge/index.md`
+8. `.codex-memory/README.md`
 

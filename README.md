@@ -15,10 +15,21 @@
 
 ## 目录概览
 
-- `docs/`：原则、架构、接入、维护、隐私边界
+- `docs/`：原则、架构、接入、维护、隐私边界、任务模板、计划模板、review 清单、skills 说明
 - `templates/`：全局模板、项目模板、记忆骨架、知识骨架、忽略规则
+- `skills/`：repo-managed skills，本仓库当前包含首个 `read-pdf` skill
 - `examples/demo-project/`：一个脱敏示例项目
 - `AGENTS.md`：维护这个模板仓本身的规则
+
+## 推荐阅读顺序
+
+1. [docs/architecture.md](docs/architecture.md)
+2. [docs/principles.md](docs/principles.md)
+3. [docs/task-template.md](docs/task-template.md)
+4. [docs/plan-template.md](docs/plan-template.md)
+5. [docs/review-checklist.md](docs/review-checklist.md)
+6. [docs/skills.md](docs/skills.md)
+7. [docs/onboarding.md](docs/onboarding.md)
 
 ## 当前默认约定
 
@@ -26,17 +37,19 @@
 - 官方文档有时会提到 `~/.agents` 或 `.agents/skills`
 - 本仓库会说明两种路径，但模板与示例默认兼容当前 `.codex` 现实
 
-## 使用顺序
+## 当前工作流主线
 
-1. 先阅读 `docs/architecture.md`
-2. 再按 `docs/onboarding.md` 接入一个新项目
-3. 根据 `docs/privacy.md` 设置公开边界
-4. 按 `docs/maintenance.md` 维护规则与模板
+1. 用任务模板说清 `Goal / Context / Constraints / Done when / Artifacts`
+2. 遇到复杂任务时，先写计划，再执行
+3. 在项目中把当前状态写入 `.codex-memory/`
+4. 把稳定结论升级到 `docs/knowledge/`
+5. 任务收口前，按对应 review 清单检查
+6. 对反复出现的稳定流程，再提升为 skill
 
 ## 首版非目标
 
 - 不做自动化
 - 不默认公开真实项目记忆
-- 不内置自定义 skills 成品
+- 不把 skill 自动安装到本机
 - 不要求第一次接入就完成深度知识建模
 

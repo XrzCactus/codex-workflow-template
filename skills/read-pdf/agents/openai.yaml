@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read PDF"
+  short_description: "Read and extract traceable insights from PDFs."
+  default_prompt: "Use $read-pdf to read a PDF, extract structured findings, and preserve source traceability."

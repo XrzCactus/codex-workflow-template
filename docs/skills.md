@@ -1,0 +1,43 @@
+# Skills Guide
+
+本仓库把 skill 视为“已经稳定、值得复用的流程封装”。
+
+## 当前策略
+
+- skill 作为仓库资产，保存在 `skills/`
+- 真正使用时，再安装到本机 `~/.codex/skills/`
+- 当前仓库不自动安装 skill
+- 当前仓库也不要求在本机和模板仓里长期维护双份副本
+
+## 路径约定
+
+- 当前环境默认路径：`~/.codex/skills`
+- 官方文档有时会提到：`~/.agents/skills`
+- 在这套 workflow 中，以 `~/.codex/skills` 为实际落地路径
+
+## 何时把流程升级为 skill
+
+- 你反复给出同一类 prompt
+- 你反复修正同一类工作流
+- 这套流程已经足够稳定，不想每次从头解释
+
+## 当前首个 skill
+
+- `skills/read-pdf/`
+
+这个 skill 只负责通用 PDF 阅读流程：
+
+- 快速摘要
+- 定向提取
+- 比较两份 PDF
+- 从 PDF 提炼术语、接口和稳定结论
+
+项目级范围限制、目录边界、来源要求，仍然优先服从项目自己的 `AGENTS.md` 和 `.codex/WORKSPACE_RULES.md`。
+
+## 安装建议
+
+1. 复制 skill 目录到 `~/.codex/skills/`
+2. 确认该目录下存在 `SKILL.md`
+3. 如果 skill 带 `agents/openai.yaml`，一起保留
+4. 进入项目时，按项目规则决定是否调用 skill
+
