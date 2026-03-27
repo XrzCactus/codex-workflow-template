@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion MCP Connect"
+  short_description: "Connect, recover, and verify Notion MCP."
+  default_prompt: "Use $notion-mcp-connect to connect this workspace to Notion, recover OAuth if needed, and verify access."

@@ -17,3 +17,9 @@ network_access = true
 # Sensitive provider configuration belongs in ~/.codex/local/
 # Example MCP servers can be declared here if they are safe to share.
 
+# Hosted Notion MCP is safe to declare in shared templates because it uses OAuth.
+# After first setup, run: codex mcp login notion
+# Do not add a manual bearer token for this hosted server.
+[mcp_servers.notion]
+url = "https://mcp.notion.com/mcp"
+enabled = true

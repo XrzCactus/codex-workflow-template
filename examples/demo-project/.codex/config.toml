@@ -1,6 +1,6 @@
 [mcp_servers.notion]
 url = "https://mcp.notion.com/mcp"
+enabled = true
 
 # Demo rule source:
 # .codex/WORKSPACE_RULES.md
-
