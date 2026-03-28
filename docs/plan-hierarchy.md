@@ -69,6 +69,29 @@ docs/
     extract-pdf-knowledge.md
 ```
 
+如果某个 initiative 已经明显进入“多阶段、可复盘、需要阶段清单独立”的状态，可进一步在 `docs/plans/` 下为它建立分层计划目录：
+
+```text
+docs/
+  plans/
+    <initiative>/
+      plan.md
+      01_阶段名/
+        plan.md
+        todo.md
+      02_阶段名/
+        plan.md
+        todo.md
+```
+
+这种结构下：
+
+- `<initiative>/plan.md` 负责 L1 总体阶段计划
+- 每个阶段目录的 `plan.md` 负责 L2 阶段计划
+- 每个阶段目录的 `todo.md` 负责 L3 执行清单
+
+如果需要这种工作流，优先使用 `skills/layered-project-planning/`，而不是临时发明第二套目录规则。
+
 ## 和其他文档的关系
 
 - [task-template.md](task-template.md)：定义任务输入

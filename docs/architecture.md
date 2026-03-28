@@ -9,12 +9,15 @@
 职责：
 
 - 保存个人长期默认规则
+- 保存跨项目复用的 `agents` / `subagents`
 - 保存机器级 `config.toml`
+- 保存跨项目可复用、且不含私密凭证的 MCP 入口配置
 - 保存不会进入项目仓库的本机私有覆盖
 
 推荐文件：
 
 - `~/.codex/AGENTS.md`
+- `~/.codex/agents/`
 - `~/.codex/config.toml`
 - `~/.codex/local/`
 
@@ -22,6 +25,7 @@
 
 - 官方文档有时会使用 `~/.agents` 的说法
 - 当前模板默认兼容本机已经在使用的 `~/.codex`
+- 像 hosted Notion MCP 这类基于 OAuth 的安全入口，可以放在 `~/.codex/config.toml`
 
 ## 2. 项目层
 
@@ -32,12 +36,16 @@
 - 定义项目入口规则
 - 定义项目级 `.codex` 配置与工作区规则
 - 明确该项目的知识沉淀路径与工作记忆路径
+- 保存只对当前项目接入方式有意义的恢复说明或集成约定
+- 可选：维护只适用于当前项目的 `.codex/agents/`
 
 推荐文件：
 
 - `AGENTS.md`
 - `.codex/config.toml`
 - `.codex/WORKSPACE_RULES.md`
+- `.codex/NOTION_MCP_RECOVERY.md`
+- `.codex/agents/`
 - `.codex/local/`
 
 ## 3. 工作记忆层
@@ -71,6 +79,6 @@ Git 策略：
 1. 先读全局 `AGENTS.md`
 2. 再读项目 `AGENTS.md`
 3. 根据项目入口读 `.codex/WORKSPACE_RULES.md`
-4. 当前工作状态写入本地 `.codex-memory`
-5. 稳定结论再升级到 `docs/knowledge/`
-
+4. 如果存在自定义 `agents` / `subagents`，默认继承所在层级的入口规则
+5. 当前工作状态写入本地 `.codex-memory`
+6. 稳定结论再升级到 `docs/knowledge/`

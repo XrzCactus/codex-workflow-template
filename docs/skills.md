@@ -22,16 +22,32 @@
 - 你反复修正同一类工作流
 - 这套流程已经足够稳定，不想每次从头解释
 
-## 当前首个 skill
+## 当前 skills
 
 - `skills/read-pdf/`
+- `skills/layered-project-planning/`
+- `skills/notion-mcp-connect/`
 
-这个 skill 只负责通用 PDF 阅读流程：
+`notion-mcp-connect` handles the reusable Notion MCP workflow:
+- configure the hosted Notion MCP
+- recover OAuth with `codex mcp login notion`
+- verify real workspace access instead of only checking `enabled = true`
+- sync the stable flow into global and project templates
+
+`read-pdf` 只负责通用 PDF 阅读流程：
 
 - 快速摘要
 - 定向提取
 - 比较两份 PDF
 - 从 PDF 提炼术语、接口和稳定结论
+
+`layered-project-planning` 负责复杂、长周期、多阶段项目的分层计划工作流：
+
+- 判断何时该从单文件 plan 升级为分层计划
+- 建立 L1 总计划、L2 阶段计划、L3 阶段 todo 的结构
+- 约束当前阶段与后续阶段的书写粒度
+- 保留阶段执行快照，支持阶段复盘
+- 与 Notion、知识库、工作文档等外部系统协同，但不在本地复制整份正文
 
 项目级范围限制、目录边界、来源要求，仍然优先服从项目自己的 `AGENTS.md` 和 `.codex/WORKSPACE_RULES.md`。
 

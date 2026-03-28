@@ -15,9 +15,10 @@
 
 ## 目录概览
 
-- `docs/`：原则、架构、接入、维护、隐私边界、任务模板、计划模板、plan 分层、review 清单、分流决策表、skills 说明、第三方能力接入规则
-- `templates/`：全局模板、项目模板、记忆骨架、知识骨架、忽略规则
-- `skills/`：repo-managed skills，本仓库当前包含首个 `read-pdf` skill
+- `docs/`：原则、架构、接入、维护、隐私边界、任务模板、计划模板、plan 分层、review 清单、分流决策表、规则升级模板、skills 说明、第三方能力接入规则
+- `templates/`：全局模板、项目模板、全局 `agents` 目录说明、记忆骨架、知识骨架、忽略规则
+- `.codex/`：本仓维护自身 workflow 时使用的 `agents/` 与 `skills/` 说明
+- `skills/`：repo-managed skills，本仓库当前包含 `read-pdf`、`layered-project-planning` 与 `notion-mcp-connect`
 - `examples/demo-project/`：一个脱敏示例项目
 - `AGENTS.md`：维护这个模板仓本身的规则
 
@@ -30,9 +31,11 @@
 5. [docs/task-template.md](docs/task-template.md)
 6. [docs/plan-template.md](docs/plan-template.md)
 7. [docs/review-checklist.md](docs/review-checklist.md)
-8. [docs/skills.md](docs/skills.md)
-9. [docs/third-party-intake.md](docs/third-party-intake.md)
-10. [docs/onboarding.md](docs/onboarding.md)
+8. [docs/rule-promotion-template.md](docs/rule-promotion-template.md)
+9. [docs/skills.md](docs/skills.md)
+10. [docs/notion-mcp.md](docs/notion-mcp.md)
+11. [docs/third-party-intake.md](docs/third-party-intake.md)
+12. [docs/onboarding.md](docs/onboarding.md)
 
 ## 当前默认约定
 
@@ -43,11 +46,12 @@
 ## 当前工作流主线
 
 1. 用任务模板说清 `Goal / Context / Constraints / Done when / Artifacts`
-2. 遇到复杂任务时，先写计划，再执行
-3. 在项目中把当前状态写入 `.codex-memory/`
-4. 把稳定结论升级到 `docs/knowledge/`
-5. 任务收口前，按对应 review 清单检查
-6. 对反复出现的稳定流程，再提升为 skill
+2. 默认用第一性原理校准目标、动机、路径与成本；若目标或路径明显有问题，先暂停讨论
+3. 遇到复杂任务时，先写计划，再执行
+4. 在项目中把当前状态写入 `.codex-memory/`
+5. 把稳定结论升级到 `docs/knowledge/`
+6. 任务收口前，按对应 review 清单检查
+7. 对反复出现的稳定流程，再提升为 skill
 
 ## 首版非目标
 
