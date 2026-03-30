@@ -25,6 +25,7 @@
 ## 当前 skills
 
 - `skills/read-pdf/`
+- `skills/pdf-literature-analysis/`
 - `skills/layered-project-planning/`
 - `skills/notion-mcp-connect/`
 
@@ -40,6 +41,14 @@
 - 定向提取
 - 比较两份 PDF
 - 从 PDF 提炼术语、接口和稳定结论
+
+`pdf-literature-analysis` 负责学术论文级别的 PDF 精读与分析卡沉淀：
+
+- 生成单篇论文的结构化 markdown 分析卡
+- 提炼关键观点、方法、结果和结论，并在每条下方附原文摘录与页码
+- 对论文全部参考文献做角色分类
+- 把论文分析结果沉淀为可复用的综述写作材料
+- 不替代 `read-pdf`，而是用于更严格、更可追溯的文献分析工作
 
 `layered-project-planning` 负责复杂、长周期、多阶段项目的分层计划工作流：
 
