@@ -2,17 +2,35 @@
 # Copy locally, then adjust based on your machine and provider setup.
 
 model = "gpt-5.4"
-model_reasoning_effort = "medium"
+model_reasoning_effort = "high"
 approval_policy = "on-request"
 sandbox_mode = "workspace-write"
 disable_response_storage = true
 file_opener = "vscode"
+profile = "review"
+web_search = "cached"
+personality = "pragmatic"
 
 [history]
 persistence = "save-all"
 
 [sandbox_workspace_write]
 network_access = true
+
+# Safe reusable profiles. Keep provider config, machine acknowledgements,
+# experimental feature flags, and local overrides outside the shared template.
+[profiles.auto-max]
+approval_policy = "on-request"
+sandbox_mode = "danger-full-access"
+model = "gpt-5.4"
+model_reasoning_effort = "high"
+
+[profiles.auto-max.windows]
+sandbox = "elevated"
+
+[profiles.review]
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
 
 # Sensitive provider configuration belongs in ~/.codex/local/
 # Example MCP servers can be declared here if they are safe to share.

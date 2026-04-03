@@ -1,11 +1,10 @@
 # Codex Workflow Template
 
 这个仓库用于沉淀一套可复用的 Codex 个人工作流模板。
-
 它吸收两类实践：
 
-- OpenAI 官方建议的 `AGENTS.md`、`config.toml`、skills 与项目分层方法
-- `codex-memory-lite` 的结构化记忆思路，但将真实工作记忆与长期知识沉淀拆开
+- OpenAI 官方建议的 `AGENTS.md`、`config.toml`、`skills`、`plugins` 与项目分层方法
+- 本机当前已经验证过的 `.codex` 工作流约定，包括 memory / knowledge / 第三方能力索引方式
 
 ## 仓库目标
 
@@ -15,12 +14,12 @@
 
 ## 目录概览
 
-- `docs/`：原则、架构、接入、维护、隐私边界、任务模板、计划模板、plan 分层、review 清单、分流决策表、规则升级模板、skills 说明、第三方能力接入规则
-- `templates/`：全局模板、项目模板、全局 `agents` 目录说明、记忆骨架、知识骨架、忽略规则
-- `.codex/`：本仓维护自身 workflow 时使用的 `agents/` 与 `skills/` 说明
-- `skills/`：repo-managed skills，本仓库当前包含 `read-pdf`、`layered-project-planning` 与 `notion-mcp-connect`
+- `docs/`：原则、架构、接入、维护、隐私边界、任务模板、计划模板、plan 分层、review 清单、规则升级模板、skills 说明、第三方能力接入规则
+- `templates/`：全局模板、项目模板、全局 `agents` 目录说明、`catalog/openai/` 能力索引、记忆骨架、知识骨架、忽略规则
+- `.codex/`：本仓维护自身 workflow 时使用的配置
+- `skills/`：repo-managed skills，当前仓库包含 `read-pdf`、`pdf-literature-analysis`、`layered-project-planning`、`notion-mcp-connect`
 - `examples/demo-project/`：一个脱敏示例项目
-- `AGENTS.md`：维护这个模板仓本身的规则
+- `AGENTS.md`：维护这个模板仓库本身的规则
 
 ## 推荐阅读顺序
 
@@ -45,17 +44,18 @@
 
 ## 当前工作流主线
 
-1. 用任务模板说清 `Goal / Context / Constraints / Done when / Artifacts`
+1. 用任务模板说明 `Goal / Context / Constraints / Done when / Artifacts`
 2. 默认用第一性原理校准目标、动机、路径与成本；若目标或路径明显有问题，先暂停讨论
 3. 遇到复杂任务时，先写计划，再执行
 4. 在项目中把当前状态写入 `.codex-memory/`
 5. 把稳定结论升级到 `docs/knowledge/`
 6. 任务收口前，按对应 review 清单检查
 7. 对反复出现的稳定流程，再提升为 skill
+8. 对“可能已有现成能力”的任务，先查 `templates/global/THIRD_PARTY_CATALOG.md` 与 `templates/global/catalog/openai/`
 
 ## 首版非目标
 
-- 不做自动化
+- 不做自动化提交
 - 不默认公开真实项目记忆
-- 不把 skill 自动安装到本机
+- 不把 skill 或 plugin 自动安装到本机
 - 不要求第一次接入就完成深度知识建模
