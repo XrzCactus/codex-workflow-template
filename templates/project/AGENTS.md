@@ -43,6 +43,7 @@
 
 ## 版本控制边界
 
+- 任何删除文件或目录、覆盖性移动、批量清理、`Remove-Item`、`git reset`、`git restore`、`git checkout --` 等破坏性操作，必须先征求用户明确许可
 - `.codex/local/` 为项目私有覆盖目录
 - `.codex-memory/` 只提交骨架与索引
 - 真实当前状态、活跃任务正文、归档正文默认不提交

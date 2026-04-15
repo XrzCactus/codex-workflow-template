@@ -20,6 +20,7 @@
 
 ## 内容边界
 
+- 任何删除文件或目录、覆盖性移动、批量清理、`Remove-Item`、`git reset`、`git restore`、`git checkout --` 等破坏性操作，必须先征求用户明确许可
 - 稳定工作法进入 `docs/` 或 `templates/`
 - 真实项目经验应先抽象，再进入模板
 - 本仓库中的 `.codex-memory` 只保留骨架或示例索引，不承载真实当前状态

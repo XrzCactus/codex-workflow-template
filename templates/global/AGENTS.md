@@ -73,6 +73,7 @@
 
 ## Commit Safety
 
+- 任何删除文件或目录、覆盖性移动、批量清理、`Remove-Item`、`git reset`、`git restore`、`git checkout --` 等破坏性操作，必须先征求用户明确许可
 - 如果一次提交包含 PDF、`.doc` 或 `.docx` 文件，提交前必须先征求用户意见
 - 未经用户明确同意，不要自动提交这类文档文件
 - 不要自动提交 `.ppt` 或 `.pptx` 文件
