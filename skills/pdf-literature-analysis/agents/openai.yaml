@@ -1,4 +1,1 @@
-interface:
-  display_name: "PDF Literature Analysis"
-  short_description: "Analyze academic PDFs into traceable literature cards."
-  default_prompt: "Use $pdf-literature-analysis to analyze an academic PDF, extract evidence-backed findings, and write a reusable literature-analysis markdown card."
+aW50ZXJmYWNlOgogIGRpc3BsYXlfbmFtZTogIlBERiBMaXRlcmF0dXJlIEFuYWx5c2lzIgogIHNob3J0X2Rlc2NyaXB0aW9uOiAiQ3JlYXRlIHRyYWNlYWJsZSwgbWF0cml4LXJlYWR5IGxpdGVyYXR1cmUgY2FyZHMuIgogIGRlZmF1bHRfcHJvbXB0OiAiVXNlICRwZGYtbGl0ZXJhdHVyZS1hbmFseXNpcyB0byBhbmFseXplIGFuIGFjYWRlbWljIFBERiBpbnRvIGFuIGV2aWRlbmNlLWJhY2tlZCwgbWV0aG9kLW1hdHJpeC1yZWFkeSBsaXRlcmF0dXJlIGNhcmQuIgo=
