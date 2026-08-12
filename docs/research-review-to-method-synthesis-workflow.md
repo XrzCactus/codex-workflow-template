@@ -1,1 +1,109 @@
-IyDnoJTnqbbnu7zov7DliLDmlrnms5XmlrnmoYjlvZLnurPlt6XkvZzmtYEKCui/meWll+W3peS9nOa1geeUqOS6juaKiuKAnOi1hOaWmeajgOe0ouOAgeWNleevh+WIhuaekOOAgei3qOaWh+eMruavlOi+g+OAgee7vOi/sOWGmeS9nOOAgemhueebruaWueazleW9kue6s+KAnee7hOe7h+aIkOWPr+mHjeWkjeOAgeWPr+WbnumAgOOAgeWPr+WuoeafpeeahOeglOeptua1geeoi+OAggoK5a6D6YCC55So5LqO56CU56m2546w54q257u86L+w44CB5oqA5pyv6Lev57q/6LCD56CU44CB5qih5Z6L5pa55rOV5q+U6L6D77yM5Lul5Y+K5Zyo57u86L+w5Z+656GA5LiK5b2i5oiQ6aG555uu5bu65qih5pa55rOV5oql5ZGK44CC5a6D5LiN5oqK4oCc57u86L+w4oCd5ZKM4oCc6aG555uu5pa55qGI4oCd5re35oiQ5ZCM5LiA56eN5paH5qGj44CCCgrnq6/liLDnq6/miafooYzml7bkvJjlhYjosIPnlKggYHJlc2VhcmNoLWNvcnB1cy1waXBlbGluZWDvvJvmnKzmlofkv53nlZnpmLbmrrXogYzotKPlkozpobnnm67lrp7kvovljJbnu5PmnoTvvIzljp/lrZDku7vliqHnu6fnu63nlLHlr7nlupTkuJPnlKggc2tpbGwg5a6M5oiQ44CCCgojIyDlm5vlsYLogYzotKMKCnwg5bGC57qnIHwg6IGM6LSjIHwg5YW45Z6L6L295L2TIHwKfCAtLS0gfCAtLS0gfCAtLS0gfAp8IFdvcmtmbG93IHwg6KeE5a6a6Zi25q616aG65bqP44CB5o6l5Y+j44CB5Zue6YCA5ZKM6LSo6YeP6ZeoIHwg5pys5paHIHwKfCBQbGFuIHwg5bCG5bel5L2c5rWB5a6e5L6L5YyW5Li65p+Q5Liq6K++6aKY55qE6L+b5bqm57O757ufIHwgTDEg5oC76K6h5YiS44CBTDIg6Zi25q616K6h5YiS44CBTDMgdG9kbyB8CnwgU2tpbGwgfCDlrozmiJDkuIDkuKrovrnnlYzmuIXmmbDnmoTorqTnn6Xku7vliqEgfCBgc2tpbGxzL2Ag5LiL55qE5LiT55SoIHNraWxsIHwKfCBUZW1wbGF0ZSB8IOinhOWumumYtuauteS6p+eJqeeahOaVsOaNrue7k+aehCB8IHNraWxsIOeahCBgcmVmZXJlbmNlcy9gIOaIlumhueebruaooeadvyB8CgrmqKHmnb/mnKzouqvkuI3mmK8gc2tpbGzjgILkvovlpoLvvIzmlofnjK7liIbmnpDljaHmqKHmnb/lsZ7kuo4gYHBkZi1saXRlcmF0dXJlLWFuYWx5c2lzYCDnmoTotYTmupDvvJvor6Ugc2tpbGwg5om/5ouF4oCc6ZiF6K+75YWo5paH5bm25b2i5oiQ6K+B5o2u5Y2h4oCd6L+Z5LiA5a6M5pW05Lu75Yqh44CCCgojIyDmlofmoaPnsbvlnovpl7jpl6gKCuW8gOWni+WJjeW/hemhu+ehruiupOW9k+WJjeebruagh+aYr+WTquS4gOenjeaWh+aho++8mgoKLSBg56CU56m2546w54q257u86L+wYO+8muWFiOivtOaYjumihuWfn+mXrumimOOAgeS7o+ihqOaAp+eglOeptuOAgeaWueazleavlOi+g+OAgeivgeaNruWxgOmZkO+8jOWGjeiuqOiuuumhueebrumAgumFjeOAggotIGDmlrnms5XmlrnmoYjlvZLnurPmiqXlkYpg77ya5Lul5bey5a6M5oiQ55qE57u86L+w5ZKM5pa55rOV55+p6Zi15Li65L6d5o2u77yM5o+Q5Ye66aG555uu5qih5Z6L44CB5o6l5Y+j44CB5Y+C5pWw5ZKM6aqM6K+B6Lev57q/44CCCi0gYOWunuaWveiuoeWIkmDvvJror7TmmI7ku7vliqHjgIHkvp3otZbjgIHph4znqIvnopHlkozpqozmlLbmnaHku7bvvIzkuI3mm7/ku6PnoJTnqbbor4Hmja7jgIIKLSBg5rGH5oql5p2Q5paZYO+8muWOi+e8qeW3suacieaIkOaenO+8jOS4jeS9nOS4uueglOeptuS6i+WunueahOWUr+S4gOadpea6kOOAggoK56CU56m2546w54q257u86L+w5Lit5LiN5b6X5LuO5byA56+H5bCx55So6aG555uu6aaW6YCJ5pa55qGI57uE57uH6K+B5o2u44CC6aG555uu6YCC6YWN5bqU5L2N5LqO5pa55rOV57u86L+w5ZKM5q+U6L6D5LmL5ZCO55qE5LiT6Zeo56ug6IqC44CCCgojIyDpmLbmrrXmjqXlj6MKCnwg6Zi25q61IHwg5Li76KaB5Lu75YqhIHwg6LCD55SoIHNraWxsIHwg6L6T5YWlIHwg6L6T5Ye6IHwg5a6M5oiQ5p2h5Lu2IHwg5Zue6YCA5p2h5Lu2IHwKfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfAp8IGAwMGAgfCDnoa7lrprpl67popjlkozovrnnlYwgfCBgbGF5ZXJlZC1wcm9qZWN0LXBsYW5uaW5nYCB8IOS7u+WKoeebruagh+OAgeWPl+S8l+OAgei1hOaWmee6puadnyB8IOaWh+aho+exu+Wei+OAgeeglOeptumXrumimOOAgemYtuauteiuoeWIkiB8IEdvYWzjgIHojIPlm7TlkowgRG9uZSB3aGVuIOaYjuehriB8IOebruagh+S4juS6pOS7mOeJqeWGsueqgSB8CnwgYDAxYCB8IOajgOe0ouWNj+iuruS4juetm+mAiSB8IGBzZWFyY2gtc2Nob2xhcmx5LWxpdGVyYXR1cmVgIHwg56CU56m26Zeu6aKY44CB5YWz6ZSu6K+N44CB5pWw5o2u5bqT6IyD5Zu0IHwg5qOA57Si5Y2P6K6u44CB5pel5b+X44CB5YCZ6YCJ6K6w5b2V44CB562b6YCJ6KGoIHwg5p+l6K+i5ZKM57qz5o6S5Yaz5a6a5Y+v6L+95rqvIHwg5pa55rOV5peP5oiW6K+B5o2u57G75Z6L6KaG55uW5LiN6LazIHwKfCBgMDJgIHwg6K+t5paZ5YWl5bqT5LiO6I635Y+WIHwgYHJlc2VhcmNoLWNvcnB1cy1waXBlbGluZWAgKyBab3Rlcm8g6IO95YqbIHwg57qz5YWl6K6w5b2V44CBUERG44CB5YWD5pWw5o2uIHwg5Y676YeN6K+t5paZ5bqT44CB5byV55So6ZSu44CB6ZmE5Lu254q25oCBIHwg5qC45b+D6K665paH5Y+v5a6a5L2N77yM57y65aSx5YWo5paH5bey55m76K6wIHwg5YWD5pWw5o2u5Yay56qB44CB5YWo5paH5LiN5Y+v5b6XIHwKfCBgMDNgIHwg5Y2V56+H5YWo5paH5YiG5p6QIHwgYHBkZi1saXRlcmF0dXJlLWFuYWx5c2lzYCB8IOWNleevh+aIluWwj+aJuSBQREYgfCDor4Hmja7lnovmlofnjK7ljaEgfCDmoLjlv4Pmlrnms5XjgIHnu5PmnpzjgIHlhazlvI/lkozlsYDpmZDlj6/ov73muq8gfCBPQ1Iv6aG156CBL+WFrOW8j+S4jei2s++8jOaIluWPkeeOsOmHjeimgeiiq+W8leaWh+eMriB8CnwgYDA0YCB8IOi3qOaWh+eMruaWueazleavlOi+gyB8IGBidWlsZC1tZXRob2QtbWF0cml4YCB8IOaWh+eMruWNoembhuWQiCB8IOaWueazleefqemYteOAgeWPmOmHj+efqemYteOAgeW3ruW8guWSjOe8uuWPoyB8IOaWueazleavlOi+g+adoeS7tuS4gOiHtO+8jOe8uuWksemhueaYvuW8jyB8IOWFs+mUruWNleWFg+agvOaXoOivgeaNru+8jOaIlue8uuWwkeaWueazleaXjyB8CnwgYDA1YCB8IOe7vOi/sOahhuaetuS4juivgeaNruaYoOWwhCB8IGBtYXAtcmV2aWV3LWV2aWRlbmNlYCB8IOeglOeptumXrumimOOAgeefqemYteOAgeaWh+eMruWNoSB8IOeroOiKguaPkOe6suOAgWNsYWltLWV2aWRlbmNlIG1hcCB8IOaguOW/g+iuuueCueWdh+acieivgeaNruaIliBHYXAgSUQgfCDlh7rnjrDml6Dor4Hmja7orrrngrnmiJbnu5PmnoTlgY/lkJEgfAp8IGAwNmAgfCDmraPmloflhpnkvZwgfCBgZHJhZnQtZXZpZGVuY2UtYmFzZWQtcmV2aWV3YCB8IOWGu+e7k+aPkOe6suOAgeaYoOWwhOihqOOAgeaWh+eMruWNoSB8IOato+W8j+e7vOi/sOato+aWhyB8IOiuuueCueOAgeW8leeUqOOAgeadoeS7tuWSjOacr+ivreS4gOiHtCB8IOWGmeS9nOS6p+eUn+aWsOiuuueCueaIluivgeaNruWGsueqgSB8CnwgYDA3YCB8IOeLrOeri+WuoeafpSB8IGBhdWRpdC1saXRlcmF0dXJlLXJldmlld2AgfCDlhajpg6jpmLbmrrXkuqfnianlkozmraPmlocgfCDlrqHmn6XmiqXlkYrjgIHpl67popjot6/nlLEgfCBQMC9QMSDpl67popjlhbPpl63vvIzmrovkvZnpo47pmanor7TmmI4gfCDmjInpl67popjov5Tlm57lr7nlupTpmLbmrrUgfAp8IGAwOGAgfCDpobnnm67mlrnms5XlvZLnurMgfCDph43nlKggYG1hcC1yZXZpZXctZXZpZGVuY2VgIOS4jiBgZHJhZnQtZXZpZGVuY2UtYmFzZWQtcmV2aWV3YCB8IOW3suWuoeafpee7vOi/sOOAgeaWueazleefqemYteOAgemhueebrue6puadnyB8IOaWueazleaWueahiOW9kue6s+aKpeWRiiB8IOaOqOiNkOi3r+e6v+OAgeWBh+iuvuOAgeaOpeWPo+OAgeagh+WumuWSjOmqjOivgeWdh+acieS+neaNriB8IOmhueebrue6puadn+e8uuWkseaIlumAgumFjeivgeaNruS4jei2syB8CgojIyDkuqfniankvp3otZblhbPns7sKCmBgYHRleHQK56CU56m26Zeu6aKY5LiO5qOA57Si5Y2P6K6uCiAgLT4g5qOA57Si5pel5b+X5LiO562b6YCJ6K+t5paZCiAgLT4gWm90ZXJvL+acrOWcsOinhOiMg+ivreaWmeW6kwogIC0+IOWNleevh+ivgeaNruWei+aWh+eMruWNoQogIC0+IOaWueazleS4juWPmOmHj+efqemYtQogIC0+IOeroOiKgi3orrrngrkt6K+B5o2u5pig5bCECiAgLT4g56CU56m2546w54q257u86L+wCiAgLT4g54us56uL5a6h5p+lCiAgLT4g6aG555uu5pa55rOV5pa55qGI5b2S57qz5oql5ZGKCmBgYAoK5LiN5b6X5LuO5qOA57Si5pGY6KaB55u05o6l6Lez5Yiw5q2j5byP5q2j5paH77yM5Lmf5LiN5b6X5LuO5Y2V56+H5paH54yu5Y2h55u05o6l5b6X5Ye66Leo6aKG5Z+f5YWx6K+G44CCCgojIyDkuInnsbvlm57pgIDlvqrnjq8KCjEuIOaWh+eMruWNoeWPkeeOsOaWsOeahOaWueazleWfuuehgOOAgemrmOmikeiiq+W8leaWh+eMruaIluaVsOaNruadpea6kOaXtu+8jOi/lOWbniBgMDEtMDJg44CCCjIuIOaWueazleefqemYteaIluivgeaNruaYoOWwhOaatOmcsuaWueazleaXj+OAgeWPmOmHj+OAgemqjOivgeaIluWPjeS+i+e8uuWPo+aXtu+8jOi/lOWbniBgMDFgIOaIliBgMDNg44CCCjMuIOWuoeafpeWPkeeOsOiuuueCueivgeaNruS4jeWMuemFjeOAgeaWueahiOWFiOihjOaIluWFrOW8j+S4jeS4gOiHtOaXtu+8jOi/lOWbnuWvueW6lOeahOWNoeeJh+OAgeefqemYteOAgeaYoOWwhOaIluWGmeS9nOmYtuauteOAggoKIyMg6LWE5paZ5LiO57uT6K6655qE5p2D5aiB5p2l5rqQCgotIOajgOe0ouiMg+WbtOS7peajgOe0ouWNj+iuruWSjOetm+mAieeZu+iusOihqOS4uuWHhuOAggotIOS5puebruS/oeaBr+S7pSBab3Rlcm8g5oiW6aG555uu5om55YeG55qE5paH54yu55uu5b2V5Li65YeG44CCCi0g5Y2V56+H6K665paH5LqL5a6e5LulIFBERiDmlofnjK7ljaHlj4rlhbbljp/mlofor4Hmja7kuLrlh4bjgIIKLSDot6jorrrmlofmr5TovoPku6Xmlrnms5Xnn6npmLXkuLrlh4bjgIIKLSDmraPmloforrrngrnojIPlm7Tku6Xlhrvnu5PnmoQgY2xhaW0tZXZpZGVuY2UgbWFwIOS4uuWHhuOAggotIOato+aWh+aYr+ihqOi+vuS6p+eJqe+8jOS4jeWPjeWQkeaIkOS4uuWOn+Wni+ivgeaNruOAggoKIyMg5bu66K6u6aG555uu55uu5b2VCgpgYGB0ZXh0CmRvY3MvCiAgcGxhbnMvCiAgICA8cmV2aWV3LWluaXRpYXRpdmU+LwogICAgICBwbGFuLm1kCiAgICAgIDxzdGFnZT4vcGxhbi5tZAogICAgICA8c3RhZ2U+L3RvZG8ubWQKICByZXNlYXJjaC8KICAgIHJldHJpZXZhbC8KICAgIGxpdGVyYXR1cmUtY2FyZHMvCiAgICBtYXRyaWNlcy8KICAgIGV2aWRlbmNlLW1hcHMvCiAgcmVwb3J0cy8KYGBgCgrpobnnm67lt7LmnInnqLPlrprnm67lvZXml7bkvJjlhYjlpI3nlKjvvIzkuI3lj6blu7rnrKzkuozlpZfor63mlpnmiJborqHliJLkvZPns7vjgIIKCiMjIOeJiOacrOS4juWPmOabtOaOp+WItgoKLSDmo4DntKLljY/orq7jgIHnurPlhaXor63mlpnjgIHnn6npmLXlkozor4Hmja7mmKDlsITlnYfkv53nlZnniYjmnKzlj7fmiJbml6XmnJ/jgIIKLSDmlofnjK7ljaHkvb/nlKjnqLPlrpogUGFwZXIgSUTvvJvmlofku7blkI3lj5jljJbkuI3lvpfnoLTlnY/mmKDlsITjgIIKLSDmraPmloflhpnkvZzliY3lhrvnu5PkuIDniYjmj5DnurLlkozor4Hmja7mmKDlsITjgIIKLSDmlrDlop7orrrngrnlv4XpobvlhYjlm57lhpkgZXZpZGVuY2UgbWFw77yM5YaN6L+b5YWl5q2j5paH44CCCi0g5LuO57u86L+w6L2s5YWl5pa55rOV5pa55qGI5oql5ZGK5pe277yM5bu656uL5paw55qE5paH5qGj57G75Z6L5ZKM54mI5pys77yM5LiN55u05o6l5oqK57u86L+w5q616JC95pS55YaZ5oiQ5pei5a6a5pa55qGI6K666K+B44CCCi0g6ZW/5ZGo5pyf57u86L+w6aG555uu57u05oqk57uf5LiA55qE6aG555uu5paH5Lu25LiO6LWE5paZ5oC757Si5byV77yb5paH5qGj54q25oCB5oyJIGAoTUFJTikvKFdJUCkvKFJWVykvKFJFRikvKFNVUCkvKEFSQykvKFZPSUQpYCDnrqHnkIbjgIIKLSDlkIzkuIDmlofmoaPml4/lj6rmnInkuIDkuKogYChNQUlOKWDvvJvml6fmj5DnurLjgIHml6fmraPmloflkozml6fnn6npmLXovazkuLogYChTVVApYCDmiJYgYChBUkMpYO+8jOW5tueZu+iusOWQjue7p+WFs+ezu+OAggotIOeKtuaAgemHjeWRveWQjeS4jiBldmlkZW5jZSBtYXDjgIFwbGFu44CBbWVtb3J5IOWSjCBNYXJrZG93biDpk77mjqXmm7TmlrDlnKjlkIzkuIDova7lrozmiJDjgIIKLSDor6bnu4bop4TliJnop4EgW+aWh+S7tueKtuaAgeS4jui1hOaWmee0ouW8leayu+eQhl0oZmlsZS1zdGF0dXMtYW5kLW1hdGVyaWFsLWluZGV4LWdvdmVybmFuY2UubWQp44CCCgojIyDmnKzlnLDkvJjlhYjkuI7lpJbpg6jlkIzmraUKCuacrOWcsOiuoeWIkuOAgeivreaWmeaYoOWwhOWSjOaKpeWRiuaYr+aJp+ihjOi/h+eoi+S4reeahCBzb3VyY2Ugb2YgdHJ1dGjjgIJHaXRIdWLjgIFOb3Rpb24g5oiW5YW25LuW5aSW6YOo57O757uf5Y+q5om/5ouF5ZCM5q2l44CB5Y2P5L2c5oiW5b2S5qGj77yb5aSW6YOo6L+e5o6l5LiN5Y+v55So5pe277yM5LiN6Zi75aGe5pys5Zyw6Zi25q615o6o6L+b44CCCg==
+# 研究综述到方法方案归纳工作流
+
+这套工作流用于把“资料检索、单篇分析、跨文献比较、综述写作、项目方法归纳”组织成可重复、可回退、可审查的研究流程。
+
+它适用于研究现状综述、技术路线调研、模型方法比较，以及在综述基础上形成项目建模方法报告。它不把“综述”和“项目方案”混成同一种文档。
+
+端到端执行时优先调用 `research-corpus-pipeline`；本文保留阶段职责和项目实例化结构，原子任务继续由对应专用 skill 完成。
+
+## 四层职责
+
+| 层级 | 职责 | 典型载体 |
+| --- | --- | --- |
+| Workflow | 规定阶段顺序、接口、回退和质量门 | 本文 |
+| Plan | 将工作流实例化为某个课题的进度系统 | L1 总计划、L2 阶段计划、L3 todo |
+| Skill | 完成一个边界清晰的认知任务 | `skills/` 下的专用 skill |
+| Template | 规定阶段产物的数据结构 | skill 的 `references/` 或项目模板 |
+
+模板本身不是 skill。例如，文献分析卡模板属于 `pdf-literature-analysis` 的资源；该 skill 承担“阅读全文并形成证据卡”这一完整任务。
+
+## 文档类型闸门
+
+开始前必须确认当前目标是哪一种文档：
+
+- `研究现状综述`：先说明领域问题、代表性研究、方法比较、证据局限，再讨论项目适配。
+- `方法方案归纳报告`：以已完成的综述和方法矩阵为依据，提出项目模型、接口、参数和验证路线。
+- `实施计划`：说明任务、依赖、里程碑和验收条件，不替代研究证据。
+- `汇报材料`：压缩已有成果，不作为研究事实的唯一来源。
+
+研究现状综述中不得从开篇就用项目首选方案组织证据。项目适配应位于方法综述和比较之后的专门章节。
+
+## 阶段接口
+
+| 阶段 | 主要任务 | 调用 skill | 输入 | 输出 | 完成条件 | 回退条件 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `00` | 确定问题和边界 | `layered-project-planning` | 任务目标、受众、资料约束 | 文档类型、研究问题、阶段计划 | Goal、范围和 Done when 明确 | 目标与交付物冲突 |
+| `01` | 检索协议与筛选 | `search-scholarly-literature` | 研究问题、关键词、数据库范围 | 检索协议、日志、候选记录、筛选表 | 查询和纳排决定可追溯 | 方法族或证据类型覆盖不足 |
+| `02` | 语料入库与获取 | `research-corpus-pipeline` + Zotero 能力 | 纳入记录、PDF、元数据 | 去重语料库、引用键、附件状态 | 核心论文可定位，缺失全文已登记 | 元数据冲突、全文不可得 |
+| `03` | 单篇全文分析 | `pdf-literature-analysis` | 单篇或小批 PDF | 证据型文献卡 | 核心方法、结果、公式和局限可追溯 | OCR/页码/公式不足，或发现重要被引文献 |
+| `04` | 跨文献方法比较 | `build-method-matrix` | 文献卡集合 | 方法矩阵、变量矩阵、差异和缺口 | 方法比较条件一致，缺失项显式 | 关键单元格无证据，或缺少方法族 |
+| `05` | 综述框架与证据映射 | `map-review-evidence` | 研究问题、矩阵、文献卡 | 章节提纲、claim-evidence map | 核心论点均有证据或 Gap ID | 出现无证据论点或结构偏向 |
+| `06` | 正文写作 | `draft-evidence-based-review` | 冻结提纲、映射表、文献卡 | 正式综述正文 | 论点、引用、条件和术语一致 | 写作产生新论点或证据冲突 |
+| `07` | 独立审查 | `audit-literature-review` | 全部阶段产物和正文 | 审查报告、问题路由 | P0/P1 问题关闭，残余风险说明 | 按问题返回对应阶段 |
+| `08` | 项目方法归纳 | 重用 `map-review-evidence` 与 `draft-evidence-based-review` | 已审查综述、方法矩阵、项目约束 | 方法方案归纳报告 | 推荐路线、假设、接口、标定和验证均有依据 | 项目约束缺失或适配证据不足 |
+
+## 产物依赖关系
+
+```text
+研究问题与检索协议
+  -> 检索日志与筛选语料
+  -> Zotero/本地规范语料库
+  -> 单篇证据型文献卡
+  -> 方法与变量矩阵
+  -> 章节-论点-证据映射
+  -> 研究现状综述
+  -> 独立审查
+  -> 项目方法方案归纳报告
+```
+
+不得从检索摘要直接跳到正式正文，也不得从单篇文献卡直接得出跨领域共识。
+
+## 三类回退循环
+
+1. 文献卡发现新的方法基础、高频被引文献或数据来源时，返回 `01-02`。
+2. 方法矩阵或证据映射暴露方法族、变量、验证或反例缺口时，返回 `01` 或 `03`。
+3. 审查发现论点证据不匹配、方案先行或公式不一致时，返回对应的卡片、矩阵、映射或写作阶段。
+
+## 资料与结论的权威来源
+
+- 检索范围以检索协议和筛选登记表为准。
+- 书目信息以 Zotero 或项目批准的文献目录为准。
+- 单篇论文事实以 PDF 文献卡及其原文证据为准。
+- 跨论文比较以方法矩阵为准。
+- 正文论点范围以冻结的 claim-evidence map 为准。
+- 正文是表达产物，不反向成为原始证据。
+
+## 建议项目目录
+
+```text
+docs/
+  plans/
+    <review-initiative>/
+      plan.md
+      <stage>/plan.md
+      <stage>/todo.md
+  research/
+    retrieval/
+    literature-cards/
+    matrices/
+    evidence-maps/
+  reports/
+```
+
+项目已有稳定目录时优先复用，不另建第二套语料或计划体系。
+
+## 版本与变更控制
+
+- 检索协议、纳入语料、矩阵和证据映射均保留版本号或日期。
+- 文献卡使用稳定 Paper ID；文件名变化不得破坏映射。
+- 正文写作前冻结一版提纲和证据映射。
+- 新增论点必须先回写 evidence map，再进入正文。
+- 从综述转入方法方案报告时，建立新的文档类型和版本，不直接把综述段落改写成既定方案论证。
+- 长周期综述项目维护统一的项目文件与资料总索引；文档状态按 `(MAIN)/(WIP)/(RVW)/(REF)/(SUP)/(ARC)/(VOID)` 管理。
+- 同一文档族只有一个 `(MAIN)`；旧提纲、旧正文和旧矩阵转为 `(SUP)` 或 `(ARC)`，并登记后继关系。
+- 状态重命名与 evidence map、plan、memory 和 Markdown 链接更新在同一轮完成。
+- 详细规则见 [文件状态与资料索引治理](file-status-and-material-index-governance.md)。
+
+## 本地优先与外部同步
+
+本地计划、语料映射和报告是执行过程中的 source of truth。GitHub、Notion 或其他外部系统只承担同步、协作或归档；外部连接不可用时，不阻塞本地阶段推进。

@@ -1,1 +1,20 @@
-IyDmlofnjK7nvJbmjpLmioDog73miafooYzmuIXljZUKCiMjIE5vdwoKLSDml6DvvJvpmLbmrrXlt7LmlLblj6PjgIIKCiMjIE5leHQKCi0g5peg44CCCgojIyBCbG9ja2VkCgotIOaXoOOAggoKIyMgRG9uZQoKLSBbeF0g5Yid5aeL5YyWIHNraWxsIOS4jiBVSSBtZXRhZGF0YeOAggotIFt4XSDnvJblhpnouqvku73jgIHnirbmgIHjgIHmoIfnrb7jgIHlkIjms5XlhajmloflkowgWm90ZXJvIOS6i+WKoeinhOWImeOAggotIFt4XSDlop7liqAgcmVnaXN0cnnjgIFhY3F1aXNpdGlvbuOAgWV2ZW50c+OAgWltcG9ydCBiYXRjaCDlkowgYW5hbHlzaXMtcmVhZHkg5qCh6aqM5Zmo44CCCi0gW3hdIOWujOaIkOWJjeWQkeWcuuaZr+WuoeafpeOAgeato+WPjeS+i+WbnuW9kuW5tuWuieijheWIsOWFqOWxgOebruW9leOAggo=
+# 文献编排技能执行清单
+
+## Now
+
+- 无；阶段已收口。
+
+## Next
+
+- 无。
+
+## Blocked
+
+- 无。
+
+## Done
+
+- [x] 初始化 skill 与 UI metadata。
+- [x] 编写身份、状态、标签、合法全文和 Zotero 事务规则。
+- [x] 增加 registry、acquisition、events、import batch 和 analysis-ready 校验器。
+- [x] 完成前向场景审查、正反例回归并安装到全局目录。

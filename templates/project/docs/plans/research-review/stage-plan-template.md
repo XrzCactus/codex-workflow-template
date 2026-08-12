@@ -1,1 +1,45 @@
-IyA86Zi25q615ZCN56ewPumYtuauteiuoeWIkgoKIyMg6Zi25q6155uu5qCHCgotCgojIyBSZXF1aXJlZCBTa2lsbAoKLSBTa2lsbO+8mmA8c2tpbGwtbmFtZT5gCi0g6LCD55So5Y6f5Zug77yaCgojIyDpmLbmrrXovrnnlYwKCiMjIyBJbgoKLQoKIyMjIE91dAoKLQoKIyMg6L6T5YWlCgp8IOi+k+WFpSB8IFNvdXJjZSBvZiB0cnV0aCB8IOeJiOacrC/nirbmgIEgfAp8IC0tLSB8IC0tLSB8IC0tLSB8CgojIyDovpPlh7rkuI7lrozmiJDliKTmja4KCnwg6L6T5Ye6IHwg6Lev5b6EIHwg5a6M5oiQ5Yik5o2uIHwg54q25oCBIHwKfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfAoKIyMg5Zue6YCA5p2h5Lu2Cgp8IOadoeS7tiB8IOi/lOWbnumYtuautSB8IOaJgOmcgOWKqOS9nCB8CnwgLS0tIHwgLS0tIHwgLS0tIHwKCiMjIOmjjumZqeS4juS+nei1lgoKLQoKIyMg5aSN55uYCgotIOWujOaIkOaDheWGte+8mmDlvoXooaVgCi0g5YGP5beu5Y6f5Zug77yaYOW+heihpWAKLSDkuIvkuIDpmLbmrrXlu7rorq7vvJpg5b6F6KGlYAo=
+# <阶段名称>阶段计划
+
+## 阶段目标
+
+-
+
+## Required Skill
+
+- Skill：`<skill-name>`
+- 调用原因：
+
+## 阶段边界
+
+### In
+
+-
+
+### Out
+
+-
+
+## 输入
+
+| 输入 | Source of truth | 版本/状态 |
+| --- | --- | --- |
+
+## 输出与完成判据
+
+| 输出 | 路径 | 完成判据 | 状态 |
+| --- | --- | --- | --- |
+
+## 回退条件
+
+| 条件 | 返回阶段 | 所需动作 |
+| --- | --- | --- |
+
+## 风险与依赖
+
+-
+
+## 复盘
+
+- 完成情况：`待补`
+- 偏差原因：`待补`
+- 下一阶段建议：`待补`

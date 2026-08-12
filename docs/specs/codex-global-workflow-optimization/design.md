@@ -1,1 +1,83 @@
-IyBDb2RleCDlhajlsYDnp5HnoJTlt6XkvZzmtYHkvJjljJborr7orqEKCueKtuaAge+8mmBBUFBST1ZFRGAKCiMjIOaetuaehOS4jui+ueeVjAoK6YeH55So5Zub5bGC57uT5p6E77yaCgoxLiDlhajlsYAgYEFHRU5UUy5tZGDvvJrlj6rotJ/otKPop6blj5HjgIFTb3VyY2Ugb2YgVHJ1dGgg5ZKM5a6J5YWo6L6555WM44CCCjIuIOe8luaOkiBza2lsbO+8mue7hOe7h+err+WIsOerr+a1geeoi+OAgemYtuautemXqOWSjOWbnumAgOOAggozLiDljp/lrZAgc2tpbGwvcGx1Z2lu77ya5a6M5oiQ5qOA57Si44CBUERGIOWIhuaekOOAgeefqemYteOAgeWGmeS9nOOAgVpvdGVyb+OAgeaWh+aho+a4suafk+etieS7u+WKoeOAggo0LiDpobnnm67mqKHmnb/vvJrkv53lrZggc2NoZW1h44CBbWFuaWZlc3Qg5ZKM5oql5ZGK57uT5p6E77yM55Sx6aG555uu5a6e5L6L5YyW44CCCgrmqKHmnb/ku5PmmK/lj6/lpI3nlKjotYTkuqfnmoTmnYPlqIHmnaXmupDvvJtgfi8uY29kZXhgIOaYr+acrOacuuWuieijheWJr+acrOOAguacuuWZqOi3r+W+hOOAgeWHreivgeOAgeS/oeS7u+ebruW9leWSjCBhcHAg55Sf5oiQ6YWN572u5LiN5Zue5YaZ5qih5p2/44CCCgojIyDpoobln5/lr7nosaEKCiMjIyBDb3JwdXNSZWNvcmQKCi0gYHJlY29yZF9pZGDvvJrpobnnm67lhoXnqLPlrpogSUTvvIzliJvlu7rlkI7kuI3lm6DpopjlkI3miJbmlofku7blkI3lj5jljJbogIzmlLnlj5jjgIIKLSBgc291cmNlX3R5cGVg77yaYHBhcGVyfHBhdGVudHxzdGFuZGFyZHxyZXBvcnR8ZGF0YXNldHxvdGhlcmDjgIIKLSBgY2Fub25pY2FsX2lkYO+8mkRPSeOAgeS4k+WIqeaXj+aIlumhueebruaJueWHhueahOinhOiMg+agh+ivhuOAggotIGB6b3Rlcm9faXRlbV9rZXlg44CBYGJpYnRleF9rZXlg44CBYGF0dGFjaG1lbnRfa2V5YO+8mlpvdGVybyDot6jns7vnu5/ouqvku73vvJtgYXR0YWNobWVudF9rZXlgIOS7heihqOekuiBwcmltYXJ5IGZ1bGwgdGV4dOOAggotIGBmdWxsdGV4dF9hc3NldF9pZGDvvJrlhajmlofkuI3lrZjlhaUgWm90ZXJvIOaXtu+8jOaMh+WQkemhueebruaJueWHhueahOS4jeWPr+WPmOWklumDqOi1hOS6p+OAggotIGBjYXJkX3BhdGhg77ya5pys5Zyw6K+B5o2u5Y2h6Lev5b6E44CCCi0gYHN0YXR1c2DvvJrmtYHmsLTnur/nirbmgIHjgIIKLSBgcm9sZWDjgIFgcHJvamVjdF90YWdzYOOAgWBsYXN0X3ZlcmlmaWVkYO+8muWkhOeQhuWSjOayu+eQhuWtl+auteOAggoKIyMjIEV4cGVyaW1lbnRSdW4KCi0gYHJ1bl9pZGDvvJpgWVlZWU1NRERUSEhNTVNTWi08c2hvcnQtaWQ+YCDmiJbpobnnm67lt7LmnInnqLPlrprmoLzlvI/jgIIKLSBgY29kZV9pZGVudGl0eWDvvJpjb21taXTjgIHniYjmnKzmiJbmupDnoIHlk4jluIzjgIIKLSBgaW5wdXRzYOOAgWBjb25maWdg44CBYGVudmlyb25tZW50YOOAgWByYW5kb21uZXNzYOOAgWBvdXRwdXRzYOOAggotIGB2ZXJpZmljYXRpb25g77ya5qOA5p+l44CB57uT5p6c44CB6K+B5o2u6Lev5b6E5ZKM5oC75L2T54q25oCB44CCCgojIyMgVmVyaWZpZWRTdGF0dXNJdGVtCgotIGBpdGVtX2lkYOOAgWBzdGF0dXNg44CBYGNsYWltYOOAgWBldmlkZW5jZV9wYXRoc2DjgIFgYXNfb2Zg44CCCi0g5peg6K+B5o2u55qE5YaF5a655Y+q6IO96L+b5YWlIGB1bmtub3duYCDmiJYgYHJlY29tbWVuZGF0aW9uYOOAggoKIyMg5qC45b+D5rWB56iLCgojIyMg5paH54yu5rWB5rC057q/CgpgcHJvdG9jb2wgLT4gY2FuZGlkYXRlIC0+IHNjcmVlbmVkLWluIC0+IG1ldGFkYXRhLXZlcmlmaWVkIC0+IHpvdGVyby1saW5rZWQgLT4gZnVsbHRleHQtcmVhZHkgLT4gYW5hbHl6ZWQgLT4gbWF0cml4LXJlYWR5IC0+IGNpdGVkYAoKWm90ZXJvIOWvvOWFpeS9v+eUqOW5guetieaJueasoe+8muWGu+e7k+WvvOWFpSBtYW5pZmVzdOOAgeaMieinhOiMg+agh+ivhuafpemHjeOAgeaMh+WumiBjb2xsZWN0aW9uIGtleeOAgeaJp+ihjOWGmeWFpeOAgeivu+WbniBpdGVtIGtleS/mlbDph4/jgIHorrDlvZXlt67lvILjgIJDb25uZWN0b3Ig6LaF5pe25LiN562J5ZCM5LqO5aSx6LSl44CCCgojIyMg56eR56CU6K+V6aqMCgrmraPlvI/ov5DooYzlhYjlhrvnu5PovpPlhaXlkozphY3nva7vvIzlho3miafooYzorqHnrpfvvJvpqozor4HmiqXlkYrkuI7ovpPlh7rkuIDotbfnlJ/miJDjgILlm77ooajlj6rog73lvJXnlKjlt7LnmbvorrAgcnVu44CC5Li05pe25o6i57Si5Y+v5Lul6L276YeP5aSE55CG77yM5L2G6L+b5YWl5oql5ZGK44CB5a+55q+U5oiW5Yaz562W5YmN5b+F6aG75Y2H57qn5Li65q2j5byPIHJ1buOAggoKIyMjIOS6i+WunumpseWKqOaKpeWRigoK5YWI5Y+R546w5LqL5a6e5rqQ77yM5YaN5bu656uLIGV2aWRlbmNlIGxlZGdlcu+8jOeEtuWQjueUn+aIkOeKtuaAgeaKpeWRiuOAguaWh+aho+WPkeW4g+i/m+S4gOatpeaJp+ihjOW8leeUqOOAgeS6pOWPieW8leeUqOOAgeWbvuihqOiwseezu+WSjOa4suafk+ajgOafpeOAggoKIyMg5o6l5Y+j5LiO5paH5Lu2CgotIGByZXNlYXJjaC1jb3JwdXMtcGlwZWxpbmUvYXNzZXRzL2NvcnB1cy1yZWdpc3RyeS5jc3ZgCi0gYHJlc2VhcmNoLWNvcnB1cy1waXBlbGluZS9hc3NldHMvZnVsbHRleHQtYWNxdWlzaXRpb24tbGVkZ2VyLmNzdmAKLSBgcmVzZWFyY2gtY29ycHVzLXBpcGVsaW5lL2Fzc2V0cy9jb3JwdXMtZXZlbnRzLmNzdmAKLSBgcmVzZWFyY2gtY29ycHVzLXBpcGVsaW5lL2Fzc2V0cy96b3Rlcm8tdGFnLXZvY2FidWxhcnkueWFtbGAKLSBgc2NpZW50aWZpYy1leHBlcmltZW50LWdvdmVybmFuY2UvYXNzZXRzL3J1bl9tYW5pZmVzdC5zY2hlbWEuanNvbmAKLSBgc2NpZW50aWZpYy1leHBlcmltZW50LWdvdmVybmFuY2UvYXNzZXRzL2ZpZ3VyZV9saW5lYWdlLmNzdmAKLSBgdmVyaWZpZWQtcHJvamVjdC1yZXBvcnRpbmcvYXNzZXRzL3N0YXR1cy1ldmlkZW5jZS1sZWRnZXIuY3N2YAotIGB2ZXJpZmllZC1wcm9qZWN0LXJlcG9ydGluZy9hc3NldHMvcmVwb3J0LXRlbXBsYXRlLm1kYAoK5qih5p2/5L2/55So55u45a+56Lev5b6E5ZKM5Y2g5L2N56ym77yM5LiN5ZCr55yf5a6e6aG555uu5pWw5o2u44CCCgojIyDlronlhajkuI7pmpDnp4EKCi0g5YaZ5YWlIFpvdGVyb+OAgeWuieijheaJqeWxleOAgeS/ruaUueiHquWKqOWMluWSjOWFqOWxgOmFjee9ruWdh+S9v+eUqOeyvuehruebruagh+S4juS/ruaUueWJjeWkh+S7veOAggotIOS4jeaJueWHhiBTY2ktSHViIOaIlue7lei/h+iuv+mXrumZkOWItueahOiOt+WPlui3r+W+hOOAggotIFpvdGVybyBBSS/nv7vor5Ev5LiL6L295omp5bGV5LiN5b6X5aSE55CG5pyq5YWs5byA5LiT5Yip5oiW5pWP5oSf5YaF6YOo5p2Q5paZ77yM6Zmk6Z2e5YW25pWw5o2u6L6555WM5bey5Y2V54us56Gu6K6k44CCCi0g6Ieq5Yqo5YyW5L+d5oyB5Y+q6K+777yb5Lu75L2V5paH5Lu25oiW5aSW6YOo57O757uf5YaZ5YWl5b+F6aG755Sx5ZCO57ut5Lu75Yqh5piO56Gu5o6I5p2D44CCCgojIyDpqozor4Horr7orqEKCi0g57uT5p6E77yac2tpbGwgcXVpY2sgdmFsaWRhdGlvbuOAgVlBTUwvSlNPTi9DU1YvVE9NTCDop6PmnpDjgIIKLSDooYzkuLrvvJrmr4/kuKogc2tpbGwg6Iez5bCR5LiA5Liq6ZqU56a75byP5qC35L6L5Lu75Yqh44CCCi0g5LiA6Ie05oCn77ya5LuT5bqTIHNraWxsIOWSjOacrOacuuWuieijheWJr+acrOWBmumAkuW9kuWTiOW4jOavlOi+g+OAggotIFpvdGVyb++8mnN0YXR1c+OAgeaJqeWxleWtmOWcqOaAp+OAgeWvvOWHuuiDveWKm+WSjOWPquivuyBpbnZlbnRvcnkg5qOA5p+l44CCCi0g6Leo6aG555uu77ya5a+55Luj6KGo5oCn6aG555uu6L+Q6KGMIHJlYWQtb25seSBwcmVmbGlnaHTvvIzpqozor4Hop4TliJnog73lpI3nlKjogIzkuI3opoHmsYLlpI3liLblhajlsYDlhoXlrrnjgIIK
+# Codex 全局科研工作流优化设计
+
+状态：`APPROVED`
+
+## 架构与边界
+
+采用四层结构：
+
+1. 全局 `AGENTS.md`：只负责触发、Source of Truth 和安全边界。
+2. 编排 skill：组织端到端流程、阶段门和回退。
+3. 原子 skill/plugin：完成检索、PDF 分析、矩阵、写作、Zotero、文档渲染等任务。
+4. 项目模板：保存 schema、manifest 和报告结构，由项目实例化。
+
+模板仓是可复用资产的权威来源；`~/.codex` 是本机安装副本。机器路径、凭证、信任目录和 app 生成配置不回写模板。
+
+## 领域对象
+
+### CorpusRecord
+
+- `record_id`：项目内稳定 ID，创建后不因题名或文件名变化而改变。
+- `source_type`：`paper|patent|standard|report|dataset|other`。
+- `canonical_id`：DOI、专利族或项目批准的规范标识。
+- `zotero_item_key`、`bibtex_key`、`attachment_key`：Zotero 跨系统身份；`attachment_key` 仅表示 primary full text。
+- `fulltext_asset_id`：全文不存入 Zotero 时，指向项目批准的不可变外部资产。
+- `card_path`：本地证据卡路径。
+- `status`：流水线状态。
+- `role`、`project_tags`、`last_verified`：处理和治理字段。
+
+### ExperimentRun
+
+- `run_id`：`YYYYMMDDTHHMMSSZ-<short-id>` 或项目已有稳定格式。
+- `code_identity`：commit、版本或源码哈希。
+- `inputs`、`config`、`environment`、`randomness`、`outputs`。
+- `verification`：检查、结果、证据路径和总体状态。
+
+### VerifiedStatusItem
+
+- `item_id`、`status`、`claim`、`evidence_paths`、`as_of`。
+- 无证据的内容只能进入 `unknown` 或 `recommendation`。
+
+## 核心流程
+
+### 文献流水线
+
+`protocol -> candidate -> screened-in -> metadata-verified -> zotero-linked -> fulltext-ready -> analyzed -> matrix-ready -> cited`
+
+Zotero 导入使用幂等批次：冻结导入 manifest、按规范标识查重、指定 collection key、执行写入、读回 item key/数量、记录差异。Connector 超时不等同于失败。
+
+### 科研试验
+
+正式运行先冻结输入和配置，再执行计算；验证报告与输出一起生成。图表只能引用已登记 run。临时探索可以轻量处理，但进入报告、对比或决策前必须升级为正式 run。
+
+### 事实驱动报告
+
+先发现事实源，再建立 evidence ledger，然后生成状态报告。文档发布进一步执行引用、交叉引用、图表谱系和渲染检查。
+
+## 接口与文件
+
+- `research-corpus-pipeline/assets/corpus-registry.csv`
+- `research-corpus-pipeline/assets/fulltext-acquisition-ledger.csv`
+- `research-corpus-pipeline/assets/corpus-events.csv`
+- `research-corpus-pipeline/assets/zotero-tag-vocabulary.yaml`
+- `scientific-experiment-governance/assets/run_manifest.schema.json`
+- `scientific-experiment-governance/assets/figure_lineage.csv`
+- `verified-project-reporting/assets/status-evidence-ledger.csv`
+- `verified-project-reporting/assets/report-template.md`
+
+模板使用相对路径和占位符，不含真实项目数据。
+
+## 安全与隐私
+
+- 写入 Zotero、安装扩展、修改自动化和全局配置均使用精确目标与修改前备份。
+- 不批准 Sci-Hub 或绕过访问限制的获取路径。
+- Zotero AI/翻译/下载扩展不得处理未公开专利或敏感内部材料，除非其数据边界已单独确认。
+- 自动化保持只读；任何文件或外部系统写入必须由后续任务明确授权。
+
+## 验证设计
+
+- 结构：skill quick validation、YAML/JSON/CSV/TOML 解析。
+- 行为：每个 skill 至少一个隔离式样例任务。
+- 一致性：仓库 skill 和本机安装副本做递归哈希比较。
+- Zotero：status、扩展存在性、导出能力和只读 inventory 检查。
+- 跨项目：对代表性项目运行 read-only preflight，验证规则能复用而不要求复制全局内容。

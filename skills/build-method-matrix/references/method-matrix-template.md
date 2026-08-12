@@ -1,1 +1,43 @@
-IyBNZXRob2QgTWF0cml4IFRlbXBsYXRlCgpVc2Ugb25lIHJvdyBwZXIgcGFwZXItbWV0aG9kIGNvbWJpbmF0aW9uLiBTcGxpdCBhIHBhcGVyIGludG8gbXVsdGlwbGUgcm93cyB3aGVuIGl0IGV2YWx1YXRlcyBtYXRlcmlhbGx5IGRpZmZlcmVudCBtZXRob2RzLgoKYGBgbWQKIyBMaXRlcmF0dXJlIE1ldGhvZCBNYXRyaXgKCiMjIFNjb3BlCgotIFJldmlldyBxdWVzdGlvbjoKLSBJbmNsdWRlZCBjb3JwdXMgdmVyc2lvbjoKLSBNYXRyaXggZGF0ZToKCiMjIENvcmUgTWF0cml4Cgp8IFBhcGVyIElEIHwgTWV0aG9kIGZhbWlseSB8IFJlc2VhcmNoIG9iamVjdCBhbmQgc2NhbGUgfCBDb3JlIG1vZGVsL2VxdWF0aW9ucyB8IFBoeXNpY2FsIHByb2Nlc3NlcyB8IElucHV0cyB8IE91dHB1dHMgfCBLZXkgYXNzdW1wdGlvbnMgfCBDYWxpYnJhdGlvbiBkYXRhIHwgVmFsaWRhdGlvbiBtZXRob2QgfCBSZXBvcnRlZCBtZXRyaWNzL3Jlc3VsdHMgfCBEYXRhIGRlbWFuZCB8IENvbXB1dGF0aW9uYWwgZGVtYW5kIHwgQXBwbGljYWJpbGl0eSB8IExpbWl0YXRpb25zIHwgRXZpZGVuY2UgSURzIHwKfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfAoKIyMgVmFyaWFibGUgTWF0cml4Cgp8IFZhcmlhYmxlIHwgU3ltYm9sL3Rlcm0gdmFyaWFudHMgfCBSb2xlIHwgVW5pdHMgfCBQYXBlcnMgdXNpbmcgaXQgfCBSZXBvcnRlZCBpbmZsdWVuY2UgfCBFdmlkZW5jZSBJRHMgfCBOb3RlcyB8CnwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwKCiMjIENyb3NzLVBhcGVyIFN5bnRoZXNpcwoKIyMjIEFncmVlbWVudHMKCi0KCiMjIyBDb250cmFkaWN0aW9ucyBPciBEZWZpbml0aW9uIENvbmZsaWN0cwoKLQoKIyMjIEV2aWRlbmNlIEdhcHMKCnwgR2FwIElEIHwgTWlzc2luZyBldmlkZW5jZSB8IFdoeSBpdCBtYXR0ZXJzIHwgUmV0dXJuIHN0YWdlIHwgUHJpb3JpdHkgfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CgojIyBQcm9qZWN0IEFwcGxpY2FiaWxpdHkKCnwgQ2FuZGlkYXRlIG1ldGhvZCB8IFJlbGV2YW50IHByb2plY3QgbmVlZCB8IFN0cmVuZ3RoIHwgUmlzayB8IFJlcXVpcmVkIGNhbGlicmF0aW9uL3ZhbGlkYXRpb24gfCBFdmlkZW5jZSBiYXNpcyB8CnwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwKYGBgCg==
+# Method Matrix Template
+
+Use one row per paper-method combination. Split a paper into multiple rows when it evaluates materially different methods.
+
+```md
+# Literature Method Matrix
+
+## Scope
+
+- Review question:
+- Included corpus version:
+- Matrix date:
+
+## Core Matrix
+
+| Paper ID | Method family | Research object and scale | Core model/equations | Physical processes | Inputs | Outputs | Key assumptions | Calibration data | Validation method | Reported metrics/results | Data demand | Computational demand | Applicability | Limitations | Evidence IDs |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Variable Matrix
+
+| Variable | Symbol/term variants | Role | Units | Papers using it | Reported influence | Evidence IDs | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Cross-Paper Synthesis
+
+### Agreements
+
+-
+
+### Contradictions Or Definition Conflicts
+
+-
+
+### Evidence Gaps
+
+| Gap ID | Missing evidence | Why it matters | Return stage | Priority |
+| --- | --- | --- | --- | --- |
+
+## Project Applicability
+
+| Candidate method | Relevant project need | Strength | Risk | Required calibration/validation | Evidence basis |
+| --- | --- | --- | --- | --- | --- |
+```

@@ -1,1 +1,43 @@
-IyBTY2llbnRpZmljIFJ1biBDb250cmFjdAoKIyMgUnVuIGlkZW50aXR5CgpVc2UgYSBjb2xsaXNpb24tcmVzaXN0YW50IHN0YWJsZSBmb3JtIHN1Y2ggYXMgYFlZWVlNTUREVEhITU1TU1otPHNob3J0LWlkPmAuIEEgcmVydW4gd2l0aCBjaGFuZ2VkIGNvZGUsIGlucHV0LCBjb25maWcsIG9yIHNlZWQgcmVjZWl2ZXMgYSBuZXcgYHJ1bl9pZGA7IHVzZSBgcGFyZW50X3J1bl9pZGAgb3IgY29tcGFyaXNvbiBtZXRhZGF0YSB0byBsaW5rIGl0LgoKIyMgUmVxdWlyZWQgZm9ybWFsIGlkZW50aXRpZXMKCi0gUHJvamVjdCBhbmQgcnVuIElEcy4KLSBDb2RlIHJldmlzaW9uL3ZlcnNpb24sIHNvdXJjZSBoYXNoIHdoZXJlIG5lZWRlZCwgYW5kIGRpcnR5LXdvcmt0cmVlIHN0YXRlLgotIFNvdXJjZSBzbmFwc2hvdCBvciBwYXRjaCBhcnRpZmFjdCB3aGVuIGBkaXJ0eT10cnVlYC4KLSBNb2RlbCBuYW1lL3ZlcnNpb24gYW5kIGdvdmVybmluZy1zb3VyY2UgaWRlbnRpZmllcnMuCi0gQ29uZmlndXJhdGlvbiBwYXRoIGFuZCBTSEEtMjU2LgotIElucHV0IElEcywgcm9sZXMsIHBhdGhzLCBTSEEtMjU2LCBhbmQgdW5pdHMgb3IgdW5pdC1jb250cmFjdCByZWZlcmVuY2UuCi0gRW52aXJvbm1lbnQvcGxhdGZvcm0gYW5kIGRlcGVuZGVuY3ktbG9jayBpZGVudGl0eS4KLSBFeGVjdXRlZCBjb21tYW5kLCB3b3JraW5nLWRpcmVjdG9yeSByb2xlLCBVVEMgc3RhcnQvZW5kIHRpbWVzdGFtcHMsIGV4aXQgY29kZSwgc3Rkb3V0L3N0ZGVyciBsb2dzLCBlbGFwc2VkIHRpbWUsIGFuZCByZWxldmFudCByZXNvdXJjZS9oYXJkd2FyZSBpZGVudGl0eS4KLSBEZXRlcm1pbmlzbSBkZWNsYXJhdGlvbiBhbmQgcmFuZG9tIHNlZWRzLgotIE91dHB1dCBJRHMsIHJvbGVzLCBwYXRocywgU0hBLTI1NiwgYW5kIG1lZGlhIHR5cGVzLgotIFZhbGlkYXRpb24gcmVwb3J0IHBhdGgvaGFzaCBhbmQgb3ZlcmFsbCBzdGF0dXMuCi0gQW55IHByZS1hcHByb3ZlZCByZXF1aXJlbWVudCB3YWl2ZXIgaWRlbnRpdHksIHJhdGlvbmFsZSwgYXV0aG9yaXR5LCBhbmQgZXZpZGVuY2U7IGFwcGx5IGl0IGJ5IHVwZGF0aW5nIHRoZSB2ZXJpZmljYXRpb24gbWF0cml4IGJlZm9yZSBleGVjdXRpb24gYW5kIHJlY29yZGluZyB0aGUgYWZmZWN0ZWQgY2hlY2sgYXMgYG5vdC1hcHBsaWNhYmxlYCB3aXRoIGEgcmVhc29uLgotIFN1cHBvcnRlZCBjbGFpbSBJRHMgYW5kIGtub3duIGxpbWl0YXRpb25zLgoKUGF0aHMgaW4gdGhlIG1hbmlmZXN0IGFyZSByZWxhdGl2ZSB0byB0aGUgcnVuIGRpcmVjdG9yeSBhbmQgbXVzdCBub3QgZXNjYXBlIGl0LiBFeHRlcm5hbCBpbW11dGFibGUgaW5wdXRzIG1heSB1c2UgYHVyaWAgaW5zdGVhZCBvZiBgcGF0aGA7IHJldGFpbiB0aGVpciBjYW5vbmljYWwgY29udGVudCBoYXNoIGFuZCBhY3F1aXNpdGlvbi9jYWNoZSBldmlkZW5jZS4gRm9ybWFsIG91dHB1dHMsIGNvbmZpZywgbG9ncywgdmFsaWRhdGlvbiwgc291cmNlIHNuYXBzaG90cywgYW5kIGZpZ3VyZSBmaWxlcyByZW1haW4gbG9jYWwgaGFzaGVkIGFydGlmYWN0cy4KCiMjIExpZmVjeWNsZQoKYGBgdGV4dApwbGFubmVkIC0+IHJ1bm5pbmcgLT4gY29tcGxldGVkIC0+IHZlcmlmaWVkIC0+IHJlbGVhc2VkCiAgICAgICAgICAgICAgICAgXC0+IGZhaWxlZApjb21wbGV0ZWQvdmVyaWZpZWQgLT4gc3VwZXJzZWRlZApgYGAKCmBjb21wbGV0ZWRgIG1lYW5zIGV4ZWN1dGlvbiBlbmRlZCBhbmQgZXhwZWN0ZWQgYXJ0aWZhY3RzIGV4aXN0LiBgdmVyaWZpZWRgIG1lYW5zIGV2ZXJ5IGFwcGxpY2FibGUgcmVxdWlyZWQgdmVyaWZpY2F0aW9uIHBhc3NlZDsgYSBmYWlsZWQsIHBhcnRpYWwsIG9yIG5vdC1ydW4gcmVxdWlyZWQgY2hlY2sgY2Fubm90IGJlIGFjY2VwdGVkIGFmdGVyIHRoZSBmYWN0LiBgcmVsZWFzZWRgIHJlcXVpcmVzIGEgZnJvemVuIGFydGlmYWN0IGlkZW50aXR5LgoKRG8gbm90IHJldXNlIGEgcnVuIElEIHdoZW4gcHJvbW90aW5nIGFuIGV4cGxvcmF0b3J5IHJlc3VsdCB3aG9zZSBvcmlnaW5hbCBjb2RlLCBpbnB1dHMsIGNvbmZpZywgZW52aXJvbm1lbnQsIHNlZWRzLCBjb21tYW5kLCBsb2dzLCBhbmQgb3V0cHV0cyBjYW5ub3QgYWxsIGJlIGZyb3plbiBleGFjdGx5LiBJZiB0aGV5IGNhbiBiZSBmcm96ZW4sIGNvbXBsZXRlIHRoZSBmb3JtYWwgYnVuZGxlIHVuZGVyIHRoZSBzYW1lIElEIGJlZm9yZSBpdCBpcyBjaXRlZDsgb3RoZXJ3aXNlIHJlcnVuIHVuZGVyIGEgbmV3IElEIGxpbmtlZCB3aXRoIGBwYXJlbnRfcnVuX2lkYC4KCiMjIE91dHB1dCB0aWVycwoKLSBgdG1wL2A6IGRpc3Bvc2FibGUgaW50ZXJtZWRpYXRlcywgbmV2ZXIgYSByZXBvcnQgc291cmNlLgotIGBydW5zLzxydW5faWQ+L2A6IGltbXV0YWJsZSBmb3JtYWwgcnVuIGJ1bmRsZSBhZnRlciB2ZXJpZmljYXRpb24uCi0gYHJlbGVhc2VzLzxyZWxlYXNlLWlkPi9gOiBzZWxlY3RlZCwgZnJvemVuIGRlbGl2ZXJhYmxlcyByZWZlcmVuY2luZyBydW4gSURzLgoKRG8gbm90IGNyZWF0ZSBuZXcgYG91dHB1dF90ZXN0Ml9maW5hbF9yZXZpc2VkYCBzdHlsZSBkaXJlY3RvcmllcyBmb3IgZm9ybWFsIHdvcmsuIFVzZSBzdGFibGUgcnVuIElEcyBhbmQgbWFuaWZlc3RzIGluc3RlYWQuCg==
+# Scientific Run Contract
+
+## Run identity
+
+Use a collision-resistant stable form such as `YYYYMMDDTHHMMSSZ-<short-id>`. A rerun with changed code, input, config, or seed receives a new `run_id`; use `parent_run_id` or comparison metadata to link it.
+
+## Required formal identities
+
+- Project and run IDs.
+- Code revision/version, source hash where needed, and dirty-worktree state.
+- Source snapshot or patch artifact when `dirty=true`.
+- Model name/version and governing-source identifiers.
+- Configuration path and SHA-256.
+- Input IDs, roles, paths, SHA-256, and units or unit-contract reference.
+- Environment/platform and dependency-lock identity.
+- Executed command, working-directory role, UTC start/end timestamps, exit code, stdout/stderr logs, elapsed time, and relevant resource/hardware identity.
+- Determinism declaration and random seeds.
+- Output IDs, roles, paths, SHA-256, and media types.
+- Validation report path/hash and overall status.
+- Any pre-approved requirement waiver identity, rationale, authority, and evidence; apply it by updating the verification matrix before execution and recording the affected check as `not-applicable` with a reason.
+- Supported claim IDs and known limitations.
+
+Paths in the manifest are relative to the run directory and must not escape it. External immutable inputs may use `uri` instead of `path`; retain their canonical content hash and acquisition/cache evidence. Formal outputs, config, logs, validation, source snapshots, and figure files remain local hashed artifacts.
+
+## Lifecycle
+
+```text
+planned -> running -> completed -> verified -> released
+                 \-> failed
+completed/verified -> superseded
+```
+
+`completed` means execution ended and expected artifacts exist. `verified` means every applicable required verification passed; a failed, partial, or not-run required check cannot be accepted after the fact. `released` requires a frozen artifact identity.
+
+Do not reuse a run ID when promoting an exploratory result whose original code, inputs, config, environment, seeds, command, logs, and outputs cannot all be frozen exactly. If they can be frozen, complete the formal bundle under the same ID before it is cited; otherwise rerun under a new ID linked with `parent_run_id`.
+
+## Output tiers
+
+- `tmp/`: disposable intermediates, never a report source.
+- `runs/<run_id>/`: immutable formal run bundle after verification.
+- `releases/<release-id>/`: selected, frozen deliverables referencing run IDs.
+
+Do not create new `output_test2_final_revised` style directories for formal work. Use stable run IDs and manifests instead.

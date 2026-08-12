@@ -1,1 +1,42 @@
-IyBQcm9qZWN0IENvZGV4IEVudHJ5CgrmnKzmlofku7blj6rkv53nlZnpobnnm67nibnmnInovrnnlYzlkowgU291cmNlIG9mIFRydXRo44CC6YCa55So5byA5Y+R44CB6KeE5YiS5LiO5paH5Lu25rK755CG5rWB56iL55Sx5YWo5bGA6KeE5YiZ5ZKMIHNraWxscyDmj5DkvpvjgIIKCiMjIFJlYWQgT3JkZXIKCjEuIGAuY29kZXgvV09SS1NQQUNFX1JVTEVTLm1kYO+8iOiLpeWtmOWcqO+8iQoyLiBgZG9jcy9rbm93bGVkZ2UvaW5kZXgubWRg77yI6Iul5a2Y5Zyo77yJCjMuIGAuY29kZXgtbWVtb3J5L1JFQURNRS5tZGDvvIjoi6XlrZjlnKjvvJvlj6ror7vlj5blvZPliY3ku7vliqHnm7jlhbPpk77mjqXvvIkKNC4g5b2T5YmN5Lu75Yqh5a+55bqU55qEIHBsYW7jgIFzcGVj44CB5a6e546w5ZKM5rWL6K+VCgojIyBTb3VyY2UgT2YgVHJ1dGgKCi0g6aG555uu55uu5qCH5LiO5a6M5oiQ5qCH5YeG77yaYHtwYXRofWAKLSDlvZPliY3orqHliJLvvJpge3BhdGh9YAotIOmihuWfn+efpeivhuWFpeWPo++8mmB7cGF0aH1gCi0g5pWw5o2u5LiO5o6l5Y+j5aWR57qm77yaYHtwYXRofWAKLSDpqozor4HlhaXlj6PvvJpge2NvbW1hbmQgb3IgcGF0aH1gCgojIyBQcm9qZWN0IEJvdW5kYXJpZXMKCi0gYHtydW50aW1lLCBkZXBlbmRlbmN5LCBsaWNlbnNlLCBkYXRhLCB1bml0LCBjb25maWRlbnRpYWxpdHksIG9yIGV4dGVybmFsLXN5c3RlbSBib3VuZGFyeX1gCi0gYHtwYXRocyBvciBhcnRpZmFjdHMgdGhhdCBtdXN0IG5vdCBiZSBlZGl0ZWQgb3IgY29tbWl0dGVkfWAKLSBge3Byb2plY3Qtc3BlY2lmaWMgZmFpbHVyZSBhbmQgY29tcGF0aWJpbGl0eSBydWxlc31gCgojIyBXb3JrZmxvdyBSb3V0ZXMKCi0g6auY6aOO6Zmp5Luj56CB5pS55Yqo5L2/55SoIGAkc3BlYy1jb2Rpbmdg44CCCi0g5aSa6Zi25q616ZW/5pyf5bel5L2c5L2/55SoIGAkbGF5ZXJlZC1wcm9qZWN0LXBsYW5uaW5nYOOAggotIOaWh+aho+eJiOacrOWSjOi1hOaWmeaAu+e0ouW8leayu+eQhuS9v+eUqCBgJGZpbGUtc3RhdHVzLWdvdmVybmFuY2Vg44CCCi0g6ZW/5pyf5paH54yu6K+t5paZ44CBWm90ZXJv44CB6K+B5o2u5Y2h5ZKM5byV55So6Zet546v5L2/55SoIGAkcmVzZWFyY2gtY29ycHVzLXBpcGVsaW5lYOOAggotIOi/m+WFpeavlOi+g+OAgeaKpeWRiuaIluWGs+etlueahOenkeeglOiuoeeul+S9v+eUqCBgJHNjaWVudGlmaWMtZXhwZXJpbWVudC1nb3Zlcm5hbmNlYOOAggotIOWRqOaKpeOAgemYtuauteaAu+e7k+WSjOWPkeW4g+aKpeWRiuS9v+eUqCBgJHZlcmlmaWVkLXByb2plY3QtcmVwb3J0aW5nYO+8jOW5tuS7pemhueebruS6i+Wunua6kOS4uuS+neaNruOAggoKIyMgVmVyaWZpY2F0aW9uCgotIGB7Zm9jdXNlZCB0ZXN0L2xpbnQvdHlwZS9mb3JtYXQgY29tbWFuZHN9YAotIGB7YWNjZXB0YW5jZSBldmlkZW5jZSBhbmQgb3V0cHV0IGxvY2F0aW9uc31gCgojIyBDb21taXQgQm91bmRhcmllcwoKLSBge3Byb2plY3Qtc3BlY2lmaWMgY29tbWl0LCBsYXJnZS1maWxlLCBiaW5hcnksIG9yIGdlbmVyYXRlZC1vdXRwdXQgcnVsZXN9YAo=
+# Project Codex Entry
+
+本文件只保留项目特有边界和 Source of Truth。通用开发、规划与文件治理流程由全局规则和 skills 提供。
+
+## Read Order
+
+1. `.codex/WORKSPACE_RULES.md`（若存在）
+2. `docs/knowledge/index.md`（若存在）
+3. `.codex-memory/README.md`（若存在；只读取当前任务相关链接）
+4. 当前任务对应的 plan、spec、实现和测试
+
+## Source Of Truth
+
+- 项目目标与完成标准：`{path}`
+- 当前计划：`{path}`
+- 领域知识入口：`{path}`
+- 数据与接口契约：`{path}`
+- 验证入口：`{command or path}`
+
+## Project Boundaries
+
+- `{runtime, dependency, license, data, unit, confidentiality, or external-system boundary}`
+- `{paths or artifacts that must not be edited or committed}`
+- `{project-specific failure and compatibility rules}`
+
+## Workflow Routes
+
+- 高风险代码改动使用 `$spec-coding`。
+- 多阶段长期工作使用 `$layered-project-planning`。
+- 文档版本和资料总索引治理使用 `$file-status-governance`。
+- 长期文献语料、Zotero、证据卡和引用闭环使用 `$research-corpus-pipeline`。
+- 进入比较、报告或决策的科研计算使用 `$scientific-experiment-governance`。
+- 周报、阶段总结和发布报告使用 `$verified-project-reporting`，并以项目事实源为依据。
+
+## Verification
+
+- `{focused test/lint/type/format commands}`
+- `{acceptance evidence and output locations}`
+
+## Commit Boundaries
+
+- `{project-specific commit, large-file, binary, or generated-output rules}`

@@ -1,1 +1,57 @@
-IyA86aG555uu5oiW6Zi25q61PiDnirbmgIHmiqXlkYoKCi0g5oql5ZGK5ZGo5pyf77yaYDxzdGFydD4g4oCUIDxlbmQ+YAotIOivgeaNruaIquatou+8mmA8dGltZXN0YW1wPmAKLSDopobnm5bojIPlm7TvvJpgPHByb2plY3RzL3N0YWdlcz5gCi0g5Y+v57yW6L6R5Li75rqQ77yaYDxwYXRoPmAKLSDmtL7nlJ/moLzlvI/vvJpgPHBhdGhzIG9yIG5vbmU+YAotIOaAu+S9k+eKtuaAge+8mmA8Y29tcGxldGVkfGFjdGl2ZXxibG9ja2VkfHBlbmRpbmctZGVjaXNpb258dW5rbm93bj5gCi0g6IGa5ZCI6KeE5YiZ77yaYDx3aHkgdGhpcyBzdGF0dXMgY29udHJvbHMgdGhlIG5leHQgYWNjZXB0YW5jZSBhY3Rpb24+YAoKIyMg54q25oCB5LiO6K+B5o2u5pGY6KaBCgp8IOeKtuaAgSB8IOaVsOmHjyB8IOivtOaYjiB8CnwgLS0tIHwgLS0tOiB8IC0tLSB8CgojIyDmnKzmnJ/lrozmiJAKCnwg5LqL6aG5IHwg57uT5p6cIHwg6K+B5o2uIHwKfCAtLS0gfCAtLS0gfCAtLS0gfAoKIyMg6L+b6KGM5LitCgp8IOS6i+mhuSB8IOW9k+WJjeeKtuaAgSB8IOS4i+S4gOmqjOaUtueCuSB8IOivgeaNriB8CnwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwKCiMjIOacquWujOaIkOOAgemYu+WhnuS4juW+heWGs+etlgoKfCDkuovpobkgfCDnsbvlnosgfCDlrp7pmYXpl7jpl6ggfCDmiYDpnIDlhrPnrZbmiJblpJbpg6jlj5jljJYgfCDor4Hmja4gfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CgojIyDorqHliJLigJTpqozor4HmiJbor4Hmja7lhrLnqoEKCnwg5LqL6aG5IHwg6K6h5YiSL+iusOW9leeKtuaAgSB8IOmqjOivgS/kuovlrp7nirbmgIEgfCDlvZPliY3miqXlkYrnirbmgIEgfCDlpITnva4gfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CgojIyDlhbPplK7nu5Pmnpzlj4rlhbbovrnnlYwKCnwg57uT5p6cIHwg5p2h5Lu2L+WNleS9jSB8IHJ1biDmiJbmnaXmupAgfCDpqozor4HnirbmgIEgfCDlsYDpmZAgfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CgojIyDpo47pmanlj5jljJYKCnwg6aOO6ZmpIHwg5Y+Y5YyWIHwg5b2x5ZONIHwg6K+B5o2uIHwg5bqU5a+5IHwKfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfAoKIyMg5LiL5LiA6Zi25q615bu66K6uCgoxLiBgPHJlY29tbWVuZGF0aW9uPmAKCiMjIOivgeaNruimhueblue8uuWPowoKLSBgPHVua25vd24vc3RhbGUvY29uZmxpY3RpbmcgZXZpZGVuY2U+YAoKIyMg5q2j5byP5Lqn54mpCgp8IOS6p+eJqSB8IOi6q+S7vS/nirbmgIEgfCDot6/lvoQgfCDpqozor4EgfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8Cg==
+# <项目或阶段> 状态报告
+
+- 报告周期：`<start> — <end>`
+- 证据截止：`<timestamp>`
+- 覆盖范围：`<projects/stages>`
+- 可编辑主源：`<path>`
+- 派生格式：`<paths or none>`
+- 总体状态：`<completed|active|blocked|pending-decision|unknown>`
+- 聚合规则：`<why this status controls the next acceptance action>`
+
+## 状态与证据摘要
+
+| 状态 | 数量 | 说明 |
+| --- | ---: | --- |
+
+## 本期完成
+
+| 事项 | 结果 | 证据 |
+| --- | --- | --- |
+
+## 进行中
+
+| 事项 | 当前状态 | 下一验收点 | 证据 |
+| --- | --- | --- | --- |
+
+## 未完成、阻塞与待决策
+
+| 事项 | 类型 | 实际闸门 | 所需决策或外部变化 | 证据 |
+| --- | --- | --- | --- | --- |
+
+## 计划—验证或证据冲突
+
+| 事项 | 计划/记录状态 | 验证/事实状态 | 当前报告状态 | 处置 |
+| --- | --- | --- | --- | --- |
+
+## 关键结果及其边界
+
+| 结果 | 条件/单位 | run 或来源 | 验证状态 | 局限 |
+| --- | --- | --- | --- | --- |
+
+## 风险变化
+
+| 风险 | 变化 | 影响 | 证据 | 应对 |
+| --- | --- | --- | --- | --- |
+
+## 下一阶段建议
+
+1. `<recommendation>`
+
+## 证据覆盖缺口
+
+- `<unknown/stale/conflicting evidence>`
+
+## 正式产物
+
+| 产物 | 身份/状态 | 路径 | 验证 |
+| --- | --- | --- | --- |

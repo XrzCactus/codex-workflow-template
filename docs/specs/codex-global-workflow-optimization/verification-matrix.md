@@ -1,1 +1,13 @@
-IyDpqozor4Hnn6npmLUKCnwg6ZyA5rGCIHwg6aqM6K+B5pa55rOVIHwg6aKE5pyf6K+B5o2uIHwg54q25oCBIHwKfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfAp8IGBHV0YtMDAxLDAwMiwwMDQuLjAwNmAgfCDmlofnjK4gc2tpbGwg57uT5p6E44CB5om55qyhL3JlZ2lzdHJ5L+WFqOaWhy9ldmVudC/ogZTlkIjpl6jmraPlj43kvovjgIFab3Rlcm8gc3RhdHVzIHwgYHNjcmlwdHMvdGVzdF93b3JrZmxvd19za2lsbF9jb250cmFjdHMucHlg44CB5pys5py656eB5pyJ6aqM5pS26K6w5b2VIHwgYHBhc3NlZGAgfAp8IGBHV0YtMDAzYCB8IEJldHRlciBCaWJUZVgg5YyF5p2l5rqQ44CB5YW85a656IyD5Zu05LiOIFNIQS0yNTbvvJvlronoo4XjgIHph43lkK/jgIHmiYvlt6Xlr7zlh7ogfCDmnKzmnLrnp4HmnIkgWm90ZXJvIOeKtuaAgeiusOW9le+8m+S4pOasoSA3MjAg5p2hIEJldHRlciBCaWJUZVgg5a+85Ye65a2X6IqC5LiA6Ie0IHwgYHBhc3NlZGAgfAp8IGBHV0YtMTAxLi4xMDRgIHwg5q2j5byPIHJ1biDmraPlj43kvovjgIF2YWxpZGF0aW9uIHJlcG9ydOOAgeWbvuihqOiwseezu+S4juenkeWtpumqjOivgea4heWNlSB8IGBzY3JpcHRzL3Rlc3Rfd29ya2Zsb3dfc2tpbGxfY29udHJhY3RzLnB5YCB8IGBwYXNzZWRgIHwKfCBgR1dGLTIwMS4uMjA0YCB8IOS6i+Wunua6kOWPkeeOsOWbnuW9kuOAgWV2aWRlbmNlIGxlZGdlciDmraPlj43kvovjgIHmiqXlkYrmqKHmnb/lkozoh6rliqjljJblj6ror7vlrqHmn6UgfCDlm57lvZLohJrmnKzjgIHoh6rliqjljJblrprkuYnjgIHmnKzmnLrnp4HmnInpqozmlLborrDlvZUgfCBgcGFzc2VkYCB8CnwgYEdXRi0zMDFgIHwgYHF1aWNrX3ZhbGlkYXRlLnB5YCDpqozor4HkuInkuKogc2tpbGwgfCB2YWxpZGF0b3Igb3V0cHV0IHwgYHBhc3NlZGAgfAp8IGBHV0YtMzAyYCB8IHJlcG8vZ2xvYmFsIOmAkuW9kiBTSEEtMjU2IOWvueavlCB8IGB+Ly5jb2RleC9iYWNrdXBzLypza2lsbCptYW5pZmVzdCouanNvbmAgfCBgcGFzc2VkYCB8CnwgYEdXRi0zMDNgIHwg5YWo5bGA5YWl5Y+j5Lq65bel5a6h5p+l5ZKM6Kem5Y+R5Zy65pmv5rWL6K+VIHwgYHRlbXBsYXRlcy9nbG9iYWwvQUdFTlRTLm1kYOOAgeacrOacuuengeaciemqjOaUtuiusOW9lSB8IGBwYXNzZWRgIHwKfCBgR1dGLTMwNGAgfCDlpIfku73lrZjlnKjmgKfjgIHmlY/mhJ/lrZfmrrXlkoznjrDmnIkgZGlmZiDkv53nlZnmo4Dmn6UgfCBgfi8uY29kZXgvYmFja3Vwcy9g44CBZ2l0IHN0YXR1cyB8IGBwYXNzZWRgIHwKfCDot6jpobnnm67lpI3nlKggfCDlm5vnsbvku6Pooajpobnnm64gcmVhZC1vbmx5IHByZWZsaWdodCB8IGB+Ly5jb2RleC9sb2NhbC9nbG9iYWwtd29ya2Zsb3ctb3B0aW1pemF0aW9uLWFjY2VwdGFuY2UubWRgIHwgYHBhc3NlZC13aXRoLXByb2plY3QtZ2Fwc2AgfAo=
+# 验证矩阵
+
+| 需求 | 验证方法 | 预期证据 | 状态 |
+| --- | --- | --- | --- |
+| `GWF-001,002,004..006` | 文献 skill 结构、批次/registry/全文/event/联合门正反例、Zotero status | `scripts/test_workflow_skill_contracts.py`、本机私有验收记录 | `passed` |
+| `GWF-003` | Better BibTeX 包来源、兼容范围与 SHA-256；安装、重启、手工导出 | 本机私有 Zotero 状态记录；两次 720 条 Better BibTeX 导出字节一致 | `passed` |
+| `GWF-101..104` | 正式 run 正反例、validation report、图表谱系与科学验证清单 | `scripts/test_workflow_skill_contracts.py` | `passed` |
+| `GWF-201..204` | 事实源发现回归、evidence ledger 正反例、报告模板和自动化只读审查 | 回归脚本、自动化定义、本机私有验收记录 | `passed` |
+| `GWF-301` | `quick_validate.py` 验证三个 skill | validator output | `passed` |
+| `GWF-302` | repo/global 递归 SHA-256 对比 | `~/.codex/backups/*skill*manifest*.json` | `passed` |
+| `GWF-303` | 全局入口人工审查和触发场景测试 | `templates/global/AGENTS.md`、本机私有验收记录 | `passed` |
+| `GWF-304` | 备份存在性、敏感字段和现有 diff 保留检查 | `~/.codex/backups/`、git status | `passed` |
+| 跨项目复用 | 四类代表项目 read-only preflight | `~/.codex/local/global-workflow-optimization-acceptance.md` | `passed-with-project-gaps` |

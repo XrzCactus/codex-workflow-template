@@ -1,1 +1,36 @@
-IyBDb2RleCDlhajlsYDnp5HnoJTlt6XkvZzmtYHkvJjljJbmgLvorqHliJIKCiMjIOmhueebruS4gOWPpeivneebruaghwoKLSDlsIbnjrDmnInnp5HnoJTjgIHku6PnoIHjgIHlhpnkvZzlkozmgLvnu5Pog73lipvmlbTlkIjkuLrlj6/ot6jpobnnm67osIPnlKjjgIHlj6/ov73muq/lkozlj6/pqozor4HnmoTlhajlsYDlt6XkvZzmtYHjgIIKCiMjIOW9k+WJjemYtuautQoKLSDpmLbmrrUgSUTvvJpgMDVgCi0g6Zi25q615ZCN56ew77yaYOWFqOWxgOmbhuaIkOS4jui3qOmhueebrumqjOaUtmAKLSDpmLbmrrXnirbmgIHvvJpgY29tcGxldGVkYAoKIyMgTDEg6Zi25q615oC76KGoCgp8IOmYtuautSBJRCB8IOmYtuauteWQjeensCB8IOmYtuauteebruaghyB8IOS4u+imgeS6p+eJqSB8IOeKtuaAgSB8IOmYtuauteebruW9lSB8CnwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwKfCBgMDFgIHwg5Z+657q/5LiO5paH54yu5rK755CGIHwg5Ya757uT5Z+657q/77yM5a6M5oiQIFpvdGVyby9CQlQg5ZKM6Lqr5Lu95rK755CGIHwg6KeE5qC844CB5aSH5Lu944CBWm90ZXJvIOWfuue6v+OAgeayu+eQhuaooeadvyB8IGBjb21wbGV0ZWRgIHwgW2AwMV/ln7rnur/kuI7mlofnjK7msrvnkIYvYF0oLi8wMV/ln7rnur/kuI7mlofnjK7msrvnkIYvKSB8CnwgYDAyYCB8IOaWh+eMrue8luaOkuaKgOiDvSB8IOS4suiBlOajgOe0ouOAgeWFpeW6k+OAgeivgeaNruS4juWGmeS9nCB8IGByZXNlYXJjaC1jb3JwdXMtcGlwZWxpbmVgIHwgYGNvbXBsZXRlZGAgfCBbYDAyX+aWh+eMrue8luaOkuaKgOiDvS9gXSguLzAyX+aWh+eMrue8luaOkuaKgOiDvS8pIHwKfCBgMDNgIHwg56eR56CU6K+V6aqM5rK755CGIHwg5qCH5YeG5YyWIHJ1buOAgemqjOivgeS4juWbvuihqOiwseezuyB8IGBzY2llbnRpZmljLWV4cGVyaW1lbnQtZ292ZXJuYW5jZWAgfCBgY29tcGxldGVkYCB8IFtgMDNf56eR56CU6K+V6aqM5rK755CGL2BdKC4vMDNf56eR56CU6K+V6aqM5rK755CGLykgfAp8IGAwNGAgfCDkuovlrp7pqbHliqjmiqXlkYogfCDku47kuovlrp7mupDnlJ/miJDnirbmgIHkuI7lj5HluIPmiqXlkYogfCBgdmVyaWZpZWQtcHJvamVjdC1yZXBvcnRpbmdgIHwgYGNvbXBsZXRlZGAgfCBbYDA0X+S6i+WunumpseWKqOaKpeWRii9gXSguLzA0X+S6i+WunumpseWKqOaKpeWRii8pIHwKfCBgMDVgIHwg5YWo5bGA6ZuG5oiQ5LiO6Leo6aG555uu6aqM5pS2IHwg5ZCM5q2l5YWo5bGA5YWl5Y+j5bm26Leo6aG555uu6aqM6K+BIHwg5a6J6KOF5Ymv5pys44CB6Ieq5Yqo5YyW44CB6aqM5pS25oql5ZGKIHwgYGNvbXBsZXRlZGAgfCBbYDA1X+WFqOWxgOmbhuaIkOS4jui3qOmhueebrumqjOaUti9gXSguLzA1X+WFqOWxgOmbhuaIkOS4jui3qOmhueebrumqjOaUti8pIHwKCiMjIOiuoeWIkuayu+eQhuinhOWImQoKLSDmnKzmlofku7blj6rnrqHnkIbmgLvkvZPpmLbmrrXvvJvmiafooYznu4boioLov5vlhaXlvZPliY3pmLbmrrUgYHBsYW4ubWRgIOWSjCBgdG9kby5tZGDjgIIKLSDmqKHmnb/ku5PkuLrlj6/lpI3nlKjotYTkuqcgU291cmNlIG9mIFRydXRo77yb5pys5py65YWo5bGA55uu5b2V5piv5a6J6KOF5Ymv5pys44CCCi0g5LiN6YeN572u5oiW6KaG55uW5pys5LuT5bey5pyJ5pyq5o+Q5Lqk5pS55Yqo44CCCi0g6Zi25q615a6M5oiQ5ZCO5L+d55WZIHRvZG8g5L2c5Li65a6h5p+l5b+r54Wn44CCCgojIyDnirbmgIHlj5jmm7TorrDlvZUKCnwg5pel5pyfIHwg5Y+Y5pu0IHwg6K+05piOIHwKfCAtLS0gfCAtLS0gfCAtLS0gfAp8IGAyMDI2LTA4LTEyYCB8IOWIm+W7uuiuoeWIkiB8IOeUqOaIt+aOiOadg+aMieaOqOiNkOmhuuW6j+WujOaVtOWunuaWve+8jOW5tuWQr+eUqOWPr+aBouWkjeebruagh+OAgiB8CnwgYDIwMjYtMDgtMTJgIHwg6L+b5YWl6Zi25q61IDA1IHwg5LiJ5LiqIHNraWxs44CB56eR56CU6aqM6K+B6KGl5by65ZKM5LqL5a6e5oql5ZGK5aWR57qm5a6M5oiQ77yb5YWo5bGA5ZCM5q2l5LiO6Leo6aG555uu5Y+q6K+76aqM5pS26YCa6L+H77yM562J5b6FIEJldHRlciBCaWJUZVggVUkg5a6J6KOF56Gu6K6k44CCIHwKfCBgMjAyNi0wOC0xMmAgfCDlrozmiJDpmLbmrrUgMDUgfCBCZXR0ZXIgQmliVGVYIDkuMC4yNyDnu48gWm90ZXJvIOaPkuS7tueuoeeQhuWZqOWuieijheW5tumHjeWQr+eUn+aViO+8m+S4pOasoSA3MjAg5p2h5a+85Ye65a2X6IqC5LiA6Ie077yM5YWo6YOo5YWo5bGA6aqM5pS26Zeo5YWz6Zet44CCIHwK
+# Codex 全局科研工作流优化总计划
+
+## 项目一句话目标
+
+- 将现有科研、代码、写作和总结能力整合为可跨项目调用、可追溯和可验证的全局工作流。
+
+## 当前阶段
+
+- 阶段 ID：`05`
+- 阶段名称：`全局集成与跨项目验收`
+- 阶段状态：`completed`
+
+## L1 阶段总表
+
+| 阶段 ID | 阶段名称 | 阶段目标 | 主要产物 | 状态 | 阶段目录 |
+| --- | --- | --- | --- | --- | --- |
+| `01` | 基线与文献治理 | 冻结基线，完成 Zotero/BBT 和身份治理 | 规格、备份、Zotero 基线、治理模板 | `completed` | [`01_基线与文献治理/`](./01_基线与文献治理/) |
+| `02` | 文献编排技能 | 串联检索、入库、证据与写作 | `research-corpus-pipeline` | `completed` | [`02_文献编排技能/`](./02_文献编排技能/) |
+| `03` | 科研试验治理 | 标准化 run、验证与图表谱系 | `scientific-experiment-governance` | `completed` | [`03_科研试验治理/`](./03_科研试验治理/) |
+| `04` | 事实驱动报告 | 从事实源生成状态与发布报告 | `verified-project-reporting` | `completed` | [`04_事实驱动报告/`](./04_事实驱动报告/) |
+| `05` | 全局集成与跨项目验收 | 同步全局入口并跨项目验证 | 安装副本、自动化、验收报告 | `completed` | [`05_全局集成与跨项目验收/`](./05_全局集成与跨项目验收/) |
+
+## 计划治理规则
+
+- 本文件只管理总体阶段；执行细节进入当前阶段 `plan.md` 和 `todo.md`。
+- 模板仓为可复用资产 Source of Truth；本机全局目录是安装副本。
+- 不重置或覆盖本仓已有未提交改动。
+- 阶段完成后保留 todo 作为审查快照。
+
+## 状态变更记录
+
+| 日期 | 变更 | 说明 |
+| --- | --- | --- |
+| `2026-08-12` | 创建计划 | 用户授权按推荐顺序完整实施，并启用可恢复目标。 |
+| `2026-08-12` | 进入阶段 05 | 三个 skill、科研验证补强和事实报告契约完成；全局同步与跨项目只读验收通过，等待 Better BibTeX UI 安装确认。 |
+| `2026-08-12` | 完成阶段 05 | Better BibTeX 9.0.27 经 Zotero 插件管理器安装并重启生效；两次 720 条导出字节一致，全部全局验收门关闭。 |

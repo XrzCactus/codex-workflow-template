@@ -1,1 +1,36 @@
-IyBBdWRpdCBSZXBvcnQgVGVtcGxhdGUKCmBgYG1kCiMgTGl0ZXJhdHVyZSBSZXZpZXcgQXVkaXQKCiMjIE92ZXJhbGwgU3RhdHVzCgotIFN0YXR1czogYHBhc3NgIC8gYHBhc3Mtd2l0aC13YXJuaW5nc2AgLyBgcmV2aXNpb24tcmVxdWlyZWRgCi0gQXVkaXQgc2NvcGU6Ci0gTWlzc2luZyBhdWRpdCBpbnB1dHM6CgojIyBGaW5kaW5ncwoKfCBJRCB8IFNldmVyaXR5IHwgTG9jYXRpb24gfCBGaW5kaW5nIHwgRXZpZGVuY2UgfCBXaHkgaXQgbWF0dGVycyB8IFJvdXRlIGJhY2sgdG8gfCBSZWNvbW1lbmRlZCBhY3Rpb24gfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CgojIyBPcGVuIFF1ZXN0aW9ucyBBbmQgQXNzdW1wdGlvbnMKCi0KCiMjIENvdmVyYWdlIEFuZCBUcmFjZWFiaWxpdHkgU3VtbWFyeQoKLSBDb3JlIGNsYWltcyBjaGVja2VkOgotIFVubWFwcGVkIGNsYWltczoKLSBNZXRob2QtZmFtaWx5IGdhcHM6Ci0gQ2l0YXRpb24gaXNzdWVzOgotIEZvcm11bGEgb3IgdmFyaWFibGUgaXNzdWVzOgoKIyMgUmVzaWR1YWwgUmlza3MKCi0KCiMjIFJlLUF1ZGl0IENvbmRpdGlvbnMKCi0KYGBgCg==
+# Audit Report Template
+
+```md
+# Literature Review Audit
+
+## Overall Status
+
+- Status: `pass` / `pass-with-warnings` / `revision-required`
+- Audit scope:
+- Missing audit inputs:
+
+## Findings
+
+| ID | Severity | Location | Finding | Evidence | Why it matters | Route back to | Recommended action |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Open Questions And Assumptions
+
+-
+
+## Coverage And Traceability Summary
+
+- Core claims checked:
+- Unmapped claims:
+- Method-family gaps:
+- Citation issues:
+- Formula or variable issues:
+
+## Residual Risks
+
+-
+
+## Re-Audit Conditions
+
+-
+```

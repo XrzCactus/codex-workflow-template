@@ -1,1 +1,126 @@
-IyDmlofku7bnirbmgIHkuI7otYTmlpnntKLlvJXmsrvnkIYKCui/meWll+inhOWImeeUqOS6jumVv+acn+mhueebruS4reS4jeaWreWinuWKoOOAgei/reS7o+OAgeabv+S7o+WSjOW9kuaho+eahOS6uuW3peaWh+aho+OAguebruagh+aYr+iuqeWNj+S9nOiAheS7hemAmui/h+aWh+S7tuWQjeWSjOe7n+S4gOeZu+iusOihqO+8jOWwseiDveWIpOaWreW9k+WJjeW6lOivu+S7gOS5iOOAgeWTquS6m+aWh+S7tuS7jeWPr+WPguiAg+OAgeWTquS6m+eJiOacrOWPqueUqOS6jui/vea6r+OAggoKIyMg5Lik5Liq5LqS6KGl57u05bqmCgotIOaWh+S7tueKtuaAgeWJjee8gOWbnuetlO+8mui/meS4quaWh+S7tueOsOWcqOaYr+WQpuacieaViOOAgeWkhOS6juWTquS4queUn+WRveWRqOacn+mYtuauteOAggotIOi1hOaWmeetiee6p+WbnuetlO+8mui/meS4quadkOaWmeiDveWQpuS9nOS4uuato+W8j+ivgeaNruOAgeWGhemDqOmcgOaxguOAgeajgOe0ouWvvOiIquaIluS4tOaXtuS6p+eJqeS9v+eUqOOAggoK5Lik6ICF5LiN6IO95LqS55u45pu/5Luj44CC5L6L5aaC77yM5LiA5Lu9IGAoTUFJTilgIFBSRCDlj6/ku6XmmK/lvZPliY3mnInmlYjnmoTlhoXpg6jpnIDmsYLvvIzkvYbku43kuI3og73kvZzkuLrlrabmnK/or4Hmja7jgIIKCiMjIOeKtuaAgeWumuS5iQoKfCDliY3nvIAgfCDnirbmgIEgfCDlrprkuYkgfCDlvLrliLbopoHmsYIgfAp8LS0tfC0tLXwtLS18LS0tfAp8IGAoTUFJTilgIHwgTWFpbiB8IOafkOS4gOaWh+aho+aXj+W9k+WJjeadg+WogeeJiOacrCB8IOWQjOS4gOaWh+aho+aXj+WQjOaXtuWPquiDveacieS4gOS4qiB8CnwgYChXSVApYCB8IFdvcmsgaW4gcHJvZ3Jlc3MgfCDlvZPliY3nvJbovpHkuK3nmoTlt6XkvZznqL8gfCDkuI3kvZzkuLrmraPlvI/nu5PorrrlhaXlj6MgfAp8IGAoUlZXKWAgfCBSZXZpZXcgfCDnrYnlvoXlrqHmn6XnmoTlgJnpgInlrprnqL8gfCDlrqHmn6Xnu5Pmnpzlm57lhpnnmbvorrDooaggfAp8IGAoUkVGKWAgfCBSZWZlcmVuY2UgfCDlvZPliY3mnInmlYjnmoTovoXliqnjgIHnn6npmLXjgIHor4Hmja7miJbor7TmmI7mlofku7YgfCDkuI3mm7/ku6PkuLvmlofmoaMgfAp8IGAoU1VQKWAgfCBTdXBlcnNlZGVkIHwg5pu+57uP5pyJ5pWI5L2G5bey6KKr5paw54mI5pys5pu/5LujIHwg55m76K6w5piO56Gu5ZCO57un5paH5Lu2IHwKfCBgKEFSQylgIHwgQXJjaGl2ZSB8IOWOhuWPsuW/q+eFp+aIlue7k+adn+mYtuauteiusOW9lSB8IOS7heeUqOS6jui/vea6ryB8CnwgYChWT0lEKWAgfCBJbnZhbGlkIHwg5a2Y5Zyo5bey55+l6ZSZ6K+v5oiW56aB5q2i57un57ut5L2/55SoIHwg55m76K6w5L2c5bqf5Y6f5Zug5ZKM5pu/5Luj5paH5Lu2IHwKCuWFuOWei+eUn+WRveWRqOacn++8mgoKYGBgdGV4dAooV0lQKSAtPiAoUlZXKSAtPiAoTUFJTikgLT4gKFNVUCkgLT4gKEFSQykKICAgICAgICAgICAgICAgICAgICAgfAogICAgICAgICAgICAgICAgICAgICAtPiAoVk9JRCkKYGBgCgrkuI3opoHmioogYChTVVApYCDlkowgYChWT0lEKWAg5re35Li65LiA6LCI44CC5Y6G5Y+y54mI5pys6YCa5bi45pivIGAoU1VQKWAg5oiWIGAoQVJDKWDvvJvlj6rmnInlhoXlrrnlrZjlnKjlt7Lnn6XplJnor6/ml7bmiY3kvb/nlKggYChWT0lEKWDjgIIKCiMjIOaWh+aho+aXjwoK4oCc5ZCM5LiA5paH5qGj5peP4oCd5oyH5om/5ouF5ZCM5LiA56eN5p2D5aiB6IGM6LSj55qE5LiA57uE54mI5pys77yM5L6L5aaC77yaCgotIOeglOeptue7vOi/sOato+aWh++8mwotIOeglOeptue7vOi/sOe7k+aehOaPkOe6su+8mwotIOmhueebrumcgOaxguinhOagvO+8mwotIOafkOS4k+mimOaWueazleefqemYte+8mwotIOafkOmYtuauteaxh+aKpeadkOaWmeOAggoK5LiA5Liq55uu5b2V5Y+v5Lul5pyJ5aSa5LiqIGAoTUFJTilg77yM5YmN5o+Q5piv5a6D5Lus5bGe5LqO5LiN5ZCM5paH5qGj5peP44CC5q+P5Liq5paH5qGj5peP5Y+q6IO95pyJ5LiA5Liq5b2T5YmNIGAoTUFJTilg44CCCgojIyDpgILnlKjojIPlm7TkuI7kvovlpJYKCuS8mOWFiOe7meS6uuW3peW9ouaIkOOAgeWuueaYk+WHuueOsOeJiOacrOernuS6ieeahCBNYXJrZG93biDmlofmoaPliqDnirbmgIHliY3nvIDjgIIKCuS7peS4i+WGheWuuem7mOiupOS4jeWKoOWJjee8gO+8mgoKLSBgUkVBRE1FLm1kYOOAgWBBR0VOVFMubWRg44CBYHBsYW4ubWRg44CBYHRvZG8ubWRg44CB6aG555uu5oC757Si5byV562J5Zu65a6a5YWl5Y+j77ybCi0gUERG44CBRE9DWOOAgVhMUy9DU1bjgIFCaWJUZVjjgIFSSVMg562J5Y6f5aeL6K+B5o2u5oiW5pWw5o2u77ybCi0gWm90ZXJvIOmZhOS7tuOAgUpTT04gbWFuaWZlc3TjgIFoYXNoIOWSjOacuuWZqOeUn+aIkOS4remXtOS7tu+8mwotIOS9v+eUqOeos+WumiBQYXBlciBJRCDnmoTmlofnjK7ljaHvvJsKLSBgdG1wL2Ag5LiL5Y+v5YaN55Sf5paH5Lu244CCCgojIyDnu5/kuIDnmbvorrDooagKCumVv+acn+mhueebruW6lOe7tOaKpOS4gOS4qumhueebrue6p+KAnOaWh+S7tuS4jui1hOaWmeaAu+e0ouW8leKAne+8jOS8mOWFiOaUvuWcqO+8mgoKYGRvY3Mv6aG555uu5paH5Lu25LiO6LWE5paZ5oC757Si5byVLm1kYAoK5a6D5ZCM5pe25om/5ouF77yaCgotIOmhueebruS4gOermeW8j+WFpeWPo++8mwotIOW9k+WJjSBzb3VyY2Ugb2YgdHJ1dGgg5riF5Y2V77ybCi0g5paH5Lu254q25oCB5a6a5LmJ77ybCi0g5paH5qGj5peP44CB54q25oCB5ZKM5ZCO57un5YWz57O755m76K6w77ybCi0g5aSW6YOo44CB5pys5Zyw44CB5YaF6YOo5ZKM5Li05pe25p2Q5paZ55m76K6w77ybCi0g6LWE5paZ562J57qn44CB5byV55So6L6555WM5ZKM5L+d5a+G6L6555WM77ybCi0g6YeN5aSN44CB6K+v5ZG95ZCN44CB57yW56CB5ZKM5p2l5rqQ57y65aSx562J5bey55+l6Zeu6aKY44CCCgrpmaTpnZ7pobnnm67mnInmmI7noa7nmoTni6znq4vnu7TmiqTpnIDmsYLvvIzkuI3lho3lubPooYznu7TmiqTnrKzkuozku70gYHNvdXJjZS1pbmRleC5tZGDjgILlt7LmnInntKLlvJXlkIjlubblkI7vvIzlj6/ku6Xkv53nlZnlhbzlrrnlhaXlj6PvvIzkvYblv4XpobvmjIflkJHpobnnm67mgLvntKLlvJXvvIzkuI3lho3lpI3liLbmuIXljZXmraPmlofjgIIKCuS9v+eUqCBb6aG555uu5paH5Lu25LiO6LWE5paZ5oC757Si5byV5qih5p2/XSguLi90ZW1wbGF0ZXMvcHJvamVjdC9kb2NzL+mhueebruaWh+S7tuS4jui1hOaWmeaAu+e0ouW8lS5tZCkg5Yid5aeL5YyW5paw6aG555uu44CCCgojIyDmnIDlsI/nmbvorrDlrZfmrrUKCnwg5a2X5q61IHwg6K+05piOIHwKfC0tLXwtLS18Cnwg5paH5qGj5pePL+adkOaWmSBJRCB8IOeos+Wumuagh+ivhiB8Cnwg5b2T5YmN5paH5Lu25ZCN5ZKM6Lev5b6EIHwg5ZCr54q25oCB5YmN57yA55qE55yf5a6e6Lev5b6EIHwKfCDnirbmgIEgfCBgTUFJTi9XSVAvUlZXL1JFRi9TVVAvQVJDL1ZPSURgIHwKfCDlvZPliY3kvZznlKggfCDkuLrku4DkuYjkv53nlZnjgIHnlLHosIHkvb/nlKggfAp8IOWQjue7p+aIluabv+S7o+aWh+S7tiB8IGBTVVAvVk9JRGAg5b+F5aGrIHwKfCDotYTmlpnnrYnnuqcgfCDpobnnm67lrprkuYnnmoTmraPlvI/or4Hmja7jgIHlhoXpg6jpnIDmsYLjgIHlr7zoiKrjgIHlt6XkvZzkuqfniannrYnnrYnnuqcgfAp8IOadpea6kOS4juW8leeUqOi+ueeVjCB8IOiDveWQpui/m+WFpeato+W8j+aKpeWRiuOAgeaYr+WQpumcgOimgeaguOmqjCB8Cnwg5pyA5ZCO5a6h5p+l5pel5pyfIHwg5pyA6L+R5LiA5qyh56Gu6K6k54q25oCB55qE5pel5pyfIHwKfCDlt7Lnn6Xpl67popggfCDplJnor6/jgIHnvLrlj6PjgIHkv53lr4bmiJblhbzlrrnmgKfor7TmmI4gfAoKIyMg6YeN5ZG95ZCN5rWB56iLCgoxLiDnm5jngrnlvZPliY3mlofku7bml4/lkowgc291cmNlIG9mIHRydXRo44CCCjIuIOW9ouaIkOaXp+i3r+W+hOWIsOaWsOi3r+W+hOeahOWujOaVtOaYoOWwhOOAggozLiDmo4Dmn6XmupDmlofku7blrZjlnKjjgIHnm67moIfmlofku7bkuI3lrZjlnKjjgIHmiYDmnInot6/lvoTkvY3kuo7pooTmnJ/pobnnm67lhoXjgIIKNC4g5Y6f5L2N6YeN5ZG95ZCN77yM5LiN5Yig6Zmk5pen5YaF5a6544CCCjUuIOWcqOWQjOS4gOi9ruabtOaWsCBNYXJrZG93biDpk77mjqXjgIHnuq/mlofmnKzot6/lvoTjgIHorqHliJLjgIFtZW1vcnkg5ZKM55m76K6w6KGo44CCCjYuIOaJq+aPj+aXp+aWh+S7tuWQjeaui+eVmeOAggo3LiDpqozor4HmiYDmnInnm7jlr7npk77mjqXjgIHmr4/kuKrmlofmoaPml4/nmoQgYChNQUlOKWAg5ZSv5LiA5oCn5ZKMIGBTVVAvVk9JRGAg5ZCO57un5YWz57O744CCCgrnirbmgIHph43lkb3lkI3kuI7pk77mjqXkv67lpI3lv4XpobvkvZzkuLrlkIzkuIDkuKrlj5jmm7TlrozmiJDjgILml6Dms5XlrozmlbTkv67lpI3pk77mjqXml7bvvIzkuI3lupTlj6rmlLnmlofku7blkI3jgIIKCiMjIE1hcmtkb3duIOmTvuaOpeinhOWImQoK5paH5Lu25ZCN5YmN57yA5YyF5ZCr5ZyG5ous5Y+344CCTWFya2Rvd24g6ZO+5o6l55uu5qCH5b+F6aG75L2/55So5bCW5ous5Y+35YyF6KO577yaCgpgYGBtZApb5b2T5YmN5oql5ZGKXSg8Li9yZXBvcnRzLyhNQUlOKeW9k+WJjeaKpeWRii5tZD4pCmBgYAoK5LiN6KaB5YaZ5oiQ77yaCgpgYGBtZApb5b2T5YmN5oql5ZGKXSguL3JlcG9ydHMvKE1BSU4p5b2T5YmN5oql5ZGKLm1kKQpgYGAKCiMjIOaUtuWPo+ajgOafpQoKLSDmlrDlu7rjgIHmlLnlkI3jgIHmm7/ku6PjgIHkvZzlup/lkozlvZLmoaPmlofku7bmmK/lkKblt7LnmbvorrDjgIIKLSDmr4/kuKrmlofmoaPml4/mmK/lkKblj6rmnInkuIDkuKogYChNQUlOKWDjgIIKLSBgKFNVUClgIOaYr+WQpuWGmeaYjuWQjue7p+aWh+S7tuOAggotIGAoVk9JRClgIOaYr+WQpuWGmeaYjuS9nOW6n+WOn+WboOWSjOabv+S7o+aWh+S7tuOAggotIOWbuuWumuWFpeWPo+WSjOWOn+Wni+ivgeaNruaYr+WQpumBv+WFjeS6huS4jeW/heimgemHjeWRveWQjeOAggotIOaYr+WQpuS7jeWtmOWcqOaXp+i3r+W+hOaIluaXoOaViCBNYXJrZG93biDpk77mjqXjgIIKLSDpobnnm67mgLvntKLlvJXjgIHpmLbmrrUgcGxhbuOAgW1lbW9yeSDlkozmraPlvI/miqXlkYrlhaXlj6PmmK/lkKbkuIDoh7TjgIIK
+# 文件状态与资料索引治理
+
+这套规则用于长期项目中不断增加、迭代、替代和归档的人工文档。目标是让协作者仅通过文件名和统一登记表，就能判断当前应读什么、哪些文件仍可参考、哪些版本只用于追溯。
+
+## 两个互补维度
+
+- 文件状态前缀回答：这个文件现在是否有效、处于哪个生命周期阶段。
+- 资料等级回答：这个材料能否作为正式证据、内部需求、检索导航或临时产物使用。
+
+两者不能互相替代。例如，一份 `(MAIN)` PRD 可以是当前有效的内部需求，但仍不能作为学术证据。
+
+## 状态定义
+
+| 前缀 | 状态 | 定义 | 强制要求 |
+|---|---|---|---|
+| `(MAIN)` | Main | 某一文档族当前权威版本 | 同一文档族同时只能有一个 |
+| `(WIP)` | Work in progress | 当前编辑中的工作稿 | 不作为正式结论入口 |
+| `(RVW)` | Review | 等待审查的候选定稿 | 审查结果回写登记表 |
+| `(REF)` | Reference | 当前有效的辅助、矩阵、证据或说明文件 | 不替代主文档 |
+| `(SUP)` | Superseded | 曾经有效但已被新版本替代 | 登记明确后继文件 |
+| `(ARC)` | Archive | 历史快照或结束阶段记录 | 仅用于追溯 |
+| `(VOID)` | Invalid | 存在已知错误或禁止继续使用 | 登记作废原因和替代文件 |
+
+典型生命周期：
+
+```text
+(WIP) -> (RVW) -> (MAIN) -> (SUP) -> (ARC)
+                     |
+                     -> (VOID)
+```
+
+不要把 `(SUP)` 和 `(VOID)` 混为一谈。历史版本通常是 `(SUP)` 或 `(ARC)`；只有内容存在已知错误时才使用 `(VOID)`。
+
+## 文档族
+
+“同一文档族”指承担同一种权威职责的一组版本，例如：
+
+- 研究综述正文；
+- 研究综述结构提纲；
+- 项目需求规格；
+- 某专题方法矩阵；
+- 某阶段汇报材料。
+
+一个目录可以有多个 `(MAIN)`，前提是它们属于不同文档族。每个文档族只能有一个当前 `(MAIN)`。
+
+## 适用范围与例外
+
+优先给人工形成、容易出现版本竞争的 Markdown 文档加状态前缀。
+
+以下内容默认不加前缀：
+
+- `README.md`、`AGENTS.md`、`plan.md`、`todo.md`、项目总索引等固定入口；
+- PDF、DOCX、XLS/CSV、BibTeX、RIS 等原始证据或数据；
+- Zotero 附件、JSON manifest、hash 和机器生成中间件；
+- 使用稳定 Paper ID 的文献卡；
+- `tmp/` 下可再生文件。
+
+## 统一登记表
+
+长期项目应维护一个项目级“文件与资料总索引”，优先放在：
+
+`docs/项目文件与资料总索引.md`
+
+它同时承担：
+
+- 项目一站式入口；
+- 当前 source of truth 清单；
+- 文件状态定义；
+- 文档族、状态和后继关系登记；
+- 外部、本地、内部和临时材料登记；
+- 资料等级、引用边界和保密边界；
+- 重复、误命名、编码和来源缺失等已知问题。
+
+除非项目有明确的独立维护需求，不再平行维护第二份 `source-index.md`。已有索引合并后，可以保留兼容入口，但必须指向项目总索引，不再复制清单正文。
+
+使用 [项目文件与资料总索引模板](../templates/project/docs/项目文件与资料总索引.md) 初始化新项目。
+
+## 最小登记字段
+
+| 字段 | 说明 |
+|---|---|
+| 文档族/材料 ID | 稳定标识 |
+| 当前文件名和路径 | 含状态前缀的真实路径 |
+| 状态 | `MAIN/WIP/RVW/REF/SUP/ARC/VOID` |
+| 当前作用 | 为什么保留、由谁使用 |
+| 后继或替代文件 | `SUP/VOID` 必填 |
+| 资料等级 | 项目定义的正式证据、内部需求、导航、工作产物等等级 |
+| 来源与引用边界 | 能否进入正式报告、是否需要核验 |
+| 最后审查日期 | 最近一次确认状态的日期 |
+| 已知问题 | 错误、缺口、保密或兼容性说明 |
+
+## 重命名流程
+
+1. 盘点当前文件族和 source of truth。
+2. 形成旧路径到新路径的完整映射。
+3. 检查源文件存在、目标文件不存在、所有路径位于预期项目内。
+4. 原位重命名，不删除旧内容。
+5. 在同一轮更新 Markdown 链接、纯文本路径、计划、memory 和登记表。
+6. 扫描旧文件名残留。
+7. 验证所有相对链接、每个文档族的 `(MAIN)` 唯一性和 `SUP/VOID` 后继关系。
+
+状态重命名与链接修复必须作为同一个变更完成。无法完整修复链接时，不应只改文件名。
+
+## Markdown 链接规则
+
+文件名前缀包含圆括号。Markdown 链接目标必须使用尖括号包裹：
+
+```md
+[当前报告](<./reports/(MAIN)当前报告.md>)
+```
+
+不要写成：
+
+```md
+[当前报告](./reports/(MAIN)当前报告.md)
+```
+
+## 收口检查
+
+- 新建、改名、替代、作废和归档文件是否已登记。
+- 每个文档族是否只有一个 `(MAIN)`。
+- `(SUP)` 是否写明后继文件。
+- `(VOID)` 是否写明作废原因和替代文件。
+- 固定入口和原始证据是否避免了不必要重命名。
+- 是否仍存在旧路径或无效 Markdown 链接。
+- 项目总索引、阶段 plan、memory 和正式报告入口是否一致。

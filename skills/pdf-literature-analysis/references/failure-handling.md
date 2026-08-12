@@ -1,1 +1,43 @@
-IyBGYWlsdXJlIEhhbmRsaW5nCgojIyBTY2FubmVkIE9yIExvdy1RdWFsaXR5IFBERnMKCi0gU3RhdGUgZXh0cmFjdGlvbiBsaW1pdGF0aW9ucyBhdCB0aGUgc3RhcnQgb2YgdGhlIGNhcmQuCi0gTmFycm93IGNsYWltcyB0byByZWFkYWJsZSB0ZXh0LCBmaWd1cmVzLCB0YWJsZXMsIG9yIG1ldGFkYXRhLgotIERvIG5vdCByZWNvbnN0cnVjdCB1bnJlYWRhYmxlIGZvcm11bGFzIG9yIHBhcmFtZXRlcnMgZnJvbSBjb250ZXh0LgotIFJlcXVlc3Qgb3IgcmVjb21tZW5kIE9DUi9tYW51YWwgcmV2aWV3IHdoZW4gdGhlIG1pc3NpbmcgY29udGVudCBpcyBjZW50cmFsLgoKIyMgTWlzc2luZyBNZXRhZGF0YQoKLSBSZWNvcmQgYOaXoOazleehruiupGAgd2hlbiB0aGUgUERGIGRvZXMgbm90IHByb3ZpZGUgcmVsaWFibGUgbWV0YWRhdGEuCi0gVXNlIGFuIGV4dGVybmFsIGF1dGhvcml0YXRpdmUgcmVjb3JkIG9ubHkgd2hlbiBicm93c2luZyBvciBtZXRhZGF0YSB2ZXJpZmljYXRpb24gaXMgYWxsb3dlZC4KLSBMYWJlbCBleHRlcm5hbCBtZXRhZGF0YSBmaWVsZHMgYW5kIHRoZWlyIHNvdXJjZTsgZG8gbm90IGJsZW5kIHRoZW0gaW52aXNpYmx5IHdpdGggUERGLWRlcml2ZWQgZmFjdHMuCgojIyBGb3JtdWxhLCBGaWd1cmUsIEFuZCBUYWJsZSBQcm9ibGVtcwoKLSBNYXJrIGdhcmJsZWQgc3ltYm9scyBg6ZyA5Lq65bel5aSN5qC4YC4KLSBQcmVzZXJ2ZSB0aGUgdmlzaWJsZSBlcXVhdGlvbiBudW1iZXIgZXZlbiB3aGVuIHRoZSBleHByZXNzaW9uIGlzIGluY29tcGxldGUuCi0gRG8gbm90IGluZmVyIGF4ZXMsIHVuaXRzLCBsZWdlbmRzLCBvciB2YWx1ZXMgZnJvbSBhbiB1bnJlYWRhYmxlIGltYWdlLgotIFJlY29yZCB3aGV0aGVyIGEgcmVzdWx0IGNhbWUgZnJvbSBib2R5IHRleHQsIGNhcHRpb24sIHRhYmxlLCBvciB2aXN1YWwgZXN0aW1hdGlvbi4KCiMjIEJyb2tlbiBSZWZlcmVuY2VzIFNlY3Rpb24KCi0gSW4gc3RhbmRhcmQgbW9kZSwgY2xhc3NpZnkgb25seSByZWNvZ25pemFibGUgcHJpb3JpdHkgcmVmZXJlbmNlcy4KLSBJbiBleGhhdXN0aXZlIG1vZGUsIGtlZXAgdW5yZWNvZ25pemVkIHJvd3MgYW5kIG1hcmsgdGhlbSBg5b6F5Yik5a6aYC4KLSBSZWNvcmQgbWlzc2luZyBwYWdlcyBvciBleHRyYWN0aW9uIGZhaWx1cmVzIGluIHRoZSBjYXJkLgoKIyMgUGFnZSBOdW1iZXIgQW1iaWd1aXR5CgotIFJlY29yZCBwcmludGVkIGFuZCBQREYgcGFnZSBudW1iZXJzIHdoZW4gdGhleSBkaWZmZXIuCi0gSWYgbmVpdGhlciBpcyBzdGFibGUsIHdyaXRlIGDpobXnoIHor4bliKvkuI3nqLPlrprvvIzpnIDkurrlt6XlpI3moLhgLgoKIyMgU3RvcCBDb25kaXRpb25zCgpTdG9wIG9yIG5hcnJvdyB0aGUgYW5hbHlzaXMgaWY6CgotIHRoZSBQREYgaXMgb3V0c2lkZSBwcm9qZWN0IHNjb3BlIG9yIHBlcm1pc3Npb24gYm91bmRhcmllcwotIGNvcnJ1cHRpb24gcHJldmVudHMgZXZpZGVuY2UtYmFja2VkIGNsYWltcwotIHRoZSByZXF1ZXN0ZWQgY29uY2x1c2lvbiB3b3VsZCByZXF1aXJlIGd1ZXNzaW5nCi0gdGhlIHBhcGVyIGlzIG9ubHkgYSBzZWNvbmRhcnkgY2l0YXRpb24gYW5kIHRoZSB0YXNrIHJlcXVpcmVzIHByaW1hcnkgZXZpZGVuY2UKClJldHVybiBhIHBhcnRpYWwgY2FyZCB3aXRoIGNvbmZpcm1lZCBjb250ZW50LCBsaW1pdGF0aW9ucywgYW5kIGEgcmVjb3ZlcnkgbGlzdCByYXRoZXIgdGhhbiBmYWJyaWNhdGluZyBjb21wbGV0ZW5lc3MuCg==
+# Failure Handling
+
+## Scanned Or Low-Quality PDFs
+
+- State extraction limitations at the start of the card.
+- Narrow claims to readable text, figures, tables, or metadata.
+- Do not reconstruct unreadable formulas or parameters from context.
+- Request or recommend OCR/manual review when the missing content is central.
+
+## Missing Metadata
+
+- Record `无法确认` when the PDF does not provide reliable metadata.
+- Use an external authoritative record only when browsing or metadata verification is allowed.
+- Label external metadata fields and their source; do not blend them invisibly with PDF-derived facts.
+
+## Formula, Figure, And Table Problems
+
+- Mark garbled symbols `需人工复核`.
+- Preserve the visible equation number even when the expression is incomplete.
+- Do not infer axes, units, legends, or values from an unreadable image.
+- Record whether a result came from body text, caption, table, or visual estimation.
+
+## Broken References Section
+
+- In standard mode, classify only recognizable priority references.
+- In exhaustive mode, keep unrecognized rows and mark them `待判定`.
+- Record missing pages or extraction failures in the card.
+
+## Page Number Ambiguity
+
+- Record printed and PDF page numbers when they differ.
+- If neither is stable, write `页码识别不稳定，需人工复核`.
+
+## Stop Conditions
+
+Stop or narrow the analysis if:
+
+- the PDF is outside project scope or permission boundaries
+- corruption prevents evidence-backed claims
+- the requested conclusion would require guessing
+- the paper is only a secondary citation and the task requires primary evidence
+
+Return a partial card with confirmed content, limitations, and a recovery list rather than fabricating completeness.

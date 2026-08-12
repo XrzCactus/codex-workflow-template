@@ -1,1 +1,20 @@
-IyDnp5HnoJTor5XpqozmsrvnkIbmiafooYzmuIXljZUKCiMjIE5vdwoKLSDml6DvvJvpmLbmrrXlt7LmlLblj6PjgIIKCiMjIE5leHQKCi0g5peg44CCCgojIyBCbG9ja2VkCgotIOaXoOOAggoKIyMgRG9uZQoKLSBbeF0g5Yid5aeL5YyWIHNraWxsIOS4jiBVSSBtZXRhZGF0YeOAggotIFt4XSDlu7rnq4sgcnVuIG1hbmlmZXN044CBdmFsaWRhdGlvbiByZXBvcnQg5ZKMIGZpZ3VyZSBsaW5lYWdlIOWlkee6puOAggotIFt4XSDlop7ooaXph4/nurLjgIHniannkIbnuqbmnZ/jgIHmnoHpmZDlt6XlhrXjgIHmlLbmlZvmgKfjgIHmoKHlh4Yv6aqM6K+B6ZqU56a75ZKM56Gu5a6a5oCn5qOA5p+l44CCCi0gW3hdIOWujOaIkOato+W8jyBydW4g5q2j5Y+N5L6L44CB6LGB5YWN6K+t5LmJ5ZKM5YWo5bGA5a6J6KOF6aqM6K+B44CCCg==
+# 科研试验治理执行清单
+
+## Now
+
+- 无；阶段已收口。
+
+## Next
+
+- 无。
+
+## Blocked
+
+- 无。
+
+## Done
+
+- [x] 初始化 skill 与 UI metadata。
+- [x] 建立 run manifest、validation report 和 figure lineage 契约。
+- [x] 增补量纲、物理约束、极限工况、收敛性、校准/验证隔离和确定性检查。
+- [x] 完成正式 run 正反例、豁免语义和全局安装验证。

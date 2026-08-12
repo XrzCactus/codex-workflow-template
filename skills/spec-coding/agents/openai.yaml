@@ -1,1 +1,7 @@
-aW50ZXJmYWNlOgogIGRpc3BsYXlfbmFtZTogIlNwZWMgQ29kaW5nIgogIHNob3J0X2Rlc2NyaXB0aW9uOiAiUmlzay1zY2FsZWQgc3BlY2lmaWNhdGlvbi1kcml2ZW4gY29kaW5nIHdvcmtmbG93IgogIGRlZmF1bHRfcHJvbXB0OiAiVXNlICRzcGVjLWNvZGluZyB0byBmcmFtZSBhbmQgZXhlY3V0ZSB0aGlzIGNvZGUgY2hhbmdlIGF0IHRoZSBhcHByb3ByaWF0ZSByaXNrIGxldmVsLiIKCnBvbGljeToKICBhbGxvd19pbXBsaWNpdF9pbnZvY2F0aW9uOiB0cnVlCg==
+interface:
+  display_name: "Spec Coding"
+  short_description: "Risk-scaled specification-driven coding workflow"
+  default_prompt: "Use $spec-coding to frame and execute this code change at the appropriate risk level."
+
+policy:
+  allow_implicit_invocation: true

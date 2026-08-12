@@ -1,1 +1,22 @@
-IyDln7rnur/kuI7mlofnjK7msrvnkIbmiafooYzmuIXljZUKCiMjIE5vdwoKLSDml6DvvJvpmLbmrrXlt7LmlLblj6PjgIIKCiMjIE5leHQKCi0g5peg77ybQmV0dGVyIEJpYlRlWCDnmoQgVUkg5a6J6KOF5LiO6YeN5ZCv6aqM6K+B6L2s5YWl6Zi25q61IDA144CCCgojIyBCbG9ja2VkCgotIOaXoOOAggoKIyMgRG9uZQoKLSBbeF0gYFAwYCDliJvlu7rlhajlsYDphY3nva7jgIHoh6rliqjljJbkv67mlLnliY3lpIfku73jgIIKLSBbeF0gYFAwYCDlu7rnq4sgU0MtMiDop4TmoLzjgIHorr7orqHjgIHpqozor4Hnn6npmLXlkozliIblsYLorqHliJLjgIIKLSBbeF0gYFAwYCDpqozor4EgWm90ZXJvIDkuMC42IOacrOWcsCBBUEnjgIHov57mjqXlmajlkozmj5Lku7bmuIXljZXjgIIKLSBbeF0gYFAwYCDkuIvovb3lubbmoLjlr7kgQmV0dGVyIEJpYlRlWCA5LjAuMjcg5a6Y5pa5IFhQSeOAgeWFvOWuueiMg+WbtOWSjCBTSEEtMjU244CCCi0gW3hdIGBQMGAg5b2i5oiQIGNvcnB1cyByZWdpc3RyeeOAgeWFqOaWh+adpea6kOi0puOAgeS6i+S7tui0puOAgeWvvOWFpeaJueasoSBzY2hlbWHjgIHmoIfnrb7or43ooajlkozogZTlkIjlhbPljaHjgIIKLSBbeF0gYFAxYCDmm7TmlrDmlofnjK7lt6XkvZzmtYHjgIHlhajlsYDop6blj5HjgIHnrKzkuInmlrnnm67lvZXkuI7lkIjms5XlhajmlofovrnnlYzjgIIK
+# 基线与文献治理执行清单
+
+## Now
+
+- 无；阶段已收口。
+
+## Next
+
+- 无；Better BibTeX 的 UI 安装与重启验证转入阶段 05。
+
+## Blocked
+
+- 无。
+
+## Done
+
+- [x] `P0` 创建全局配置、自动化修改前备份。
+- [x] `P0` 建立 SC-2 规格、设计、验证矩阵和分层计划。
+- [x] `P0` 验证 Zotero 9.0.6 本地 API、连接器和插件清单。
+- [x] `P0` 下载并核对 Better BibTeX 9.0.27 官方 XPI、兼容范围和 SHA-256。
+- [x] `P0` 形成 corpus registry、全文来源账、事件账、导入批次 schema、标签词表和联合关卡。
+- [x] `P1` 更新文献工作流、全局触发、第三方目录与合法全文边界。

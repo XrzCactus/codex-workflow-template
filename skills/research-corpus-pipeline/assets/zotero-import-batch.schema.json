@@ -1,1 +1,54 @@
-ewogICIkc2NoZW1hIjogImh0dHBzOi8vanNvbi1zY2hlbWEub3JnL2RyYWZ0LzIwMjAtMTIvc2NoZW1hIiwKICAidGl0bGUiOiAiWm90ZXJvIEltcG9ydCBCYXRjaCIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBmYWxzZSwKICAicmVxdWlyZWQiOiBbInNjaGVtYV92ZXJzaW9uIiwgImJhdGNoX2lkIiwgImNyZWF0ZWRfYXQiLCAic291cmNlX2ZpbGUiLCAidGFyZ2V0X2NvbGxlY3Rpb25fa2V5IiwgImV4cGVjdGVkX2NvdW50IiwgInJlY29yZHMiLCAicHJlZmxpZ2h0IiwgInJlYWRiYWNrIl0sCiAgInByb3BlcnRpZXMiOiB7CiAgICAic2NoZW1hX3ZlcnNpb24iOiB7ImNvbnN0IjogIjEuMCJ9LAogICAgImJhdGNoX2lkIjogeyJ0eXBlIjogInN0cmluZyIsICJtaW5MZW5ndGgiOiAxfSwKICAgICJjcmVhdGVkX2F0IjogeyJ0eXBlIjogInN0cmluZyIsICJmb3JtYXQiOiAiZGF0ZS10aW1lIn0sCiAgICAic291cmNlX2ZpbGUiOiB7InR5cGUiOiAic3RyaW5nIiwgIm1pbkxlbmd0aCI6IDF9LAogICAgInRhcmdldF9jb2xsZWN0aW9uX2tleSI6IHsidHlwZSI6ICJzdHJpbmciLCAicGF0dGVybiI6ICJeW0EtWjAtOV17OH0kIn0sCiAgICAiZXhwZWN0ZWRfY291bnQiOiB7InR5cGUiOiAiaW50ZWdlciIsICJtaW5pbXVtIjogMCwgIm1heGltdW0iOiAyMH0sCiAgICAicmVjb3JkcyI6IHsKICAgICAgInR5cGUiOiAiYXJyYXkiLAogICAgICAibWF4SXRlbXMiOiAyMCwKICAgICAgIml0ZW1zIjogewogICAgICAgICJ0eXBlIjogIm9iamVjdCIsCiAgICAgICAgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogZmFsc2UsCiAgICAgICAgInJlcXVpcmVkIjogWyJyZWNvcmRfaWQiLCAiY2Fub25pY2FsX2lkIiwgImFjdGlvbiIsICJtYXRjaGVkX3pvdGVyb19pdGVtX2tleSIsICJjb2xsaXNpb25fc3RhdHVzIiwgInJlcXVlc3RlZF9vcGVyYXRpb25zIl0sCiAgICAgICAgInByb3BlcnRpZXMiOiB7CiAgICAgICAgICAicmVjb3JkX2lkIjogeyJ0eXBlIjogInN0cmluZyIsICJtaW5MZW5ndGgiOiAxfSwKICAgICAgICAgICJjYW5vbmljYWxfaWQiOiB7InR5cGUiOiAic3RyaW5nIiwgIm1pbkxlbmd0aCI6IDF9LAogICAgICAgICAgImFjdGlvbiI6IHsiZW51bSI6IFsiY3JlYXRlIiwgImxpbmstZXhpc3RpbmciLCAibWVyZ2UtcmV2aWV3IiwgInJlamVjdCJdfSwKICAgICAgICAgICJtYXRjaGVkX3pvdGVyb19pdGVtX2tleSI6IHsidHlwZSI6IFsic3RyaW5nIiwgIm51bGwiXSwgInBhdHRlcm4iOiAiXltBLVowLTldezh9JCJ9LAogICAgICAgICAgImNvbGxpc2lvbl9zdGF0dXMiOiB7ImVudW0iOiBbImNsZWFyIiwgInJlc29sdmVkIiwgInVucmVzb2x2ZWQiXX0sCiAgICAgICAgICAicmVxdWVzdGVkX29wZXJhdGlvbnMiOiB7InR5cGUiOiAiYXJyYXkiLCAidW5pcXVlSXRlbXMiOiB0cnVlLCAiaXRlbXMiOiB7ImVudW0iOiBbImltcG9ydCIsICJhZGQtdG8tY29sbGVjdGlvbiIsICJ0YWciLCAiYXR0YWNoLWZ1bGx0ZXh0IiwgIm1lcmdlIiwgInJlamVjdCJdfX0KICAgICAgICB9CiAgICAgIH0KICAgIH0sCiAgICAicHJlZmxpZ2h0IjogewogICAgICAidHlwZSI6ICJvYmplY3QiLAogICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBmYWxzZSwKICAgICAgInJlcXVpcmVkIjogWyJjcmVhdGVzIiwgImxpbmtfZXhpc3RpbmciLCAibWVyZ2VfcmV2aWV3IiwgInJlamVjdGVkIl0sCiAgICAgICJwcm9wZXJ0aWVzIjogewogICAgICAgICJjcmVhdGVzIjogeyJ0eXBlIjogImludGVnZXIiLCAibWluaW11bSI6IDB9LAogICAgICAgICJsaW5rX2V4aXN0aW5nIjogeyJ0eXBlIjogImludGVnZXIiLCAibWluaW11bSI6IDB9LAogICAgICAgICJtZXJnZV9yZXZpZXciOiB7InR5cGUiOiAiaW50ZWdlciIsICJtaW5pbXVtIjogMH0sCiAgICAgICAgInJlamVjdGVkIjogeyJ0eXBlIjogImludGVnZXIiLCAibWluaW11bSI6IDB9CiAgICAgIH0KICAgIH0sCiAgICAicmVhZGJhY2siOiB7CiAgICAgICJ0eXBlIjogIm9iamVjdCIsCiAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IGZhbHNlLAogICAgICAicmVxdWlyZWQiOiBbInN0YXR1cyIsICJjcmVhdGVkX2l0ZW1fa2V5cyIsICJsaW5rZWRfaXRlbV9rZXlzIiwgInVucmVzb2x2ZWRfcmVjb3JkX2lkcyJdLAogICAgICAicHJvcGVydGllcyI6IHsKICAgICAgICAic3RhdHVzIjogeyJlbnVtIjogWyJub3QtcnVuIiwgIm91dGNvbWUtdW5rbm93biIsICJyZWNvbmNpbGVkIl19LAogICAgICAgICJjcmVhdGVkX2l0ZW1fa2V5cyI6IHsidHlwZSI6ICJhcnJheSIsICJ1bmlxdWVJdGVtcyI6IHRydWUsICJpdGVtcyI6IHsidHlwZSI6ICJzdHJpbmciLCAicGF0dGVybiI6ICJeW0EtWjAtOV17OH0kIn19LAogICAgICAgICJsaW5rZWRfaXRlbV9rZXlzIjogeyJ0eXBlIjogImFycmF5IiwgInVuaXF1ZUl0ZW1zIjogdHJ1ZSwgIml0ZW1zIjogeyJ0eXBlIjogInN0cmluZyIsICJwYXR0ZXJuIjogIl5bQS1aMC05XXs4fSQifX0sCiAgICAgICAgInVucmVzb2x2ZWRfcmVjb3JkX2lkcyI6IHsidHlwZSI6ICJhcnJheSIsICJ1bmlxdWVJdGVtcyI6IHRydWUsICJpdGVtcyI6IHsidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMX19CiAgICAgIH0KICAgIH0KICB9Cn0K
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Zotero Import Batch",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "batch_id", "created_at", "source_file", "target_collection_key", "expected_count", "records", "preflight", "readback"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "batch_id": {"type": "string", "minLength": 1},
+    "created_at": {"type": "string", "format": "date-time"},
+    "source_file": {"type": "string", "minLength": 1},
+    "target_collection_key": {"type": "string", "pattern": "^[A-Z0-9]{8}$"},
+    "expected_count": {"type": "integer", "minimum": 0, "maximum": 20},
+    "records": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["record_id", "canonical_id", "action", "matched_zotero_item_key", "collision_status", "requested_operations"],
+        "properties": {
+          "record_id": {"type": "string", "minLength": 1},
+          "canonical_id": {"type": "string", "minLength": 1},
+          "action": {"enum": ["create", "link-existing", "merge-review", "reject"]},
+          "matched_zotero_item_key": {"type": ["string", "null"], "pattern": "^[A-Z0-9]{8}$"},
+          "collision_status": {"enum": ["clear", "resolved", "unresolved"]},
+          "requested_operations": {"type": "array", "uniqueItems": true, "items": {"enum": ["import", "add-to-collection", "tag", "attach-fulltext", "merge", "reject"]}}
+        }
+      }
+    },
+    "preflight": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["creates", "link_existing", "merge_review", "rejected"],
+      "properties": {
+        "creates": {"type": "integer", "minimum": 0},
+        "link_existing": {"type": "integer", "minimum": 0},
+        "merge_review": {"type": "integer", "minimum": 0},
+        "rejected": {"type": "integer", "minimum": 0}
+      }
+    },
+    "readback": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "created_item_keys", "linked_item_keys", "unresolved_record_ids"],
+      "properties": {
+        "status": {"enum": ["not-run", "outcome-unknown", "reconciled"]},
+        "created_item_keys": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[A-Z0-9]{8}$"}},
+        "linked_item_keys": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[A-Z0-9]{8}$"}},
+        "unresolved_record_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+      }
+    }
+  }
+}

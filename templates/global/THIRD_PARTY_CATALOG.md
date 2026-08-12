@@ -1,1 +1,79 @@
-77u/IyBUaGlyZC1QYXJ0eSBDYXRhbG9nCgrpgILnlKjkuo4gYH4vLmNvZGV4L1RISVJEX1BBUlRZX0NBVEFMT0cubWRg44CCCgrov5nkuKrmlofku7bnlKjkuo7nu7TmiqTlvZPliY3mnLrlmajkvJjlhYjph4fnlKjnmoTnrKzkuInmlrnog73lipvlhaXlj6PvvIzlubbmiorigJzkuIrmuLjmnaXmupDigJ3igJzmnKzlnLDnvJPlrZjigJ3igJzmo4DntKLlhaXlj6PigJ3igJzlronoo4XlhrPnrZbigJ3nu5/kuIDliLDkuIDlpZfnu5PmnoTph4zjgIIKCiMjIOW9k+WJjeS4u+WFpeWPowoK5b2T5YmN6buY6K6k5LyY5YWI5L2/55SoIE9wZW5BSSDlrpjmlrnkuKTlpZfku5PlupPvvJoKCi0gYG9wZW5haS9za2lsbHNgCiAgLSDkuIrmuLjvvJpgaHR0cHM6Ly9naXRodWIuY29tL29wZW5haS9za2lsbHMvdHJlZS9tYWluYAogIC0g5pys5Zyw57yT5a2Y77yaYHZlbmRvcl9pbXBvcnRzL3NraWxsc2AKICAtIOS4u+imgeaJv+i9veWPr+ebtOaOpeinpuWPkeeahCBgc2tpbGxzYAoKLSBgb3BlbmFpL3BsdWdpbnNgCiAgLSDkuIrmuLjvvJpgaHR0cHM6Ly9naXRodWIuY29tL29wZW5haS9wbHVnaW5zL3RyZWUvbWFpbmAKICAtIOacrOWcsOe8k+WtmO+8mmAudG1wL3BsdWdpbnNgCiAgLSDkuLvopoHmib/ovb0gYHBsdWdpbnNg44CB5o+S5Lu25YaFIGBza2lsbHNg44CBYC5hcHAuanNvbmDjgIFgLm1jcC5qc29uYCDnrYnpm4bmiJDog73lipsKCiMjIOacrOWcsOajgOe0ouebruW9lQoK5Lul5ZCO6YGH5Yiw4oCc6L+Z5Lu25LqL5Y+v6IO95bey57uP5pyJ546w5oiQ6IO95Yqb4oCd5pe277yM5LyY5YWI5oyJ5LiL6Z2i6aG65bqP5qOA57Si77yaCgoxLiBgY2F0YWxvZy9vcGVuYWkvcGx1Z2lucy9JTkRFWC5tZGAKICAgLSDlhYjnnIvmmK/lkKblrZjlnKjmm7TlrozmlbTnmoTmj5Lku7bnuqflt6XkvZzmtYEKICAgLSDpgILlkIjluKbov57mjqXlmajjgIFBcHDjgIFNQ1DjgIHlkb3ku6Tpm4bjgIHmiJDlpZflt6XkvZzmtYHnmoTlnLrmma8KCjIuIGBjYXRhbG9nL29wZW5haS9za2lsbHMvSU5ERVgubWRgCiAgIC0g5YaN55yL5piv5ZCm5a2Y5Zyo5pu06L276YeP55qEIHNraWxsCiAgIC0g6YCC5ZCI5Y2V54K55Lu75Yqh6IO95Yqb44CB5paH5qGj5aSE55CG44CB5byA5Y+R6L6F5Yqp44CB6YOo572y6L6F5Yqp562J5Zy65pmvCgozLiDlr7nlupTmnKzlnLDnvJPlrZjmupDnoIEKICAgLSBgdmVuZG9yX2ltcG9ydHMvc2tpbGxzL3NraWxscy8uY3VyYXRlZGAKICAgLSBgLnRtcC9wbHVnaW5zL3BsdWdpbnNgCgojIyDpgInlnovop4TliJkKCi0g5LyY5YWIIGBwbHVnaW5gCiAgLSDlvZPpnIDmsYLmmI7mmL7mmK/igJzlubPlj7Dpm4bmiJDog73lipvigJ3ogIzkuI3mmK/ljZXkuKrlt6XkvZzmtYEKICAtIOS+i+WmgumCrueuseOAgeaXpeWOhuOAgU5vdGlvbuOAgVNsYWNr44CBRmlnbWHjgIFHaXRIdWLjgIFWZXJjZWwg6L+Z57G76ZyA6KaBIEFwcCAvIE1DUCAvIOiupOivgeaUr+aMgeeahOWcuuaZrwoKLSDkvJjlhYggYHNraWxsYAogIC0g5b2T6ZyA5rGC5Li76KaB5piv4oCc5omn6KGM5p+Q57G75Lu75Yqh55qE5pa55rOV6K665ZKM5bel5YW36ZO+4oCdCiAgLSDkvovlpoIgUERG44CBRE9DWOOAgeiwg+ivleOAgemDqOe9suOAgeS7o+eggeWuoeafpeOAgeWuieWFqOWIhuaekOOAgeaWh+aho+eglOeptgoKLSDkvJjlhYjpobnnm67nuqfvvIzlho3ogIPomZHlhajlsYAKICAtIOWFiOWIpOaWreiDveWKm+aYr+WQpuWPquacjeWKoeW9k+WJjemhueebrgogIC0g5Y+q5pyJ56iz5a6a44CB5aSN55So6aKR546H6auY44CB6Leo6aG555uu6YCa55So5pe25omN5o+Q5Y2H5Li65YWo5bGA6buY6K6kCgotIOaPkuS7tuS4jeWPr+eUqOaXtu+8jOWbnumAgOWIsCBza2lsbCAvIE1DUAogIC0g5p+Q5LqbIHBsdWdpbiDkvp3otZYgYXBwIHN1cmZhY2XvvIzlj6/og73lh7rnjrAgYGFwcCB1bmF2YWlsYWJsZWAKICAtIOWmguaenOW6leWxgiBNQ1Ag5oiWIHNraWxsIOW3suWPr+eUqO+8jOW6lOS8mOWFiOe7p+e7reW3peS9nO+8jOS4jeimgeiiq+aPkuS7tuWuieijheW8ueeql+WNoeS9jwoKIyMg5b2T5YmN55uu5b2V57qm5a6aCgotIOagueWFpeWPo++8mmBUSElSRF9QQVJUWV9DQVRBTE9HLm1kYAotIE9wZW5BSSDmgLvntKLlvJXvvJpgY2F0YWxvZy9vcGVuYWkvUkVBRE1FLm1kYAotIFNraWxscyDntKLlvJXvvJpgY2F0YWxvZy9vcGVuYWkvc2tpbGxzL0lOREVYLm1kYAotIFBsdWdpbnMg57Si5byV77yaYGNhdGFsb2cvb3BlbmFpL3BsdWdpbnMvSU5ERVgubWRgCgojIyDnp5HnoJTmlofnjK7lt6Xlhbfpk74KCi0gWm90ZXJvIERlc2t0b3Ag5piv5pys5py65q2j5byP5paH54yu5YWD5pWw5o2u44CB6ZuG5ZCI44CB6ZmE5Lu244CBaXRlbSBrZXkg5LiOIGNpdGF0aW9uIGtleSDnmoTmnYPlqIHns7vnu5/vvJvpobnnm67nm67lvZXlj6rkv53nlZnot6jns7vnu58gSUTjgIHnrZvpgInlhrPlrprjgIHlhajmlofor4Hmja7lkoznlJ/miJDnmoTlvJXnlKjkuqfnianjgIIKLSBCZXR0ZXIgQmliVGVYIOS9nOS4uiBab3Rlcm8g5o+S5Lu25L2/55So77yM5LiN5oqK5a6D5YyF6KOF5oiQ56ys5LqM5aWX6aG555uu57qn5paH54yu5pWw5o2u5bqT44CCCiAgLSDkuIrmuLjlj5HluIPvvJpgaHR0cHM6Ly9naXRodWIuY29tL3JldG9ycXVlcmUvem90ZXJvLWJldHRlci1iaWJ0ZXgvcmVsZWFzZXNgCiAgLSDlrpjmlrnlronoo4Xor7TmmI7vvJpgaHR0cHM6Ly9yZXRvcnF1ZS5yZS96b3Rlcm8tYmV0dGVyLWJpYnRleC9pbnN0YWxsYXRpb24vYAogIC0g5a6J6KOF5YmN5qC45a+5IFpvdGVybyDlhbzlrrnojIPlm7TjgIHlj5HluIPmnaXmupDlkowgU0hBLTI1Nu+8m+mAmui/hyBab3Rlcm8g5o+S5Lu255WM6Z2i5a6J6KOF5bm26YeN5ZCv5ZCO77yM5YaN6aqM6K+BIGNpdGF0aW9uIGtleSDkuI7miYvlt6Xlr7zlh7rjgIIKICAtIOiHquWKqOWvvOWHuuWPquWcqOaJi+W3peWvvOWHuuOAgeW8leeUqOmUruWuoeiuoeWSjOmhueebrui3r+W+hOehruiupOmAmui/h+WQjuWQr+eUqOOAggotIOWOu+mHjeaPkuS7tuWPquiDveaPkOS+m+WAmemAie+8m+ato+W8j+WQiOW5tue7p+e7remAmui/hyBab3Rlcm8g55qE6YeN5aSN5p2h55uu5rWB56iL77yM5bm25Zyo5YaZ5pON5L2c5ZCO6K+75Zue6ZuG5ZCI44CB6ZmE5Lu25LiOIGNpdGF0aW9uIGtleeOAggotIOacquiDveivgeaYjuaOiOadg+adpea6kOOAgeeJiOacrOi6q+S7veWSjOWujOaVtOaAp+eahOS4i+i9veWZqOaIlumZhOS7tu+8jOS4jei/m+WFpeato+W8j+WFqOaWh+iOt+WPlumTvuOAggotIOW3sumqjOivgeeahOacuuWZqOeJiOacrOOAgeaPkuS7tueKtuaAgeWSjOW+heWKnuaUvuWcqCBgfi8uY29kZXgvbG9jYWwvYO+8jOS4jeWkjeWItuWbnuWPr+aPkOS6pOaooeadv+OAggoKIyMg5ZCO57ut57u05oqk6KeE5YiZCgotIOaWsOWinuesrOS4ieaWueadpea6kOaXtu+8jOWFiOihpeWFheWIsOi/memHjOeahOKAnOS4iua4uOadpea6kOKAneWSjOKAnOajgOe0oumhuuW6j+KAnQotIOS4jeebtOaOpeaKiuaVtOS4quS4iua4uOS7k+W6k+WGheWuueaKhOi/m+agueWFpeWPo++8jOWPque7tOaKpOajgOe0ouWFpeWPo+WSjOmAieWei+inhOWImQotIOWFt+S9k+adoeebruaUvuWIsOWvueW6lOeahCBgY2F0YWxvZy8uLi4vSU5ERVgubWRgCi0g5aaC5p6c5p+Q5Liq6IO95Yqb5bey57uP56iz5a6a5Y+v55So77yM6K6w5b2V4oCc5o6o6I2Q5a6J6KOF5bGC57qn4oCd5ZKM4oCc5LyY5YWI5L2/55So5p2h5Lu24oCdDQo=
+﻿# Third-Party Catalog
+
+适用于 `~/.codex/THIRD_PARTY_CATALOG.md`。
+
+这个文件用于维护当前机器优先采用的第三方能力入口，并把“上游来源”“本地缓存”“检索入口”“安装决策”统一到一套结构里。
+
+## 当前主入口
+
+当前默认优先使用 OpenAI 官方两套仓库：
+
+- `openai/skills`
+  - 上游：`https://github.com/openai/skills/tree/main`
+  - 本地缓存：`vendor_imports/skills`
+  - 主要承载可直接触发的 `skills`
+
+- `openai/plugins`
+  - 上游：`https://github.com/openai/plugins/tree/main`
+  - 本地缓存：`.tmp/plugins`
+  - 主要承载 `plugins`、插件内 `skills`、`.app.json`、`.mcp.json` 等集成能力
+
+## 本地检索目录
+
+以后遇到“这件事可能已经有现成能力”时，优先按下面顺序检索：
+
+1. `catalog/openai/plugins/INDEX.md`
+   - 先看是否存在更完整的插件级工作流
+   - 适合带连接器、App、MCP、命令集、成套工作流的场景
+
+2. `catalog/openai/skills/INDEX.md`
+   - 再看是否存在更轻量的 skill
+   - 适合单点任务能力、文档处理、开发辅助、部署辅助等场景
+
+3. 对应本地缓存源码
+   - `vendor_imports/skills/skills/.curated`
+   - `.tmp/plugins/plugins`
+
+## 选型规则
+
+- 优先 `plugin`
+  - 当需求明显是“平台集成能力”而不是单个工作流
+  - 例如邮箱、日历、Notion、Slack、Figma、GitHub、Vercel 这类需要 App / MCP / 认证支持的场景
+
+- 优先 `skill`
+  - 当需求主要是“执行某类任务的方法论和工具链”
+  - 例如 PDF、DOCX、调试、部署、代码审查、安全分析、文档研究
+
+- 优先项目级，再考虑全局
+  - 先判断能力是否只服务当前项目
+  - 只有稳定、复用频率高、跨项目通用时才提升为全局默认
+
+- 插件不可用时，回退到 skill / MCP
+  - 某些 plugin 依赖 app surface，可能出现 `app unavailable`
+  - 如果底层 MCP 或 skill 已可用，应优先继续工作，不要被插件安装弹窗卡住
+
+## 当前目录约定
+
+- 根入口：`THIRD_PARTY_CATALOG.md`
+- OpenAI 总索引：`catalog/openai/README.md`
+- Skills 索引：`catalog/openai/skills/INDEX.md`
+- Plugins 索引：`catalog/openai/plugins/INDEX.md`
+
+## 科研文献工具链
+
+- Zotero Desktop 是本机正式文献元数据、集合、附件、item key 与 citation key 的权威系统；项目目录只保留跨系统 ID、筛选决定、全文证据和生成的引用产物。
+- Better BibTeX 作为 Zotero 插件使用，不把它包装成第二套项目级文献数据库。
+  - 上游发布：`https://github.com/retorquere/zotero-better-bibtex/releases`
+  - 官方安装说明：`https://retorque.re/zotero-better-bibtex/installation/`
+  - 安装前核对 Zotero 兼容范围、发布来源和 SHA-256；通过 Zotero 插件界面安装并重启后，再验证 citation key 与手工导出。
+  - 自动导出只在手工导出、引用键审计和项目路径确认通过后启用。
+- 去重插件只能提供候选；正式合并继续通过 Zotero 的重复条目流程，并在写操作后读回集合、附件与 citation key。
+- 未能证明授权来源、版本身份和完整性的下载器或附件，不进入正式全文获取链。
+- 已验证的机器版本、插件状态和待办放在 `~/.codex/local/`，不复制回可提交模板。
+
+## 后续维护规则
+
+- 新增第三方来源时，先补充到这里的“上游来源”和“检索顺序”
+- 不直接把整个上游仓库内容抄进根入口，只维护检索入口和选型规则
+- 具体条目放到对应的 `catalog/.../INDEX.md`
+- 如果某个能力已经稳定可用，记录“推荐安装层级”和“优先使用条件”

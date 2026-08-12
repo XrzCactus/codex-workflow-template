@@ -1,1 +1,4 @@
-aW50ZXJmYWNlOgogIGRpc3BsYXlfbmFtZTogIkRyYWZ0IEV2aWRlbmNlLUJhc2VkIFJldmlldyIKICBzaG9ydF9kZXNjcmlwdGlvbjogIldyaXRlIGZvcm1hbCByZXZpZXcgcHJvc2UgZnJvbSBtYXBwZWQgZXZpZGVuY2UuIgogIGRlZmF1bHRfcHJvbXB0OiAiVXNlICRkcmFmdC1ldmlkZW5jZS1iYXNlZC1yZXZpZXcgdG8gZHJhZnQgYSBmb3JtYWwgcmV2aWV3IHNlY3Rpb24gZnJvbSBhIGNsYWltLWV2aWRlbmNlIG1hcCBhbmQgbGl0ZXJhdHVyZSBjYXJkcy4iCg==
+interface:
+  display_name: "Draft Evidence-Based Review"
+  short_description: "Write formal review prose from mapped evidence."
+  default_prompt: "Use $draft-evidence-based-review to draft a formal review section from a claim-evidence map and literature cards."

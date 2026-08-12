@@ -1,1 +1,33 @@
-dmVyc2lvbjogMQpuYW1lc3BhY2VzOgogIHByb2plY3Q6CiAgICBydWxlOiBzdGFibGUtcHJvamVjdC1pZAogIHRvcGljOgogICAgcnVsZTogbm9ybWFsaXplZC10b3BpYwogIG1ldGhvZDoKICAgIHJ1bGU6IHJlY29nbml6ZWQtbWV0aG9kLW5hbWUKICByb2xlOgogICAgYWxsb3dlZDoKICAgICAgLSBtZXRob2Qtc291cmNlCiAgICAgIC0gdmFsaWRhdGlvbi1zb3VyY2UKICAgICAgLSBkYXRhLXNvdXJjZQogICAgICAtIHJldmlldwogICAgICAtIHByaW9yLWFydAogICAgICAtIGJhY2tncm91bmQKICBzdGF0dXM6CiAgICBhbGxvd2VkOgogICAgICAtIGZ1bGx0ZXh0LW5lZWRlZAogICAgICAtIG1ldGFkYXRhLXJldmlldwogICAgICAtIHJlYWR5CiAgICAgIC0gYW5hbHl6ZWQKICAgICAgLSBjaXRlZAogIGV2aWRlbmNlOgogICAgYWxsb3dlZDoKICAgICAgLSBhYnN0cmFjdC1vbmx5CiAgICAgIC0gZnVsbHRleHQKICAgICAgLSBwYWdlLXZlcmlmaWVkCiAgcmlzazoKICAgIGFsbG93ZWQ6CiAgICAgIC0gbG93CiAgICAgIC0gbWVkaXVtCiAgICAgIC0gaGlnaAo=
+version: 1
+namespaces:
+  project:
+    rule: stable-project-id
+  topic:
+    rule: normalized-topic
+  method:
+    rule: recognized-method-name
+  role:
+    allowed:
+      - method-source
+      - validation-source
+      - data-source
+      - review
+      - prior-art
+      - background
+  status:
+    allowed:
+      - fulltext-needed
+      - metadata-review
+      - ready
+      - analyzed
+      - cited
+  evidence:
+    allowed:
+      - abstract-only
+      - fulltext
+      - page-verified
+  risk:
+    allowed:
+      - low
+      - medium
+      - high

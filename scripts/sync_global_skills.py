@@ -1,1 +1,119 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayBvciBpbnN0YWxsIHJlcG8tbWFuYWdlZCBza2lsbHMgaW50byBhIENvZGV4IHVzZXIgZGlyZWN0b3J5IHNhZmVseS4iIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgb3MKaW1wb3J0IHNodXRpbAppbXBvcnQgc3lzCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGV0aW1lLCB0aW1lem9uZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCklHTk9SRUQgPSB7Il9fcHljYWNoZV9fIiwgIi5EU19TdG9yZSJ9CgoKZGVmIHNraWxsX2ZpbGVzKHJvb3Q6IFBhdGgpIC0+IGRpY3Rbc3RyLCBzdHJdOgogICAgcmVzdWx0OiBkaWN0W3N0ciwgc3RyXSA9IHt9CiAgICBmb3IgcGF0aCBpbiBzb3J0ZWQocm9vdC5yZ2xvYigiKiIpKToKICAgICAgICBpZiBub3QgcGF0aC5pc19maWxlKCkgb3IgYW55KHBhcnQgaW4gSUdOT1JFRCBmb3IgcGFydCBpbiBwYXRoLnBhcnRzKToKICAgICAgICAgICAgY29udGludWUKICAgICAgICByZWwgPSBwYXRoLnJlbGF0aXZlX3RvKHJvb3QpLmFzX3Bvc2l4KCkKICAgICAgICByZXN1bHRbcmVsXSA9IGhhc2hsaWIuc2hhMjU2KHBhdGgucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKQogICAgcmV0dXJuIHJlc3VsdAoKCmRlZiBjb21wYXJlKHNvdXJjZTogUGF0aCwgdGFyZ2V0OiBQYXRoKSAtPiBkaWN0W3N0ciwgb2JqZWN0XToKICAgIHNvdXJjZV9maWxlcyA9IHNraWxsX2ZpbGVzKHNvdXJjZSkKICAgIHRhcmdldF9maWxlcyA9IHNraWxsX2ZpbGVzKHRhcmdldCkgaWYgdGFyZ2V0LmlzX2RpcigpIGVsc2Uge30KICAgIGFkZGVkID0gc29ydGVkKHNldChzb3VyY2VfZmlsZXMpIC0gc2V0KHRhcmdldF9maWxlcykpCiAgICBtaXNzaW5nID0gc29ydGVkKHNldCh0YXJnZXRfZmlsZXMpIC0gc2V0KHNvdXJjZV9maWxlcykpCiAgICBjaGFuZ2VkID0gc29ydGVkKHBhdGggZm9yIHBhdGggaW4gc291cmNlX2ZpbGVzLmtleXMoKSAmIHRhcmdldF9maWxlcy5rZXlzKCkgaWYgc291cmNlX2ZpbGVzW3BhdGhdICE9IHRhcmdldF9maWxlc1twYXRoXSkKICAgIHJldHVybiB7CiAgICAgICAgInNvdXJjZSI6IHN0cihzb3VyY2UpLAogICAgICAgICJ0YXJnZXQiOiBzdHIodGFyZ2V0KSwKICAgICAgICAic3RhdHVzIjogImlkZW50aWNhbCIgaWYgdGFyZ2V0LmlzX2RpcigpIGFuZCBub3QgYWRkZWQgYW5kIG5vdCBtaXNzaW5nIGFuZCBub3QgY2hhbmdlZCBlbHNlICgibm90LWluc3RhbGxlZCIgaWYgbm90IHRhcmdldC5leGlzdHMoKSBlbHNlICJkaWZmZXJlbnQiKSwKICAgICAgICAic291cmNlX2ZpbGVfY291bnQiOiBsZW4oc291cmNlX2ZpbGVzKSwKICAgICAgICAidGFyZ2V0X2ZpbGVfY291bnQiOiBsZW4odGFyZ2V0X2ZpbGVzKSwKICAgICAgICAiYWRkZWRfb3JfbWlzc2luZ19mcm9tX3RhcmdldCI6IGFkZGVkLAogICAgICAgICJleHRyYV9pbl90YXJnZXQiOiBtaXNzaW5nLAogICAgICAgICJjaGFuZ2VkIjogY2hhbmdlZCwKICAgIH0KCgpkZWYgY29weV9za2lsbChzb3VyY2U6IFBhdGgsIHRhcmdldDogUGF0aCwgYmFja3VwX3Jvb3Q6IFBhdGgsIHJlcGxhY2U6IGJvb2wpIC0+IHN0ciB8IE5vbmU6CiAgICBiYWNrdXA6IHN0ciB8IE5vbmUgPSBOb25lCiAgICBpZiB0YXJnZXQuZXhpc3RzKCk6CiAgICAgICAgc3RhdGUgPSBjb21wYXJlKHNvdXJjZSwgdGFyZ2V0KQogICAgICAgIGlmIHN0YXRlWyJzdGF0dXMiXSA9PSAiaWRlbnRpY2FsIjoKICAgICAgICAgICAgcmV0dXJuIE5vbmUKICAgICAgICBpZiBub3QgcmVwbGFjZToKICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKGYidGFyZ2V0IGRpZmZlcnM7IHJlcnVuIHdpdGggLS1yZXBsYWNlIGFmdGVyIHJldmlldzoge3RhcmdldH0iKQogICAgICAgIGJhY2t1cF9yb290Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgICAgICBiYWNrdXBfcGF0aCA9IGJhY2t1cF9yb290IC8gdGFyZ2V0Lm5hbWUKICAgICAgICBpZiBiYWNrdXBfcGF0aC5leGlzdHMoKToKICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKGYiYmFja3VwIHRhcmdldCBhbHJlYWR5IGV4aXN0czoge2JhY2t1cF9wYXRofSIpCiAgICAgICAgc2h1dGlsLmNvcHl0cmVlKHRhcmdldCwgYmFja3VwX3BhdGgpCiAgICAgICAgYmFja3VwID0gc3RyKGJhY2t1cF9wYXRoKQogICAgICAgIHNodXRpbC5ybXRyZWUodGFyZ2V0KQogICAgc2h1dGlsLmNvcHl0cmVlKHNvdXJjZSwgdGFyZ2V0KQogICAgcmV0dXJuIGJhY2t1cAoKCmRlZiBtYWluKCkgLT4gaW50OgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgibW9kZSIsIGNob2ljZXM9WyJjaGVjayIsICJpbnN0YWxsIl0pCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCJza2lsbHMiLCBuYXJncz0iKyIpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLXJlcG8tcm9vdCIsIHR5cGU9UGF0aCwgZGVmYXVsdD1QYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXSkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tY29kZXgtaG9tZSIsIHR5cGU9UGF0aCwgZGVmYXVsdD1QYXRoKG9zLmVudmlyb24uZ2V0KCJDT0RFWF9IT01FIiwgUGF0aC5ob21lKCkgLyAiLmNvZGV4IikpKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1yZXBsYWNlIiwgYWN0aW9uPSJzdG9yZV90cnVlIikKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tbWFuaWZlc3QiLCB0eXBlPVBhdGgpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQoKICAgIHJlcG9fcm9vdCA9IGFyZ3MucmVwb19yb290LnJlc29sdmUoKQogICAgY29kZXhfaG9tZSA9IGFyZ3MuY29kZXhfaG9tZS5yZXNvbHZlKCkKICAgIHNvdXJjZV9yb290ID0gcmVwb19yb290IC8gInNraWxscyIKICAgIHRhcmdldF9yb290ID0gY29kZXhfaG9tZSAvICJza2lsbHMiCiAgICBzdGFtcCA9IGRhdGV0aW1lLm5vdyh0aW1lem9uZS51dGMpLnN0cmZ0aW1lKCIlWSVtJWRUJUglTSVTWiIpCiAgICBiYWNrdXBfcm9vdCA9IGNvZGV4X2hvbWUgLyAiYmFja3VwcyIgLyBmInNraWxsLXN5bmMte3N0YW1wfSIKCiAgICByZXN1bHRzOiBsaXN0W2RpY3Rbc3RyLCBvYmplY3RdXSA9IFtdCiAgICBmb3IgbmFtZSBpbiBhcmdzLnNraWxsczoKICAgICAgICBzb3VyY2UgPSBzb3VyY2Vfcm9vdCAvIG5hbWUKICAgICAgICB0YXJnZXQgPSB0YXJnZXRfcm9vdCAvIG5hbWUKICAgICAgICBpZiBub3QgKHNvdXJjZSAvICJTS0lMTC5tZCIpLmlzX2ZpbGUoKToKICAgICAgICAgICAgcHJpbnQoZiJFUlJPUjogcmVwbyBza2lsbCBub3QgZm91bmQgb3IgaW52YWxpZDoge3NvdXJjZX0iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgICAgIHJldHVybiAyCiAgICAgICAgaWYgYXJncy5tb2RlID09ICJpbnN0YWxsIjoKICAgICAgICAgICAgdGFyZ2V0X3Jvb3QubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBiYWNrdXAgPSBjb3B5X3NraWxsKHNvdXJjZSwgdGFyZ2V0LCBiYWNrdXBfcm9vdCwgYXJncy5yZXBsYWNlKQogICAgICAgICAgICBleGNlcHQgUnVudGltZUVycm9yIGFzIGV4YzoKICAgICAgICAgICAgICAgIHByaW50KGYiRVJST1I6IHtleGN9IiwgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgICAgICAgICAgcmV0dXJuIDEKICAgICAgICBlbHNlOgogICAgICAgICAgICBiYWNrdXAgPSBOb25lCiAgICAgICAgc3RhdGUgPSBjb21wYXJlKHNvdXJjZSwgdGFyZ2V0KQogICAgICAgIHN0YXRlWyJiYWNrdXAiXSA9IGJhY2t1cAogICAgICAgIHJlc3VsdHMuYXBwZW5kKHN0YXRlKQoKICAgIHBheWxvYWQgPSB7CiAgICAgICAgInNjaGVtYV92ZXJzaW9uIjogIjEuMCIsCiAgICAgICAgIm1vZGUiOiBhcmdzLm1vZGUsCiAgICAgICAgImNyZWF0ZWRfYXQiOiBkYXRldGltZS5ub3codGltZXpvbmUudXRjKS5pc29mb3JtYXQoKSwKICAgICAgICAicmVwb19yb290Ijogc3RyKHJlcG9fcm9vdCksCiAgICAgICAgImNvZGV4X2hvbWUiOiBzdHIoY29kZXhfaG9tZSksCiAgICAgICAgInJlc3VsdHMiOiByZXN1bHRzLAogICAgfQogICAgcmVuZGVyZWQgPSBqc29uLmR1bXBzKHBheWxvYWQsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpCiAgICBpZiBhcmdzLm1hbmlmZXN0OgogICAgICAgIGFyZ3MubWFuaWZlc3QucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgICAgICBhcmdzLm1hbmlmZXN0LndyaXRlX3RleHQocmVuZGVyZWQgKyAiXG4iLCBlbmNvZGluZz0idXRmLTgiKQogICAgcHJpbnQocmVuZGVyZWQpCiAgICByZXR1cm4gMCBpZiBhbGwocmVzdWx0WyJzdGF0dXMiXSA9PSAiaWRlbnRpY2FsIiBmb3IgcmVzdWx0IGluIHJlc3VsdHMpIGVsc2UgMQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICByYWlzZSBTeXN0ZW1FeGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""Check or install repo-managed skills into a Codex user directory safely."""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import shutil
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+IGNORED = {"__pycache__", ".DS_Store"}
+
+
+def skill_files(root: Path) -> dict[str, str]:
+    result: dict[str, str] = {}
+    for path in sorted(root.rglob("*")):
+        if not path.is_file() or any(part in IGNORED for part in path.parts):
+            continue
+        rel = path.relative_to(root).as_posix()
+        result[rel] = hashlib.sha256(path.read_bytes()).hexdigest()
+    return result
+
+
+def compare(source: Path, target: Path) -> dict[str, object]:
+    source_files = skill_files(source)
+    target_files = skill_files(target) if target.is_dir() else {}
+    added = sorted(set(source_files) - set(target_files))
+    missing = sorted(set(target_files) - set(source_files))
+    changed = sorted(path for path in source_files.keys() & target_files.keys() if source_files[path] != target_files[path])
+    return {
+        "source": str(source),
+        "target": str(target),
+        "status": "identical" if target.is_dir() and not added and not missing and not changed else ("not-installed" if not target.exists() else "different"),
+        "source_file_count": len(source_files),
+        "target_file_count": len(target_files),
+        "added_or_missing_from_target": added,
+        "extra_in_target": missing,
+        "changed": changed,
+    }
+
+
+def copy_skill(source: Path, target: Path, backup_root: Path, replace: bool) -> str | None:
+    backup: str | None = None
+    if target.exists():
+        state = compare(source, target)
+        if state["status"] == "identical":
+            return None
+        if not replace:
+            raise RuntimeError(f"target differs; rerun with --replace after review: {target}")
+        backup_root.mkdir(parents=True, exist_ok=True)
+        backup_path = backup_root / target.name
+        if backup_path.exists():
+            raise RuntimeError(f"backup target already exists: {backup_path}")
+        shutil.copytree(target, backup_path)
+        backup = str(backup_path)
+        shutil.rmtree(target)
+    shutil.copytree(source, target)
+    return backup
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("mode", choices=["check", "install"])
+    parser.add_argument("skills", nargs="+")
+    parser.add_argument("--repo-root", type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument("--codex-home", type=Path, default=Path(os.environ.get("CODEX_HOME", Path.home() / ".codex")))
+    parser.add_argument("--replace", action="store_true")
+    parser.add_argument("--manifest", type=Path)
+    args = parser.parse_args()
+
+    repo_root = args.repo_root.resolve()
+    codex_home = args.codex_home.resolve()
+    source_root = repo_root / "skills"
+    target_root = codex_home / "skills"
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    backup_root = codex_home / "backups" / f"skill-sync-{stamp}"
+
+    results: list[dict[str, object]] = []
+    for name in args.skills:
+        source = source_root / name
+        target = target_root / name
+        if not (source / "SKILL.md").is_file():
+            print(f"ERROR: repo skill not found or invalid: {source}", file=sys.stderr)
+            return 2
+        if args.mode == "install":
+            target_root.mkdir(parents=True, exist_ok=True)
+            try:
+                backup = copy_skill(source, target, backup_root, args.replace)
+            except RuntimeError as exc:
+                print(f"ERROR: {exc}", file=sys.stderr)
+                return 1
+        else:
+            backup = None
+        state = compare(source, target)
+        state["backup"] = backup
+        results.append(state)
+
+    payload = {
+        "schema_version": "1.0",
+        "mode": args.mode,
+        "created_at": datetime.now(timezone.utc).isoformat(),
+        "repo_root": str(repo_root),
+        "codex_home": str(codex_home),
+        "results": results,
+    }
+    rendered = json.dumps(payload, ensure_ascii=False, indent=2)
+    if args.manifest:
+        args.manifest.parent.mkdir(parents=True, exist_ok=True)
+        args.manifest.write_text(rendered + "\n", encoding="utf-8")
+    print(rendered)
+    return 0 if all(result["status"] == "identical" for result in results) else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

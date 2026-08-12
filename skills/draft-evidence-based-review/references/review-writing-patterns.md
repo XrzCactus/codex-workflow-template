@@ -1,1 +1,44 @@
-IyBSZXZpZXcgV3JpdGluZyBQYXR0ZXJucwoKIyMgTWV0aG9kLUZhbWlseSBTZWN0aW9uCgpVc2UgYSBmbGV4aWJsZSB2ZXJzaW9uIG9mIHRoaXMgcHJvZ3Jlc3Npb246CgoxLiBkZWZpbmUgdGhlIHByb2JsZW0gYW5kIG1ldGhvZCBmYW1pbHkKMi4gaW50cm9kdWNlIGZvdW5kYXRpb25hbCBhbmQgcmVwcmVzZW50YXRpdmUgc3R1ZGllcwozLiBleHBsYWluIG1vZGVsIHN0cnVjdHVyZSwgdmFyaWFibGVzLCBhbmQgYXNzdW1wdGlvbnMKNC4gc3VtbWFyaXplIGNhbGlicmF0aW9uLCB2YWxpZGF0aW9uLCBhbmQgcmVwb3J0ZWQgaW5mbHVlbmNlIHJlbGF0aW9uc2hpcHMKNS4gY29tcGFyZSBzdHJlbmd0aHMsIGxpbWl0YXRpb25zLCBhbmQgYXBwbGljYWJpbGl0eSBib3VuZGFyaWVzCjYuIGNsb3NlIHdpdGggYSBjcm9zcy1wYXBlciBzeW50aGVzaXMsIG5vdCBhIHByb2plY3QgcmVjb21tZW5kYXRpb24gdW5sZXNzIHRoaXMgaXMgdGhlIGRlZGljYXRlZCBhZGFwdGF0aW9uIHNlY3Rpb24KCiMjIFJlcHJlc2VudGF0aXZlLVN0dWR5IFNlbnRlbmNlIExvZ2ljCgpJbmNsdWRlIHRoZSBlbGVtZW50cyB0aGF0IGFyZSBzdXBwb3J0ZWQgYW5kIHJlbGV2YW50OgoKLSByZXNlYXJjaGVyIG9yIGluc3RpdHV0aW9uCi0gcmVzZWFyY2ggb2JqZWN0IGFuZCBzY2VuYXJpbwotIG1ldGhvZCBvciBtb2RlbAotIHZhcmlhYmxlcyBvciBwcm9jZXNzZXMgY29uc2lkZXJlZAotIGNhbGlicmF0aW9uIG9yIHZhbGlkYXRpb24gYmFzaXMKLSByZXBvcnRlZCByZXN1bHQgb3IgbWV0aG9kb2xvZ2ljYWwgY29udHJpYnV0aW9uCi0gbGltaXRhdGlvbiBvciB0cmFuc2ZlciBjb25kaXRpb24KCkRvIG5vdCBmb3JjZSBldmVyeSBzdHVkeSBpbnRvIHRoZSBzYW1lIHNlbnRlbmNlIHBhdHRlcm4uCgojIyBTeW50aGVzaXMgTGFuZ3VhZ2UKCi0gQXV0aG9yIHN0YXRlbWVudDogYFRoZSBzdHVkeSByZXBvcnRzLi4uYAotIENyb3NzLXBhcGVyIHN5bnRoZXNpczogYFRha2VuIHRvZ2V0aGVyLCB0aGVzZSBzdHVkaWVzIGluZGljYXRlLi4uYAotIExpbWl0YXRpb246IGBUaGUgYXZhaWxhYmxlIGV2aWRlbmNlIGlzIGxpbWl0ZWQgdG8uLi5gCi0gUHJvamVjdCBhcHBsaWNhYmlsaXR5OiBgRm9yIHRoZSBjdXJyZW50IHByb2plY3QsIHRoaXMgc3VnZ2VzdHMuLi5gCi0gVW5jZXJ0YWludHk6IGBUaGUgcHJlc2VudCBjb3JwdXMgZG9lcyBub3QgeWV0IGVzdGFibGlzaC4uLmAKCktlZXAgdGhlc2Ugcm9sZXMgZXhwbGljaXQgaW4gQ2hpbmVzZSBvciB0aGUgdGFyZ2V0IHJlcG9ydCBsYW5ndWFnZS4KCiMjIEdhcCBNYXJrZXIKClVzZSBhIHZpc2libGUgcGxhY2Vob2xkZXI6CgpgW0VWSURFTkNFIEdBUCBHLVhYOiBkZXNjcmliZSB0aGUgbWlzc2luZyBzb3VyY2UsIHZhcmlhYmxlLCBvciB2YWxpZGF0aW9uIHJlc3VsdF1gCgpEbyBub3QgY29uY2VhbCB0aGUgZ2FwIHdpdGggZ2VuZXJhbCBwcm9zZS4K
+# Review Writing Patterns
+
+## Method-Family Section
+
+Use a flexible version of this progression:
+
+1. define the problem and method family
+2. introduce foundational and representative studies
+3. explain model structure, variables, and assumptions
+4. summarize calibration, validation, and reported influence relationships
+5. compare strengths, limitations, and applicability boundaries
+6. close with a cross-paper synthesis, not a project recommendation unless this is the dedicated adaptation section
+
+## Representative-Study Sentence Logic
+
+Include the elements that are supported and relevant:
+
+- researcher or institution
+- research object and scenario
+- method or model
+- variables or processes considered
+- calibration or validation basis
+- reported result or methodological contribution
+- limitation or transfer condition
+
+Do not force every study into the same sentence pattern.
+
+## Synthesis Language
+
+- Author statement: `The study reports...`
+- Cross-paper synthesis: `Taken together, these studies indicate...`
+- Limitation: `The available evidence is limited to...`
+- Project applicability: `For the current project, this suggests...`
+- Uncertainty: `The present corpus does not yet establish...`
+
+Keep these roles explicit in Chinese or the target report language.
+
+## Gap Marker
+
+Use a visible placeholder:
+
+`[EVIDENCE GAP G-XX: describe the missing source, variable, or validation result]`
+
+Do not conceal the gap with general prose.

@@ -1,1 +1,117 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJWYWxpZGF0ZSBhcHBlbmQtb25seSBjb3JwdXMgc3RhdHVzIGV2ZW50cyBhZ2FpbnN0IHRoZSBjdXJyZW50IHJlZ2lzdHJ5LiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBjc3YKaW1wb3J0IHN5cwpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCkVWRU5UX0ZJRUxEUyA9IFsiZXZlbnRfaWQiLCAicmVjb3JkX2lkIiwgImZyb21fc3RhdHVzIiwgInRvX3N0YXR1cyIsICJvY2N1cnJlZF9hdCIsICJldmlkZW5jZV9wYXRoIiwgIm5vdGUiXQpSRUdJU1RSWV9GSUVMRFMgPSBbInJlY29yZF9pZCIsICJzdGF0dXMiXQpGT1JXQVJEID0gWyJjYW5kaWRhdGUiLCAic2NyZWVuZWQtaW4iLCAibWV0YWRhdGEtdmVyaWZpZWQiLCAiem90ZXJvLWxpbmtlZCIsICJmdWxsdGV4dC1yZWFkeSIsICJhbmFseXplZCIsICJtYXRyaXgtcmVhZHkiLCAiY2l0ZWQiXQpFWENFUFRJT05TID0geyJzY3JlZW5lZC1vdXQiLCAiYmxvY2tlZCIsICJzdXBlcnNlZGVkIn0KU1RBVFVTRVMgPSBzZXQoRk9SV0FSRCkgfCBFWENFUFRJT05TClJBTksgPSB7c3RhdHVzOiBpbmRleCBmb3IgaW5kZXgsIHN0YXR1cyBpbiBlbnVtZXJhdGUoRk9SV0FSRCl9CgoKZGVmIHZhbGlkYXRlKGV2ZW50c19wYXRoOiBQYXRoLCByZWdpc3RyeV9wYXRoOiBQYXRoLCByb290OiBQYXRoIHwgTm9uZSkgLT4gbGlzdFtzdHJdOgogICAgZXJyb3JzOiBsaXN0W3N0cl0gPSBbXQogICAgcmVnaXN0cnk6IGRpY3Rbc3RyLCBzdHJdID0ge30KICAgIHdpdGggcmVnaXN0cnlfcGF0aC5vcGVuKCJyIiwgZW5jb2Rpbmc9InV0Zi04LXNpZyIsIG5ld2xpbmU9IiIpIGFzIGhhbmRsZToKICAgICAgICByZWFkZXIgPSBjc3YuRGljdFJlYWRlcihoYW5kbGUpCiAgICAgICAgaWYgbm90IHJlYWRlci5maWVsZG5hbWVzIG9yIGFueShmaWVsZCBub3QgaW4gcmVhZGVyLmZpZWxkbmFtZXMgZm9yIGZpZWxkIGluIFJFR0lTVFJZX0ZJRUxEUyk6CiAgICAgICAgICAgIHJldHVybiBbInJlZ2lzdHJ5IG11c3QgY29udGFpbiByZWNvcmRfaWQgYW5kIHN0YXR1cyJdCiAgICAgICAgZm9yIGxpbmUsIHJvdyBpbiBlbnVtZXJhdGUocmVhZGVyLCBzdGFydD0yKToKICAgICAgICAgICAgcmVjb3JkX2lkID0gcm93WyJyZWNvcmRfaWQiXS5zdHJpcCgpCiAgICAgICAgICAgIGlmIHJlY29yZF9pZCBpbiByZWdpc3RyeToKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJyZWdpc3RyeSBsaW5lIHtsaW5lfTogZHVwbGljYXRlIHJlY29yZF9pZCB7cmVjb3JkX2lkfSIpCiAgICAgICAgICAgIHJlZ2lzdHJ5W3JlY29yZF9pZF0gPSByb3dbInN0YXR1cyJdLnN0cmlwKCkKCiAgICBzZWVuX2V2ZW50czogc2V0W3N0cl0gPSBzZXQoKQogICAgY3VycmVudDogZGljdFtzdHIsIHN0cl0gPSB7fQogICAgbGFzdF90aW1lOiBkaWN0W3N0ciwgZGF0ZXRpbWVdID0ge30KICAgIHdpdGggZXZlbnRzX3BhdGgub3BlbigiciIsIGVuY29kaW5nPSJ1dGYtOC1zaWciLCBuZXdsaW5lPSIiKSBhcyBoYW5kbGU6CiAgICAgICAgcmVhZGVyID0gY3N2LkRpY3RSZWFkZXIoaGFuZGxlKQogICAgICAgIGlmIHJlYWRlci5maWVsZG5hbWVzICE9IEVWRU5UX0ZJRUxEUzoKICAgICAgICAgICAgcmV0dXJuIGVycm9ycyArIFtmImV2ZW50IGhlYWRlciBtdXN0IGJlIGV4YWN0bHk6IHsnLCcuam9pbihFVkVOVF9GSUVMRFMpfSJdCiAgICAgICAgZm9yIGxpbmUsIHJvdyBpbiBlbnVtZXJhdGUocmVhZGVyLCBzdGFydD0yKToKICAgICAgICAgICAgcHJlZml4ID0gZiJldmVudCBsaW5lIHtsaW5lfSIKICAgICAgICAgICAgZXZlbnRfaWQgPSByb3dbImV2ZW50X2lkIl0uc3RyaXAoKQogICAgICAgICAgICByZWNvcmRfaWQgPSByb3dbInJlY29yZF9pZCJdLnN0cmlwKCkKICAgICAgICAgICAgYmVmb3JlID0gcm93WyJmcm9tX3N0YXR1cyJdLnN0cmlwKCkKICAgICAgICAgICAgYWZ0ZXIgPSByb3dbInRvX3N0YXR1cyJdLnN0cmlwKCkKICAgICAgICAgICAgaWYgbm90IGV2ZW50X2lkIG9yIGV2ZW50X2lkIGluIHNlZW5fZXZlbnRzOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntwcmVmaXh9OiBldmVudF9pZCByZXF1aXJlZCBhbmQgdW5pcXVlIikKICAgICAgICAgICAgc2Vlbl9ldmVudHMuYWRkKGV2ZW50X2lkKQogICAgICAgICAgICBpZiByZWNvcmRfaWQgbm90IGluIHJlZ2lzdHJ5OgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntwcmVmaXh9OiB1bmtub3duIHJlY29yZF9pZCB7cmVjb3JkX2lkfSIpCiAgICAgICAgICAgIGlmIGFmdGVyIG5vdCBpbiBTVEFUVVNFUyBvciAoYmVmb3JlIGFuZCBiZWZvcmUgbm90IGluIFNUQVRVU0VTKToKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cHJlZml4fTogaW52YWxpZCBzdGF0dXMgdHJhbnNpdGlvbiB7YmVmb3JlIXJ9IC0+IHthZnRlciFyfSIpCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBleHBlY3RlZF9iZWZvcmUgPSBjdXJyZW50LmdldChyZWNvcmRfaWQsICIiKQogICAgICAgICAgICBpZiBiZWZvcmUgIT0gZXhwZWN0ZWRfYmVmb3JlOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntwcmVmaXh9OiBmcm9tX3N0YXR1cyB7YmVmb3JlIXJ9IGRvZXMgbm90IG1hdGNoIHByaW9yIGV2ZW50IHN0YXRlIHtleHBlY3RlZF9iZWZvcmUhcn0iKQogICAgICAgICAgICBpZiBub3QgYmVmb3JlIGFuZCBhZnRlciAhPSAiY2FuZGlkYXRlIjoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cHJlZml4fTogZmlyc3QgdHJhbnNpdGlvbiBtdXN0IGVudGVyIGNhbmRpZGF0ZSIpCiAgICAgICAgICAgIGVsaWYgYmVmb3JlIGluIFJBTksgYW5kIGFmdGVyIGluIFJBTksgYW5kIFJBTktbYWZ0ZXJdIDw9IFJBTktbYmVmb3JlXToKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cHJlZml4fTogZm9yd2FyZCBzdGF0dXMgbXVzdCBhZHZhbmNlIikKICAgICAgICAgICAgZWxpZiBiZWZvcmUgaW4gRVhDRVBUSU9OUzoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cHJlZml4fTogdGVybWluYWwgc3RhdHVzIHtiZWZvcmV9IGNhbm5vdCB0cmFuc2l0aW9uIikKICAgICAgICAgICAgaWYgYWZ0ZXIgaW4gRVhDRVBUSU9OUyBhbmQgbm90IHJvd1sibm90ZSJdLnN0cmlwKCk6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie3ByZWZpeH06IGV4Y2VwdGlvbiB0cmFuc2l0aW9uIHJlcXVpcmVzIG5vdGUiKQogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBvY2N1cnJlZCA9IGRhdGV0aW1lLmZyb21pc29mb3JtYXQocm93WyJvY2N1cnJlZF9hdCJdLnN0cmlwKCkucmVwbGFjZSgiWiIsICIrMDA6MDAiKSkKICAgICAgICAgICAgZXhjZXB0IFZhbHVlRXJyb3I6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie3ByZWZpeH06IG9jY3VycmVkX2F0IG11c3QgYmUgSVNPIDg2MDEiKQogICAgICAgICAgICAgICAgb2NjdXJyZWQgPSBOb25lCiAgICAgICAgICAgIGlmIG9jY3VycmVkIGlzIG5vdCBOb25lIGFuZCByZWNvcmRfaWQgaW4gbGFzdF90aW1lIGFuZCBvY2N1cnJlZCA8IGxhc3RfdGltZVtyZWNvcmRfaWRdOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntwcmVmaXh9OiBldmVudCB0aW1lIHByZWNlZGVzIHRoZSBwcmV2aW91cyByZWNvcmQgZXZlbnQiKQogICAgICAgICAgICBpZiBvY2N1cnJlZCBpcyBub3QgTm9uZToKICAgICAgICAgICAgICAgIGxhc3RfdGltZVtyZWNvcmRfaWRdID0gb2NjdXJyZWQKICAgICAgICAgICAgZXZpZGVuY2UgPSByb3dbImV2aWRlbmNlX3BhdGgiXS5zdHJpcCgpCiAgICAgICAgICAgIGlmIGFmdGVyICE9ICJjYW5kaWRhdGUiIGFuZCBub3QgZXZpZGVuY2U6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie3ByZWZpeH06IGV2aWRlbmNlX3BhdGggcmVxdWlyZWQgYWZ0ZXIgY2FuZGlkYXRlIikKICAgICAgICAgICAgZWxpZiBldmlkZW5jZSBhbmQgcm9vdCBpcyBub3QgTm9uZToKICAgICAgICAgICAgICAgIHBhdGggPSAocm9vdCAvIGV2aWRlbmNlKS5yZXNvbHZlKCkKICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICBwYXRoLnJlbGF0aXZlX3RvKHJvb3QpCiAgICAgICAgICAgICAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie3ByZWZpeH06IGV2aWRlbmNlX3BhdGggZXNjYXBlcyBwcm9qZWN0IHJvb3QiKQogICAgICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgICAgICBpZiBub3QgcGF0aC5leGlzdHMoKToKICAgICAgICAgICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntwcmVmaXh9OiBldmlkZW5jZV9wYXRoIG5vdCBmb3VuZDoge2V2aWRlbmNlfSIpCiAgICAgICAgICAgIGN1cnJlbnRbcmVjb3JkX2lkXSA9IGFmdGVyCgogICAgZm9yIHJlY29yZF9pZCwgc3RhdHVzIGluIHJlZ2lzdHJ5Lml0ZW1zKCk6CiAgICAgICAgaWYgY3VycmVudC5nZXQocmVjb3JkX2lkKSAhPSBzdGF0dXM6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJyZWdpc3RyeS9ldmVudCBtaXNtYXRjaCBmb3Ige3JlY29yZF9pZH06IHJlZ2lzdHJ5PXtzdGF0dXMhcn0sIGV2ZW50cz17Y3VycmVudC5nZXQocmVjb3JkX2lkKSFyfSIpCiAgICByZXR1cm4gZXJyb3JzCgoKZGVmIG1haW4oKSAtPiBpbnQ6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCJldmVudHMiLCB0eXBlPVBhdGgpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLXJlZ2lzdHJ5IiwgdHlwZT1QYXRoLCByZXF1aXJlZD1UcnVlKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1wcm9qZWN0LXJvb3QiLCB0eXBlPVBhdGgpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgaWYgbm90IGFyZ3MuZXZlbnRzLmlzX2ZpbGUoKSBvciBub3QgYXJncy5yZWdpc3RyeS5pc19maWxlKCk6CiAgICAgICAgcHJpbnQoIkVSUk9SOiBldmVudHMgb3IgcmVnaXN0cnkgZmlsZSBub3QgZm91bmQiLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDIKICAgIHJvb3QgPSBhcmdzLnByb2plY3Rfcm9vdC5yZXNvbHZlKCkgaWYgYXJncy5wcm9qZWN0X3Jvb3QgZWxzZSBOb25lCiAgICBpZiByb290IGlzIG5vdCBOb25lIGFuZCBub3Qgcm9vdC5pc19kaXIoKToKICAgICAgICBwcmludChmIkVSUk9SOiBwcm9qZWN0IHJvb3Qgbm90IGZvdW5kOiB7cm9vdH0iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDIKICAgIGVycm9ycyA9IHZhbGlkYXRlKGFyZ3MuZXZlbnRzLCBhcmdzLnJlZ2lzdHJ5LCByb290KQogICAgaWYgZXJyb3JzOgogICAgICAgIGZvciBlcnJvciBpbiBlcnJvcnM6CiAgICAgICAgICAgIHByaW50KGYiRVJST1I6IHtlcnJvcn0iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDEKICAgIHByaW50KGYiT0s6IGNvcnB1cyBldmVudHMgdmFsaWQ6IHthcmdzLmV2ZW50cy5yZXNvbHZlKCl9IikKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHJhaXNlIFN5c3RlbUV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+"""Validate append-only corpus status events against the current registry."""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import sys
+from datetime import datetime
+from pathlib import Path
+
+EVENT_FIELDS = ["event_id", "record_id", "from_status", "to_status", "occurred_at", "evidence_path", "note"]
+REGISTRY_FIELDS = ["record_id", "status"]
+FORWARD = ["candidate", "screened-in", "metadata-verified", "zotero-linked", "fulltext-ready", "analyzed", "matrix-ready", "cited"]
+EXCEPTIONS = {"screened-out", "blocked", "superseded"}
+STATUSES = set(FORWARD) | EXCEPTIONS
+RANK = {status: index for index, status in enumerate(FORWARD)}
+
+
+def validate(events_path: Path, registry_path: Path, root: Path | None) -> list[str]:
+    errors: list[str] = []
+    registry: dict[str, str] = {}
+    with registry_path.open("r", encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        if not reader.fieldnames or any(field not in reader.fieldnames for field in REGISTRY_FIELDS):
+            return ["registry must contain record_id and status"]
+        for line, row in enumerate(reader, start=2):
+            record_id = row["record_id"].strip()
+            if record_id in registry:
+                errors.append(f"registry line {line}: duplicate record_id {record_id}")
+            registry[record_id] = row["status"].strip()
+
+    seen_events: set[str] = set()
+    current: dict[str, str] = {}
+    last_time: dict[str, datetime] = {}
+    with events_path.open("r", encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        if reader.fieldnames != EVENT_FIELDS:
+            return errors + [f"event header must be exactly: {','.join(EVENT_FIELDS)}"]
+        for line, row in enumerate(reader, start=2):
+            prefix = f"event line {line}"
+            event_id = row["event_id"].strip()
+            record_id = row["record_id"].strip()
+            before = row["from_status"].strip()
+            after = row["to_status"].strip()
+            if not event_id or event_id in seen_events:
+                errors.append(f"{prefix}: event_id required and unique")
+            seen_events.add(event_id)
+            if record_id not in registry:
+                errors.append(f"{prefix}: unknown record_id {record_id}")
+            if after not in STATUSES or (before and before not in STATUSES):
+                errors.append(f"{prefix}: invalid status transition {before!r} -> {after!r}")
+                continue
+            expected_before = current.get(record_id, "")
+            if before != expected_before:
+                errors.append(f"{prefix}: from_status {before!r} does not match prior event state {expected_before!r}")
+            if not before and after != "candidate":
+                errors.append(f"{prefix}: first transition must enter candidate")
+            elif before in RANK and after in RANK and RANK[after] <= RANK[before]:
+                errors.append(f"{prefix}: forward status must advance")
+            elif before in EXCEPTIONS:
+                errors.append(f"{prefix}: terminal status {before} cannot transition")
+            if after in EXCEPTIONS and not row["note"].strip():
+                errors.append(f"{prefix}: exception transition requires note")
+            try:
+                occurred = datetime.fromisoformat(row["occurred_at"].strip().replace("Z", "+00:00"))
+            except ValueError:
+                errors.append(f"{prefix}: occurred_at must be ISO 8601")
+                occurred = None
+            if occurred is not None and record_id in last_time and occurred < last_time[record_id]:
+                errors.append(f"{prefix}: event time precedes the previous record event")
+            if occurred is not None:
+                last_time[record_id] = occurred
+            evidence = row["evidence_path"].strip()
+            if after != "candidate" and not evidence:
+                errors.append(f"{prefix}: evidence_path required after candidate")
+            elif evidence and root is not None:
+                path = (root / evidence).resolve()
+                try:
+                    path.relative_to(root)
+                except ValueError:
+                    errors.append(f"{prefix}: evidence_path escapes project root")
+                else:
+                    if not path.exists():
+                        errors.append(f"{prefix}: evidence_path not found: {evidence}")
+            current[record_id] = after
+
+    for record_id, status in registry.items():
+        if current.get(record_id) != status:
+            errors.append(f"registry/event mismatch for {record_id}: registry={status!r}, events={current.get(record_id)!r}")
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("events", type=Path)
+    parser.add_argument("--registry", type=Path, required=True)
+    parser.add_argument("--project-root", type=Path)
+    args = parser.parse_args()
+    if not args.events.is_file() or not args.registry.is_file():
+        print("ERROR: events or registry file not found", file=sys.stderr)
+        return 2
+    root = args.project_root.resolve() if args.project_root else None
+    if root is not None and not root.is_dir():
+        print(f"ERROR: project root not found: {root}", file=sys.stderr)
+        return 2
+    errors = validate(args.events, args.registry, root)
+    if errors:
+        for error in errors:
+            print(f"ERROR: {error}", file=sys.stderr)
+        return 1
+    print(f"OK: corpus events valid: {args.events.resolve()}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

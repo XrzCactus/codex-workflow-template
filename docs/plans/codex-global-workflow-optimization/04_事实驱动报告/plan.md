@@ -1,1 +1,19 @@
-IyDkuovlrp7pqbHliqjmiqXlkYrpmLbmrrXorqHliJIKCiMjIOmYtuauteebruaghwoKLSDliJvlu7ogYHZlcmlmaWVkLXByb2plY3QtcmVwb3J0aW5nYO+8jOS7juadg+WogeS6i+Wunua6kOeUn+aIkOWRqOaKpeOAgemYtuauteaKpeWRiuWSjOWPkeW4g+WJjeajgOafpee7k+aenOOAggoKIyMg6Zi25q616L6555WMCgotIElu77ya5LqL5a6e5rqQ5Y+R546w44CB6K+B5o2uIGxlZGdlcuOAgeeKtuaAgeWIhuexu+OAgeaKpeWRiuaooeadv+WSjOWPkeW4g+mXqOOAggotIE91dO+8muiHquWKqOS/ruaUuemhueebrueKtuaAgeOAgeabv+eUqOaIt+aJueWHhue7k+iuuuaIluWPkeW4g+aWh+aho+OAggoKIyMg5a6M5oiQ5p2h5Lu2CgotIHNraWxsIOWSjOaooeadv+mAmui/h+mqjOivge+8m+agt+S+i+aKpeWRiuS4reeahOS6i+WunuWdh+acieivgeaNrui3r+W+hO+8jOacquefpemhueS4jeiiq+WGmeaIkOWujOaIkOOAggoKIyMg5aSN55uY5Yy6CgotIOWujOaIkOaDheWGte+8muS6i+Wunua6kOebmOeCueWZqOOAgWV2aWRlbmNlIGxlZGdlcuOAgeaKpeWRiuaooeadv+OAgeiBmuWQiOeKtuaAgeWSjOWPkeW4g+mXqOWujOaIkO+8m+ecn+WunumhueebruWbnuW9kuWQjuaUtue0p+S4tOaXtuebruW9leS4juiZmuaLn+eOr+Wig+i/h+a7pOOAggotIOWFs+mUruWGs+etlu+8mue8uuWwkeadg+WogeivgeaNrueahOKAnOWujOaIkOKAnemZjeS4uiBgdW5rbm93bmDvvJvoh6rliqjljJblj6ror7vlubbmmL7lvI/miqXlkYogY292ZXJhZ2UgZ2Fw44CCCg==
+# 事实驱动报告阶段计划
+
+## 阶段目标
+
+- 创建 `verified-project-reporting`，从权威事实源生成周报、阶段报告和发布前检查结果。
+
+## 阶段边界
+
+- In：事实源发现、证据 ledger、状态分类、报告模板和发布门。
+- Out：自动修改项目状态、替用户批准结论或发布文档。
+
+## 完成条件
+
+- skill 和模板通过验证；样例报告中的事实均有证据路径，未知项不被写成完成。
+
+## 复盘区
+
+- 完成情况：事实源盘点器、evidence ledger、报告模板、聚合状态和发布门完成；真实项目回归后收紧临时目录与虚拟环境过滤。
+- 关键决策：缺少权威证据的“完成”降为 `unknown`；自动化只读并显式报告 coverage gap。

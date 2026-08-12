@@ -1,1 +1,47 @@
-IyA856CU56m25Li76aKYPue7vOi/sOaAu+iuoeWIkgoKIyMg5LiA5Y+l6K+d55uu5qCHCgotIDzln7rkuo7lj6/ov73muq/mlofnjK7or4Hmja7lvaLmiJDnoJTnqbbnjrDnirbnu7zov7DvvIzlubblnKjlrqHmn6XpgJrov4flkI7lvZLnurPpobnnm67mlrnms5XmlrnmoYg+CgojIyDmlofmoaPnsbvlnosKCi0g5b2T5YmN5Li75paH5qGj77yaYOeglOeptueOsOeKtue7vOi/sGAKLSDlkI7nu63mtL7nlJ/mlofmoaPvvJpg5pa55rOV5pa55qGI5b2S57qz5oql5ZGKYAoKIyMg5b2T5YmN6Zi25q61CgotIOmYtuautSBJRO+8mmAwMGAKLSDpmLbmrrXlkI3np7DvvJpg6Zeu6aKY5LiO6L6555WMYAotIOmYtuauteeKtuaAge+8mmBhY3RpdmVgCgojIyDpmLbmrrXmgLvooagKCnwgSUQgfCDpmLbmrrUgfCBSZXF1aXJlZCBza2lsbCB8IOS4u+imgeS6p+eJqSB8IOWujOaIkOadoeS7tiB8IOeKtuaAgSB8CnwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwKfCBgMDBgIHwg6Zeu6aKY5LiO6L6555WMIHwgYGxheWVyZWQtcHJvamVjdC1wbGFubmluZ2AgfCDnoJTnqbbpl67popjjgIHojIPlm7TjgIHorqHliJIgfCBHb2Fs44CB6L6555WM44CBRG9uZSB3aGVuIOaYjuehriB8IGBhY3RpdmVgIHwKfCBgMDFgIHwg5qOA57Si5LiO562b6YCJIHwgYHNlYXJjaC1zY2hvbGFybHktbGl0ZXJhdHVyZWAgfCDmo4DntKLljY/orq7jgIHml6Xlv5fjgIHnrZvpgInooaggfCDov4fnqIvlj6/lpI3njrDvvIzopobnm5bnvLrlj6PmmI7noa4gfCBgcGxhbm5lZGAgfAp8IGAwMmAgfCDor63mlpnlhaXlupMgfCBab3Rlcm8v6aG555uu5paH54yu5bqT6IO95YqbIHwg5Y676YeN6K+t5paZ44CB6ZmE5Lu254q25oCBIHwg5qC45b+D5YWo5paH5Y+v5a6a5L2NIHwgYHBsYW5uZWRgIHwKfCBgMDNgIHwg5paH54yu5Y2hIHwgYHBkZi1saXRlcmF0dXJlLWFuYWx5c2lzYCB8IOWNleevh+ivgeaNruWNoSB8IOaguOW/g+e7k+iuuuWPr+i/vea6ryB8IGBwbGFubmVkYCB8CnwgYDA0YCB8IOaWueazleefqemYtSB8IGBidWlsZC1tZXRob2QtbWF0cml4YCB8IOaWueazleS4juWPmOmHj+efqemYtSB8IOWPr+avlOi+g+Wtl+auteWujOaIkCB8IGBwbGFubmVkYCB8CnwgYDA1YCB8IOahhuaetuaYoOWwhCB8IGBtYXAtcmV2aWV3LWV2aWRlbmNlYCB8IOaPkOe6suWSjOivgeaNruaYoOWwhCB8IOaguOW/g+iuuueCueWdh+acieivgeaNruaIliBHYXAgSUQgfCBgcGxhbm5lZGAgfAp8IGAwNmAgfCDmraPmloflhpnkvZwgfCBgZHJhZnQtZXZpZGVuY2UtYmFzZWQtcmV2aWV3YCB8IOe7vOi/sOato+aWhyB8IOeroOiKgui+vuWIsCBgcmVhZHktZm9yLWF1ZGl0YCB8IGBwbGFubmVkYCB8CnwgYDA3YCB8IOeLrOeri+WuoeafpSB8IGBhdWRpdC1saXRlcmF0dXJlLXJldmlld2AgfCDlrqHmn6XmiqXlkYogfCBQMC9QMSDlhbPpl60gfCBgcGxhbm5lZGAgfAp8IGAwOGAgfCDmlrnms5XlvZLnurMgfCBgbWFwLXJldmlldy1ldmlkZW5jZWAgKyBgZHJhZnQtZXZpZGVuY2UtYmFzZWQtcmV2aWV3YCB8IOmhueebruaWueazleaKpeWRiiB8IOmhueebruWIpOaWreS4jueglOeptuivgeaNruWIhuemuyB8IGBwbGFubmVkYCB8CgojIyBTb3VyY2UgT2YgVHJ1dGgKCi0g5qOA57Si6IyD5Zu077yaYDxwYXRoPmAKLSDmlofnjK7nm67lvZUvWm90ZXJvIOmbhuWQiO+8mmA8Y29sbGVjdGlvbiBvciBwYXRoPmAKLSDmlofnjK7ljaHvvJpgPHBhdGg+YAotIOaWueazleefqemYte+8mmA8cGF0aD5gCi0g6K+B5o2u5pig5bCE77yaYDxwYXRoPmAKLSDmraPlvI/miqXlkYrvvJpgPHBhdGg+YAoKIyMg5rK755CG6KeE5YiZCgotIOW9k+WJjemYtuauteWGmeWunu+8jOWQjue7remYtuauteS/neeVmeWPr+aJp+ihjOmqqOaetuOAggotIOavj+S4qumYtuauteS9v+eUqCBgc3RhZ2UtcGxhbi10ZW1wbGF0ZS5tZGAg5ZKMIGBzdGFnZS10b2RvLXRlbXBsYXRlLm1kYCDlrp7kvovljJbjgIIKLSDlj5HnjrDor4Hmja7nvLrlj6Pml7bmjInlt6XkvZzmtYHov5Tlm57kuIrmuLjvvIzkuI3nlKjmjqjmtYvooaXpvZDjgIIKLSDnoJTnqbbnjrDnirbnu7zov7DpgJrov4flrqHmn6XlkI7vvIzlho3ov5vlhaXmlrnms5XmlrnmoYjlvZLnurPjgIIKLSDlpJbpg6jlkIzmraXlpLHotKXkuI3mlLnlj5jmnKzlnLAgc291cmNlIG9mIHRydXRo44CCCg==
+# <研究主题>综述总计划
+
+## 一句话目标
+
+- <基于可追溯文献证据形成研究现状综述，并在审查通过后归纳项目方法方案>
+
+## 文档类型
+
+- 当前主文档：`研究现状综述`
+- 后续派生文档：`方法方案归纳报告`
+
+## 当前阶段
+
+- 阶段 ID：`00`
+- 阶段名称：`问题与边界`
+- 阶段状态：`active`
+
+## 阶段总表
+
+| ID | 阶段 | Required skill | 主要产物 | 完成条件 | 状态 |
+| --- | --- | --- | --- | --- | --- |
+| `00` | 问题与边界 | `layered-project-planning` | 研究问题、范围、计划 | Goal、边界、Done when 明确 | `active` |
+| `01` | 检索与筛选 | `search-scholarly-literature` | 检索协议、日志、筛选表 | 过程可复现，覆盖缺口明确 | `planned` |
+| `02` | 语料入库 | Zotero/项目文献库能力 | 去重语料、附件状态 | 核心全文可定位 | `planned` |
+| `03` | 文献卡 | `pdf-literature-analysis` | 单篇证据卡 | 核心结论可追溯 | `planned` |
+| `04` | 方法矩阵 | `build-method-matrix` | 方法与变量矩阵 | 可比较字段完成 | `planned` |
+| `05` | 框架映射 | `map-review-evidence` | 提纲和证据映射 | 核心论点均有证据或 Gap ID | `planned` |
+| `06` | 正文写作 | `draft-evidence-based-review` | 综述正文 | 章节达到 `ready-for-audit` | `planned` |
+| `07` | 独立审查 | `audit-literature-review` | 审查报告 | P0/P1 关闭 | `planned` |
+| `08` | 方法归纳 | `map-review-evidence` + `draft-evidence-based-review` | 项目方法报告 | 项目判断与研究证据分离 | `planned` |
+
+## Source Of Truth
+
+- 检索范围：`<path>`
+- 文献目录/Zotero 集合：`<collection or path>`
+- 文献卡：`<path>`
+- 方法矩阵：`<path>`
+- 证据映射：`<path>`
+- 正式报告：`<path>`
+
+## 治理规则
+
+- 当前阶段写实，后续阶段保留可执行骨架。
+- 每个阶段使用 `stage-plan-template.md` 和 `stage-todo-template.md` 实例化。
+- 发现证据缺口时按工作流返回上游，不用推测补齐。
+- 研究现状综述通过审查后，再进入方法方案归纳。
+- 外部同步失败不改变本地 source of truth。

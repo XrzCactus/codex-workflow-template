@@ -1,1 +1,69 @@
-IyBge3Rhc2sgbmFtZX1gIHRlY2huaWNhbCBzcGVjaWZpY2F0aW9uCgpEZWxldGUgc2VjdGlvbnMgdGhhdCBkbyBub3QgYWZmZWN0IHRoZSB0YXNrLiBEbyBub3QgZmlsbCBmaWVsZHMgd2l0aCBpbnZlbnRlZCBjb250ZW50LgoKIyMgTWV0YWRhdGEKCnwgRmllbGQgfCBWYWx1ZSB8CnwgLS0tIHwgLS0tIHwKfCBTcGVjIElEIHwgYHtTUEVDLUlEfWAgfAp8IFN0YXR1cyB8IGBEUkFGVCAvIFJFVklFVyAvIEFQUFJPVkVEIC8gSU1QTEVNRU5USU5HIC8gVkVSSUZZSU5HIC8gRE9ORWAgfAp8IFJpc2sgbGV2ZWwgfCBgU0MtMSAvIFNDLTJgIHwKfCBWZXJzaW9uIHwgYHt2ZXJzaW9ufWAgfAp8IFNvdXJjZSBvZiB0cnV0aCB8IGB7bGlua3N9YCB8CnwgSW1wbGVtZW50YXRpb24gYXV0aG9yaXR5IHwgYHtvcmlnaW5hbCByZXF1ZXN0IG9yIGxhdGVyIGluc3RydWN0aW9ufWAgfAoKIyMgT3V0Y29tZQoKLSBHb2FsOiBgey4uLn1gCi0gQ3VycmVudCBwcm9ibGVtIGFuZCBldmlkZW5jZTogYHsuLi59YAotIERvbmUgV2hlbjogYHsuLi59YAotIE5vbi1nb2FsczogYHsuLi59YAoKIyMgU2NvcGUgYW5kIGNvbnN0cmFpbnRzCgotIEluIHNjb3BlOiBgey4uLn1gCi0gT3V0IG9mIHNjb3BlOiBgey4uLn1gCi0gUnVudGltZSwgZGVwZW5kZW5jeSwgbGljZW5zZSwgc2VjdXJpdHksIGFuZCBjb21wYXRpYmlsaXR5IGNvbnN0cmFpbnRzOiBgey4uLn1gCgojIyBDb250cmFjdHMgYW5kIGRhdGEgc2VtYW50aWNzCgp8IE5hbWUgfCBNZWFuaW5nIHwgVHlwZSAvIGZvcm1hdCAvIHVuaXQgfCBQcm9kdWNlciB8IENvbnN1bWVyIHwgSW52YXJpYW50IHwKfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfAp8IGB7ZmllbGR9YCB8IGB7Li4ufWAgfCBgey4uLn1gIHwgYHsuLi59YCB8IGB7Li4ufWAgfCBgey4uLn1gIHwKCi0gSW50ZXJmYWNlcyBhbmQgc2NoZW1hczogYHsuLi59YAotIElkZW50aXR5LCB2ZXJzaW9uLCBoYXNoLCBhbmQgb3JkZXJpbmcgcnVsZXM6IGB7Li4ufWAKLSBFcnJvcnMsIHJldHJ5LCBmYWxsYmFjaywgcm9sbGJhY2ssIGFuZCBmb3JiaWRkZW4gc2lsZW50IGJlaGF2aW9yOiBgey4uLn1gCgojIyBSZXF1aXJlbWVudHMKCnwgSUQgfCBUZXN0YWJsZSByZXF1aXJlbWVudCB8IFByaW9yaXR5IHwgVmVyaWZpY2F0aW9uIElEIHwKfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfAp8IGBGUi0wMDFgIHwgYFRoZSBzeXN0ZW0gbXVzdCAuLi5gIHwgYFAwYCB8IGBWVC0wMDFgIHwKCiMjIERlc2lnbgoKLSBBcmNoaXRlY3R1cmUgYW5kIGJvdW5kYXJpZXM6IGB7Li4ufWAKLSBEb21haW4gb2JqZWN0cyBhbmQgZGF0YSBmbG93OiBgey4uLn1gCi0gRnVuY3Rpb25zIGFuZCBpbnRlcmZhY2VzOiBgey4uLn1gCi0gQWxnb3JpdGhtIGFuZCBlZGdlIGNvbmRpdGlvbnM6IGB7Li4ufWAKLSBBbHRlcm5hdGl2ZXMgYW5kIHRyYWRlb2ZmczogYHsuLi59YAoKIyMgSW1wbGVtZW50YXRpb24gcGxhbgoKLSBFeGlzdGluZyBwbGFuIGxpbmtzOiBgey4uLn1gCi0gT3JkZXJlZCBpbXBsZW1lbnRhdGlvbiBzdGVwczogYHsuLi59YAotIE1pZ3JhdGlvbiBvciByb2xsYmFjayBzZXF1ZW5jZTogYHsuLi59YAoKIyMgVmVyaWZpY2F0aW9uIG1hdHJpeAoKfCBWZXJpZmljYXRpb24gSUQgfCBSZXF1aXJlbWVudCBJRCB8IExldmVsIHwgTWV0aG9kIHwgUGFzc2luZyBjb25kaXRpb24gfCBFdmlkZW5jZSB8CnwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwKfCBgVlQtMDAxYCB8IGBGUi0wMDFgIHwgYHVuaXQgLyBpbnRlZ3JhdGlvbiAvIHN5c3RlbSAvIHJldmlld2AgfCBgey4uLn1gIHwgYHsuLi59YCB8IGB7cGF0aCBvciByZXN1bHR9YCB8CgojIyBSaXNrcyBhbmQgZGVjaXNpb25zCgp8IElEIHwgVHlwZSB8IERlc2NyaXB0aW9uIHwgQmxvY2tpbmcgfCBEZWNpc2lvbiAvIHN0YXR1cyB8CnwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwKfCBgUS0wMDFgIHwgYHF1ZXN0aW9uIC8gcmlzayAvIGFzc3VtcHRpb25gIHwgYHsuLi59YCB8IGB5ZXMgLyBub2AgfCBgey4uLn1gIHwK
+# `{task name}` technical specification
+
+Delete sections that do not affect the task. Do not fill fields with invented content.
+
+## Metadata
+
+| Field | Value |
+| --- | --- |
+| Spec ID | `{SPEC-ID}` |
+| Status | `DRAFT / REVIEW / APPROVED / IMPLEMENTING / VERIFYING / DONE` |
+| Risk level | `SC-1 / SC-2` |
+| Version | `{version}` |
+| Source of truth | `{links}` |
+| Implementation authority | `{original request or later instruction}` |
+
+## Outcome
+
+- Goal: `{...}`
+- Current problem and evidence: `{...}`
+- Done When: `{...}`
+- Non-goals: `{...}`
+
+## Scope and constraints
+
+- In scope: `{...}`
+- Out of scope: `{...}`
+- Runtime, dependency, license, security, and compatibility constraints: `{...}`
+
+## Contracts and data semantics
+
+| Name | Meaning | Type / format / unit | Producer | Consumer | Invariant |
+| --- | --- | --- | --- | --- | --- |
+| `{field}` | `{...}` | `{...}` | `{...}` | `{...}` | `{...}` |
+
+- Interfaces and schemas: `{...}`
+- Identity, version, hash, and ordering rules: `{...}`
+- Errors, retry, fallback, rollback, and forbidden silent behavior: `{...}`
+
+## Requirements
+
+| ID | Testable requirement | Priority | Verification ID |
+| --- | --- | --- | --- |
+| `FR-001` | `The system must ...` | `P0` | `VT-001` |
+
+## Design
+
+- Architecture and boundaries: `{...}`
+- Domain objects and data flow: `{...}`
+- Functions and interfaces: `{...}`
+- Algorithm and edge conditions: `{...}`
+- Alternatives and tradeoffs: `{...}`
+
+## Implementation plan
+
+- Existing plan links: `{...}`
+- Ordered implementation steps: `{...}`
+- Migration or rollback sequence: `{...}`
+
+## Verification matrix
+
+| Verification ID | Requirement ID | Level | Method | Passing condition | Evidence |
+| --- | --- | --- | --- | --- | --- |
+| `VT-001` | `FR-001` | `unit / integration / system / review` | `{...}` | `{...}` | `{path or result}` |
+
+## Risks and decisions
+
+| ID | Type | Description | Blocking | Decision / status |
+| --- | --- | --- | --- | --- |
+| `Q-001` | `question / risk / assumption` | `{...}` | `yes / no` | `{...}` |

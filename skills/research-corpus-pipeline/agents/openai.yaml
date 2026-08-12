@@ -1,1 +1,4 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJSZXNlYXJjaCBDb3JwdXMgUGlwZWxpbmUiDQogIHNob3J0X2Rlc2NyaXB0aW9uOiAiVHJhY2UgbGl0ZXJhdHVyZSBmcm9tIHNlYXJjaCB0aHJvdWdoIFpvdGVybyBhbmQgY2l0YXRpb25zIg0KICBkZWZhdWx0X3Byb21wdDogIlVzZSAkcmVzZWFyY2gtY29ycHVzLXBpcGVsaW5lIHRvIGJ1aWxkIG9yIGFkdmFuY2UgYSB0cmFjZWFibGUgbGl0ZXJhdHVyZSBjb3JwdXMgZnJvbSBzZWFyY2ggdGhyb3VnaCBab3Rlcm8sIGV2aWRlbmNlIHN5bnRoZXNpcywgYW5kIGNpdGF0aW9ucy4iDQo=
+interface:
+  display_name: "Research Corpus Pipeline"
+  short_description: "Trace literature from search through Zotero and citations"
+  default_prompt: "Use $research-corpus-pipeline to build or advance a traceable literature corpus from search through Zotero, evidence synthesis, and citations."

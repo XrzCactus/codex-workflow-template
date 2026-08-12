@@ -1,1 +1,25 @@
-IyDpobnnm67mlofku7bkuI7otYTmlpnmgLvntKLlvJUKCiMjIOS9v+eUqOinhOWImQoKLSDmnKzntKLlvJXmmK/pobnnm67mlofmoaPnirbmgIHjgIHlkI7nu6flhbPns7vlkozotYTmlpnkvb/nlKjovrnnlYznmoTllK/kuIDnmbvorrDlhaXlj6PjgIIKLSDigJznirbmgIHigJ3mj4/ov7DnlJ/lkb3lkajmnJ/vvJvigJzotYTmlpnnrYnnuqfigJ3mj4/ov7DmnZDmlpnlj6/mib/mi4XnmoTor4Hmja7op5LoibLjgIIKLSDmm7TmlrDmlofku7bnirbmgIHmiJbot6/lvoTml7bvvIzlkIzmraXmm7TmlrDmnKzntKLlvJXkuI7miYDmnInlhaXnq5nlvJXnlKjjgIIKCiMjIOaWh+aho+aXj+eZu+iusAoKfCDmlofmoaPml48gfCDnirbmgIEgfCDmlofku7bot6/lvoQgfCDlvZPliY3kvZznlKggfCDliY3pqbEgfCDlkI7nu6fmiJbmm7/ku6Pmlofku7YgfCDmnIDlkI7lrqHmn6Xml6XmnJ8gfCDlt7Lnn6Xpl67popggfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CnwgYHtmYW1pbHl9YCB8IGAoTUFJTilgIHwgYHtwYXRofWAgfCBge3JvbGV9YCB8IGB7cGF0aCBvciAtfWAgfCBge3BhdGggb3IgLX1gIHwgYHtZWVlZLU1NLUREfWAgfCBgey4uLn1gIHwKCiMjIOi1hOaWmeeZu+iusAoKfCDotYTmlpkgSUQgfCDlkI3np7DkuI7ot6/lvoQgfCDotYTmlpnnrYnnuqcgfCDmnaXmupAgfCDlj6/nlKjkuo7mraPlvI/nu5PorrogfCDlvJXnlKjkuI7lpI3nlKjovrnnlYwgfCDkv53lr4bovrnnlYwgfCDmnIDlkI7moLjpqozml6XmnJ8gfCDlt7Lnn6Xpl67popggfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CnwgYHtJRH1gIHwgYHtuYW1lL3BhdGh9YCB8IGB7Zm9ybWFsIGV2aWRlbmNlIC8gaW50ZXJuYWwgcmVxdWlyZW1lbnQgLyBuYXZpZ2F0aW9uIC8gd29ya2luZyBhcnRpZmFjdH1gIHwgYHtzb3VyY2V9YCB8IGB5ZXMgLyBubyAvIGNvbmRpdGlvbmFsYCB8IGB7Li4ufWAgfCBgey4uLn1gIHwgYHtZWVlZLU1NLUREfWAgfCBgey4uLn1gIHwKCiMjIOWFvOWuueWFpeWPo+S4jui/geenu+iusOW9lQoKfCDml6flhaXlj6MgfCDlvZPliY3lhaXlj6MgfCDlpITnkIbmlrnlvI8gfCDml6XmnJ8gfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CnwgYHtvbGQgcGF0aH1gIHwgYHtuZXcgcGF0aH1gIHwgYHtwb2ludGVyIC8gbWlncmF0ZWQgLyBhcmNoaXZlZH1gIHwgYHtZWVlZLU1NLUREfWAgfAo=
+# 项目文件与资料总索引
+
+## 使用规则
+
+- 本索引是项目文档状态、后继关系和资料使用边界的唯一登记入口。
+- “状态”描述生命周期；“资料等级”描述材料可承担的证据角色。
+- 更新文件状态或路径时，同步更新本索引与所有入站引用。
+
+## 文档族登记
+
+| 文档族 | 状态 | 文件路径 | 当前作用 | 前驱 | 后继或替代文件 | 最后审查日期 | 已知问题 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `{family}` | `(MAIN)` | `{path}` | `{role}` | `{path or -}` | `{path or -}` | `{YYYY-MM-DD}` | `{...}` |
+
+## 资料登记
+
+| 资料 ID | 名称与路径 | 资料等级 | 来源 | 可用于正式结论 | 引用与复用边界 | 保密边界 | 最后核验日期 | 已知问题 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `{ID}` | `{name/path}` | `{formal evidence / internal requirement / navigation / working artifact}` | `{source}` | `yes / no / conditional` | `{...}` | `{...}` | `{YYYY-MM-DD}` | `{...}` |
+
+## 兼容入口与迁移记录
+
+| 旧入口 | 当前入口 | 处理方式 | 日期 |
+| --- | --- | --- | --- |
+| `{old path}` | `{new path}` | `{pointer / migrated / archived}` | `{YYYY-MM-DD}` |

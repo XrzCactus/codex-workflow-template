@@ -1,1 +1,22 @@
-IyDlhajlsYDpm4bmiJDkuI7ot6jpobnnm67pqozmlLbmiafooYzmuIXljZUKCiMjIE5vdwoKLSDml6DjgIIKCiMjIE5leHQKCi0g5peg44CCCgojIyBCbG9ja2VkCgotIOaXoOOAggoKIyMgRG9uZQoKLSBbeF0g5pu05paw5qih5p2/5LuT5YWl5Y+j44CB5pys5py65YWo5bGA6KeE5YiZ5ZKMIGBhbmFseXNpc2Ag5Y+q6K+7IHByb2ZpbGXjgIIKLSBbeF0g5a6J6KOF5LiJ5LiqIHNraWxs44CB6KGl5by6IHNwZWMtY29kaW5n77yM5bm26YCS5b2S5ZOI5biM5a+55q+U44CCCi0gW3hdIOWNh+e6p+WRqOW6puivgeaNruWbnumhvu+8jOaWsOWinuaciOW6piBab3Rlcm8g5Y+q6K+75YGl5bq35qOA5p+l44CCCi0gW3hdIOWujOaIkOaWh+eMruOAgeS7o+eggeOAgeS9k+ezu+S7v+ecn+WSjOWGmeS9nOWbm+exu+S7o+ihqOWcuuaZr+eahOWPquivu+mqjOaUtuOAggotIFt4XSDlu7rnq4vmsLjkuYXmraPlj43kvovlpZHnuqblm57lvZLohJrmnKzlubbpgJrov4fjgIIKLSBbeF0g6YCa6L+HIFpvdGVybyDmj5Lku7YgVUkg5a6J6KOFIEJldHRlciBCaWJUZVggOS4wLjI377yM6YeN5ZCv5bm26aqM6K+B56iz5a6aIGNpdGF0aW9uIGtleSDkuI7kuKTmrKHlrZfoioLkuIDoh7TnmoQgNzIwIOadoSBCaWJUZVgg5a+85Ye644CCCg==
+# 全局集成与跨项目验收执行清单
+
+## Now
+
+- 无。
+
+## Next
+
+- 无。
+
+## Blocked
+
+- 无。
+
+## Done
+
+- [x] 更新模板仓入口、本机全局规则和 `analysis` 只读 profile。
+- [x] 安装三个 skill、补强 spec-coding，并递归哈希对比。
+- [x] 升级周度证据回顾，新增月度 Zotero 只读健康检查。
+- [x] 完成文献、代码、体系仿真和写作四类代表场景的只读验收。
+- [x] 建立永久正反例契约回归脚本并通过。
+- [x] 通过 Zotero 插件 UI 安装 Better BibTeX 9.0.27，重启并验证稳定 citation key 与两次字节一致的 720 条 BibTeX 导出。

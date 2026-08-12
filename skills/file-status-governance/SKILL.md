@@ -1,1 +1,84 @@
-LS0tCm5hbWU6IGZpbGUtc3RhdHVzLWdvdmVybmFuY2UKZGVzY3JpcHRpb246IEdvdmVybiBkb2N1bWVudCB2ZXJzaW9ucywgc3RhdHVzIHByZWZpeGVzLCBzdWNjZXNzb3IgcmVsYXRpb25zaGlwcywgbWF0ZXJpYWwgY2xhc3NlcywgYW5kIGEgc2luZ2xlIHByb2plY3Qtd2lkZSBmaWxlIGluZGV4LiBVc2UgZm9yIGxvbmctcnVubmluZyBwcm9qZWN0cyB3aXRoIGNvbXBldGluZyByZXBvcnQgdmVyc2lvbnMsIG1peGVkIHNvdXJjZSBhbmQgZ2VuZXJhdGVkIG1hdGVyaWFscywgcmVuYW1lcyB0aGF0IGNhbiBicmVhayByZWZlcmVuY2VzLCBhcmNoaXZlIGNsZWFudXAsIG9yIHJlcXVlc3RzIHRvIGVzdGFibGlzaCBvciBhdWRpdCBkb2N1bWVudCBzdGF0dXMgZ292ZXJuYW5jZS4gRG8gbm90IHVzZSBmb3Igb3JkaW5hcnkgc291cmNlLWNvZGUgZmlsZW5hbWVzIG9yIGEgc21hbGwgb25lLW9mZiBmb2xkZXIuCi0tLQoKIyBGaWxlIFN0YXR1cyBHb3Zlcm5hbmNlCgpNYWtlIHRoZSBjdXJyZW50IGF1dGhvcml0YXRpdmUgZG9jdW1lbnQgZWFzeSB0byBpZGVudGlmeSB3aXRob3V0IGRlc3Ryb3lpbmcgaGlzdG9yeS4gS2VlcCBsaWZlY3ljbGUgc3RhdHVzIHNlcGFyYXRlIGZyb20gZXZpZGVuY2Ugb3IgbWF0ZXJpYWwgY2xhc3MuCgojIyBEZWNpZGUgd2hldGhlciBnb3Zlcm5hbmNlIGlzIG5lZWRlZAoKVXNlIHRoaXMgd29ya2Zsb3cgd2hlbiBhdCBsZWFzdCBvbmUgY29uZGl0aW9uIGhvbGRzOgoKLSBhIGRvY3VtZW50IGZhbWlseSBoYXMgbXVsdGlwbGUgZHJhZnRzIG9yIGhpc3RvcmljYWwgdmVyc2lvbnM7Ci0gdXNlcnMgY2Fubm90IHRlbGwgd2hpY2ggcmVwb3J0LCBwbGFuLCBvciByZXZpZXcgZmlsZSBpcyBhdXRob3JpdGF0aXZlOwotIHJlbmFtaW5nIGNhbiBicmVhayBpbmJvdW5kIGxpbmtzLCBwbGFucywgbWVtb3J5LCBvciBpbmRleGVzOwotIHRoZSBwcm9qZWN0IG1peGVzIGZvcm1hbCBldmlkZW5jZSwgaW50ZXJuYWwgcmVxdWlyZW1lbnRzLCBuYXZpZ2F0aW9uIHJlY29yZHMsIGFuZCB0ZW1wb3Jhcnkgb3V0cHV0czsKLSB0aGUgdXNlciBhc2tzIGZvciBhIHZlcnNpb24gY2xlYW51cCwgYXJjaGl2ZSwgb3IgdW5pZmllZCBtYXRlcmlhbCBpbmRleC4KClNraXAgaXQgZm9yIGNvZGUgZmlsZXMsIHN0YWJsZSBkYXRhIElEcywgc291cmNlIFBERnMsIGJpYmxpb2dyYXBoaWMgZGF0YWJhc2VzLCBnZW5lcmF0ZWQgY2FjaGVzLCBhbmQgc21hbGwgZm9sZGVycyB3aXRob3V0IHZlcnNpb24gY29tcGV0aXRpb24uCgojIyBTdGF0dXMgdm9jYWJ1bGFyeQoKfCBQcmVmaXggfCBNZWFuaW5nIHwgUmVxdWlyZWQgaW52YXJpYW50IHwKfCAtLS0gfCAtLS0gfCAtLS0gfAp8IGAoTUFJTilgIHwgQ3VycmVudCBhdXRob3JpdGF0aXZlIGZpbGUgaW4gb25lIGRvY3VtZW50IGZhbWlseSB8IEV4YWN0bHkgb25lIHBlciBmYW1pbHkgfAp8IGAoV0lQKWAgfCBBY3RpdmUgd29ya2luZyBkcmFmdCB8IE5vdCBhIGZvcm1hbCBjb25jbHVzaW9uIGVudHJ5IHBvaW50IHwKfCBgKFJWVylgIHwgQ2FuZGlkYXRlIHVuZGVyIHJldmlldyB8IFJldmlldyBvdXRjb21lIGlzIHJlY29yZGVkIGluIHRoZSBpbmRleCB8CnwgYChSRUYpYCB8IEN1cnJlbnQgc3VwcG9ydGluZyByZWZlcmVuY2UsIG1hdHJpeCwgb3IgZXZpZGVuY2Ugbm90ZSB8IERvZXMgbm90IHJlcGxhY2UgdGhlIG1haW4gZG9jdW1lbnQgfAp8IGAoU1VQKWAgfCBQcmV2aW91c2x5IHZhbGlkLCBub3cgc3VwZXJzZWRlZCB8IFN1Y2Nlc3NvciBpcyByZWNvcmRlZCB8CnwgYChBUkMpYCB8IEhpc3RvcmljYWwgc25hcHNob3Qgb3IgY29tcGxldGVkLXN0YWdlIHJlY29yZCB8IFVzZWQgb25seSBmb3IgdHJhY2VhYmlsaXR5IHwKfCBgKFZPSUQpYCB8IEtub3duLWludmFsaWQgZmlsZSB8IFJlYXNvbiBhbmQgcmVwbGFjZW1lbnQgYXJlIHJlY29yZGVkIHwKClR5cGljYWwgbGlmZWN5Y2xlOiBgKFdJUCkgLT4gKFJWVykgLT4gKE1BSU4pIC0+IChTVVApIC0+IChBUkMpYC4gVXNlIGAoVk9JRClgIG9ubHkgZm9yIGtub3duLWludmFsaWQgY29udGVudCwgbm90IHNpbXBseSBmb3IgYW4gb2xkIHZlcnNpb24uCgpEbyBub3QgcHJlZml4IGBSRUFETUUubWRgLCBgQUdFTlRTLm1kYCwgYHBsYW4ubWRgLCBgdG9kby5tZGAsIHRoZSBwcm9qZWN0LXdpZGUgaW5kZXgsIHJhdyBQREZzIG9yIGRhdGEsIEJpYlRlWC9KU09OLCBab3Rlcm8gYXR0YWNobWVudHMsIHN0YWJsZS1JRCBsaXRlcmF0dXJlIGNhcmRzLCBzb3VyY2UgY29kZSwgdGVzdCBmaXh0dXJlcywgb3IgZ2VuZXJhdGVkIGNhY2hlcyB1bmxlc3MgdGhlIHByb2plY3QgYWxyZWFkeSBoYXMgYSBzdHJvbmdlciBjb252ZW50aW9uLgoKIyMgTWFpbnRhaW4gb25lIHByb2plY3QgaW5kZXgKClByZWZlciBgZG9jcy/pobnnm67mlofku7bkuI7otYTmlpnmgLvntKLlvJUubWRgLCB1bmxlc3MgdGhlIHByb2plY3QgaGFzIGFuIGVzdGFibGlzaGVkIGVxdWl2YWxlbnQuIERvIG5vdCBjcmVhdGUgYSBzZWNvbmQgcGFyYWxsZWwgc291cmNlIGluZGV4LiBNZXJnZSBvciBjb252ZXJ0IG9sZGVyIGluZGV4ZXMgaW50byBjb21wYXRpYmlsaXR5IHBvaW50ZXJzIHdoZW4gcHJhY3RpY2FsLgoKVXNlIFtpbmRleC10ZW1wbGF0ZS5tZF0ocmVmZXJlbmNlcy9pbmRleC10ZW1wbGF0ZS5tZCkgYW5kIHJlY29yZCwgYXQgbWluaW11bToKCi0gZG9jdW1lbnQgZmFtaWx5LCBjdXJyZW50IHN0YXR1cywgcGF0aCwgYW5kIGN1cnJlbnQgcm9sZTsKLSBwcmVkZWNlc3NvciBhbmQgc3VjY2Vzc29yIGZvciBgKFNVUClgIG9yIGAoVk9JRClgIGZpbGVzOwotIG1hdGVyaWFsIGNsYXNzIGFuZCB3aGV0aGVyIGl0IG1heSBzdXBwb3J0IGEgZm9ybWFsIGNsYWltOwotIHNvdXJjZSwgY2l0YXRpb24sIGNvbmZpZGVudGlhbGl0eSwgYW5kIHJldXNlIGJvdW5kYXJpZXM7Ci0gbGFzdCByZXZpZXcgZGF0ZSBhbmQga25vd24gaXNzdWVzLgoKU3RhdHVzIGFuc3dlcnMgd2hldGhlciBhIGZpbGUgaXMgY3VycmVudC4gTWF0ZXJpYWwgY2xhc3MgYW5zd2VycyBob3cgdGhlIGZpbGUgbWF5IGJlIHVzZWQuIE5ldmVyIGluZmVyIG9uZSBmcm9tIHRoZSBvdGhlci4KCiMjIFNhZmUgYXVkaXQgYW5kIHJlbmFtZSB3b3JrZmxvdwoKV2hlbiB0aGUgdXNlciBhc2tzIG9ubHkgZm9yIGFuIGF1ZGl0IG9yIHByb3Bvc2FsLCByZW1haW4gcmVhZC1vbmx5IGFuZCByZXR1cm4gYSByZW5hbWUvaW5kZXggcGxhbi4KCldoZW4gY2hhbmdlcyBhcmUgYXV0aG9yaXplZDoKCjEuIEludmVudG9yeSBjYW5kaWRhdGUgZmlsZXMgYW5kIGdyb3VwIHRoZW0gaW50byBkb2N1bWVudCBmYW1pbGllcyBieSByZXNwb25zaWJpbGl0eSwgbm90IG1lcmVseSBieSBzaW1pbGFyIG5hbWVzLgoyLiBJZGVudGlmeSB0aGUgY3VycmVudCBhdXRob3JpdGF0aXZlIGZpbGUgZnJvbSBjb250ZW50LCBpbmJvdW5kIHJlZmVyZW5jZXMsIHByb2plY3QgZGVjaXNpb25zLCBhbmQgdGltZXN0YW1wczsgZG8gbm90IHVzZSBtb2RpZmljYXRpb24gdGltZSBhbG9uZS4KMy4gU2NhbiBhbGwgaW5ib3VuZCBNYXJrZG93biBsaW5rcyBhbmQgcGxhaW4tdGV4dCBwYXRoIHJlZmVyZW5jZXMgYmVmb3JlIHJlbmFtaW5nLgo0LiBWZXJpZnkgZXZlcnkgc291cmNlIGV4aXN0cywgZXZlcnkgZGVzdGluYXRpb24gZG9lcyBub3QsIGFuZCBldmVyeSByZXNvbHZlZCBwYXRoIHN0YXlzIGluc2lkZSB0aGUgaW50ZW5kZWQgcHJvamVjdC4KNS4gUHJlZmVyIGV4YWN0LCByZWNvdmVyYWJsZSByZW5hbWVzLiBQcmVzZXJ2ZSBoaXN0b3J5OyBkbyBub3QgZGVsZXRlIGNvbnRlbnQgbWVyZWx5IGJlY2F1c2UgaXQgaXMgc3VwZXJzZWRlZC4KNi4gSW4gdGhlIHNhbWUgY2hhbmdlLCByZXBhaXIgbGlua3MgYW5kIHVwZGF0ZSBwbGFucywgcHJvamVjdCBtZW1vcnksIGtub3dsZWRnZSBpbmRleGVzLCBhbmQgdGhlIHByb2plY3Qtd2lkZSBtYXRlcmlhbCBpbmRleC4KNy4gU2NhbiBmb3Igb2xkIHBhdGggcmVtbmFudHMgYW5kIHZhbGlkYXRlIHJlbGF0aXZlIGxpbmtzLgo4LiBWZXJpZnkgb25lIGAoTUFJTilgIHBlciBkb2N1bWVudCBmYW1pbHkgYW5kIGNvbXBsZXRlIHN1Y2Nlc3Nvci9yZWFzb24gZmllbGRzIGZvciBgKFNVUClgIGFuZCBgKFZPSUQpYC4KCklmIGFsbCByZWZlcmVuY2VzIGNhbm5vdCBiZSByZXBhaXJlZCBpbiB0aGUgc2FtZSByb3VuZCwgZG8gbm90IHBlcmZvcm0gdGhlIHJlbmFtZS4KCiMjIE1hcmtkb3duIHBhdGhzCgpTdGF0dXMgcHJlZml4ZXMgY29udGFpbiBwYXJlbnRoZXNlcy4gV3JhcCBNYXJrZG93biBsaW5rIHRhcmdldHMgaW4gYW5nbGUgYnJhY2tldHM6CgpgYGBtYXJrZG93bgpb5Li75paH5qGjXSg8Li9yZXBvcnRzLyhNQUlOKeS4u+aWh+ahoy5tZD4pCmBgYAoKIyMgQ29tcGxldGlvbiBjaGVja3MKCi0gRXZlcnkgZ292ZXJuZWQgZG9jdW1lbnQgYmVsb25ncyB0byBhbiBleHBsaWNpdCBmYW1pbHkgYW5kIGhhcyBhbiB1bmFtYmlndW91cyBjdXJyZW50IHJvbGUuCi0gRWFjaCBmYW1pbHkgaGFzIGF0IG1vc3Qgb25lIGAoTUFJTilgOyBmYW1pbGllcyBuZWVkaW5nIGEgbWFpbiBkb2N1bWVudCBoYXZlIGV4YWN0bHkgb25lLgotIEV2ZXJ5IGAoU1VQKWAgaGFzIGEgc3VjY2Vzc29yOyBldmVyeSBgKFZPSUQpYCBoYXMgYSByZWFzb24gYW5kIHJlcGxhY2VtZW50IG9yIGFuIGV4cGxpY2l0IHN0YXRlbWVudCB0aGF0IG5vbmUgZXhpc3RzLgotIE5vIG9sZCBmaWxlbmFtZSByZW1haW5zIGluIGxpdmUgcmVmZXJlbmNlcy4KLSBSZWxhdGl2ZSBsaW5rcyByZXNvbHZlIGFuZCB0aGUgcHJvamVjdC13aWRlIGluZGV4IG1hdGNoZXMgdGhlIGZpbGVzeXN0ZW0uCi0gTm8gcmF3IHNvdXJjZSwgc3RhYmxlIElELCBvciBnZW5lcmF0ZWQgYXJ0aWZhY3Qgd2FzIHJlbmFtZWQgd2l0aG91dCBhIHByb2plY3Qtc3BlY2lmaWMgcmVhc29uLgo=
+---
+name: file-status-governance
+description: Govern document versions, status prefixes, successor relationships, material classes, and a single project-wide file index. Use for long-running projects with competing report versions, mixed source and generated materials, renames that can break references, archive cleanup, or requests to establish or audit document status governance. Do not use for ordinary source-code filenames or a small one-off folder.
+---
+
+# File Status Governance
+
+Make the current authoritative document easy to identify without destroying history. Keep lifecycle status separate from evidence or material class.
+
+## Decide whether governance is needed
+
+Use this workflow when at least one condition holds:
+
+- a document family has multiple drafts or historical versions;
+- users cannot tell which report, plan, or review file is authoritative;
+- renaming can break inbound links, plans, memory, or indexes;
+- the project mixes formal evidence, internal requirements, navigation records, and temporary outputs;
+- the user asks for a version cleanup, archive, or unified material index.
+
+Skip it for code files, stable data IDs, source PDFs, bibliographic databases, generated caches, and small folders without version competition.
+
+## Status vocabulary
+
+| Prefix | Meaning | Required invariant |
+| --- | --- | --- |
+| `(MAIN)` | Current authoritative file in one document family | Exactly one per family |
+| `(WIP)` | Active working draft | Not a formal conclusion entry point |
+| `(RVW)` | Candidate under review | Review outcome is recorded in the index |
+| `(REF)` | Current supporting reference, matrix, or evidence note | Does not replace the main document |
+| `(SUP)` | Previously valid, now superseded | Successor is recorded |
+| `(ARC)` | Historical snapshot or completed-stage record | Used only for traceability |
+| `(VOID)` | Known-invalid file | Reason and replacement are recorded |
+
+Typical lifecycle: `(WIP) -> (RVW) -> (MAIN) -> (SUP) -> (ARC)`. Use `(VOID)` only for known-invalid content, not simply for an old version.
+
+Do not prefix `README.md`, `AGENTS.md`, `plan.md`, `todo.md`, the project-wide index, raw PDFs or data, BibTeX/JSON, Zotero attachments, stable-ID literature cards, source code, test fixtures, or generated caches unless the project already has a stronger convention.
+
+## Maintain one project index
+
+Prefer `docs/项目文件与资料总索引.md`, unless the project has an established equivalent. Do not create a second parallel source index. Merge or convert older indexes into compatibility pointers when practical.
+
+Use [index-template.md](references/index-template.md) and record, at minimum:
+
+- document family, current status, path, and current role;
+- predecessor and successor for `(SUP)` or `(VOID)` files;
+- material class and whether it may support a formal claim;
+- source, citation, confidentiality, and reuse boundaries;
+- last review date and known issues.
+
+Status answers whether a file is current. Material class answers how the file may be used. Never infer one from the other.
+
+## Safe audit and rename workflow
+
+When the user asks only for an audit or proposal, remain read-only and return a rename/index plan.
+
+When changes are authorized:
+
+1. Inventory candidate files and group them into document families by responsibility, not merely by similar names.
+2. Identify the current authoritative file from content, inbound references, project decisions, and timestamps; do not use modification time alone.
+3. Scan all inbound Markdown links and plain-text path references before renaming.
+4. Verify every source exists, every destination does not, and every resolved path stays inside the intended project.
+5. Prefer exact, recoverable renames. Preserve history; do not delete content merely because it is superseded.
+6. In the same change, repair links and update plans, project memory, knowledge indexes, and the project-wide material index.
+7. Scan for old path remnants and validate relative links.
+8. Verify one `(MAIN)` per document family and complete successor/reason fields for `(SUP)` and `(VOID)`.
+
+If all references cannot be repaired in the same round, do not perform the rename.
+
+## Markdown paths
+
+Status prefixes contain parentheses. Wrap Markdown link targets in angle brackets:
+
+```markdown
+[主文档](<./reports/(MAIN)主文档.md>)
+```
+
+## Completion checks
+
+- Every governed document belongs to an explicit family and has an unambiguous current role.
+- Each family has at most one `(MAIN)`; families needing a main document have exactly one.
+- Every `(SUP)` has a successor; every `(VOID)` has a reason and replacement or an explicit statement that none exists.
+- No old filename remains in live references.
+- Relative links resolve and the project-wide index matches the filesystem.
+- No raw source, stable ID, or generated artifact was renamed without a project-specific reason.

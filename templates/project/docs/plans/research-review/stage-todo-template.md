@@ -1,1 +1,27 @@
-IyA86Zi25q615ZCN56ewPuaJp+ihjOa4heWNlQoKIyMgTm93CgotIFsgXSBgUDBgIDzliqjkvZw+CiAgLSBSZXF1aXJlZCBza2lsbO+8mmA8c2tpbGwtbmFtZT5gCiAgLSDovpPlhaXvvJoKICAtIOmihOacn+S6p+eJqe+8mgogIC0g5a6M5oiQ5Yik5o2u77yaCiAgLSDnirbmgIHvvJpgZG9pbmdgCgojIyBOZXh0CgotIFsgXSBgUDFgIDzliqjkvZw+CiAgLSBSZXF1aXJlZCBza2lsbO+8mmA8c2tpbGwtbmFtZT5gCiAgLSDovpPlhaXvvJoKICAtIOmihOacn+S6p+eJqe+8mgogIC0g5a6M5oiQ5Yik5o2u77yaCiAgLSDnirbmgIHvvJpgbmV4dGAKCiMjIEJsb2NrZWQKCi0gWyBdIDzpmLvloZ7kuovpobnlj4rlhbbop6PpmaTmnaHku7Y+CgojIyBEb25lCgotIFt4XSA85bey5a6M5oiQ5Yqo5L2c5Y+K5Lqn54mp6Lev5b6EPgo=
+# <阶段名称>执行清单
+
+## Now
+
+- [ ] `P0` <动作>
+  - Required skill：`<skill-name>`
+  - 输入：
+  - 预期产物：
+  - 完成判据：
+  - 状态：`doing`
+
+## Next
+
+- [ ] `P1` <动作>
+  - Required skill：`<skill-name>`
+  - 输入：
+  - 预期产物：
+  - 完成判据：
+  - 状态：`next`
+
+## Blocked
+
+- [ ] <阻塞事项及其解除条件>
+
+## Done
+
+- [x] <已完成动作及产物路径>

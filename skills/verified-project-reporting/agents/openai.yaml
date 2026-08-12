@@ -1,1 +1,4 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJWZXJpZmllZCBQcm9qZWN0IFJlcG9ydGluZyINCiAgc2hvcnRfZGVzY3JpcHRpb246ICJDcmVhdGUgZXZpZGVuY2UtYmFja2VkIHByb2plY3QgYW5kIHBoYXNlIHJlcG9ydHMiDQogIGRlZmF1bHRfcHJvbXB0OiAiVXNlICR2ZXJpZmllZC1wcm9qZWN0LXJlcG9ydGluZyB0byBjcmVhdGUgYSB0cmFjZWFibGUgcHJvamVjdCByZXBvcnQgZnJvbSBhdXRob3JpdGF0aXZlIHBsYW5zLCB2ZXJpZmljYXRpb24gZXZpZGVuY2UsIHJ1bnMsIGFuZCBpbmRleGVzLiINCg==
+interface:
+  display_name: "Verified Project Reporting"
+  short_description: "Create evidence-backed project and phase reports"
+  default_prompt: "Use $verified-project-reporting to create a traceable project report from authoritative plans, verification evidence, runs, and indexes."

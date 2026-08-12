@@ -1,1 +1,24 @@
-IyBFdmlkZW5jZSBGb3JtYXQKClVzZSB0aGlzIHN0cnVjdHVyZSBmb3IgZXZlcnkgaW1wb3J0YW50IHZpZXdwb2ludCwgbWV0aG9kLCByZXN1bHQsIG9yIGNvbmNsdXNpb246CgpgYGBtZAojIyMgPEV2aWRlbmNlIElEPiA85YWz6ZSu6KeC54K5IC8g5YWz6ZSu5pa55rOVIC8g5YWz6ZSu57uT5p6cIC8g5YWz6ZSu57uT6K66PgoKPiAqKuWxgue6p++8mioqIGBhdXRob3ItcmVwb3J0ZWRgIC8gYGFuYWx5c3Qgc3ludGhlc2lzYCAvIGBwcm9qZWN0LXRyYW5zZmVyIGluZmVyZW5jZWAgLyBgdW5jb25maXJtZWRgCj4gKirpmYjov7DvvJoqKiDnlKjlh4bnoa7jgIHlhYvliLbnmoTor63oqIDpmYjov7DvvIzkuI3lpLjlpKfvvIzkuI3lpJbmjqgKPiAqKuWOn+aWh+aRmOW9le+8mioqIOS/neeVmeaUr+aMgeivpemZiOi/sOaJgOmcgOeahOacgOefreWOn+aWh++8jOS/neaMgeWOn+aWh+ivreiogAo+ICoq6aG156CB77yaKiog5Y2w5Yi36aG156CB77ybUERGIOmhteegge+8iOS4pOiAheebuOWQjOaXtuWPr+WPquWGmeS4gOS4qu+8iQo+ICoq6K+05piO77yaKiog6Kej6YeK5Y6f5paH5aaC5L2V5pSv5pKR6ZmI6L+w77yb6Iul5Li65YiG5p6Q5b2S57qz77yM6K+05piO5b2S57qz6L6555WMCj4gKiror4Hmja7nirbmgIHvvJoqKiBg55u05o6l5pGY5b2V5pSv5oyBYCAvIGDnu5PlkIjkuIrkuIvmloflvZLnurNgIC8gYOivgeaNruS4jei2s2AgLyBg6ZyA5Lq65bel5aSN5qC4YApgYGAKCiMjIFJ1bGVzCgotIERvIG5vdCB3cml0ZSBhIHN1YnN0YW50aXZlIGNvbmNsdXNpb24gd2l0aG91dCBtYXRjaGluZyBzb3VyY2UgZXZpZGVuY2UuCi0gS2VlcCB0aGUgY2xhaW0gYW5kIHF1b3RlIHRpZ2h0bHkgYWxpZ25lZC4KLSBEbyBub3QgYWRkIGNhdXNhbCBpbnRlcnByZXRhdGlvbiB0aGUgcGFwZXIgZGlkIG5vdCBtYWtlLgotIEZvciBgYW5hbHlzdCBzeW50aGVzaXNgLCBjaXRlIGFsbCBjYXJkIGV2aWRlbmNlIHVzZWQgaW4gdGhlIHN5bnRoZXNpcy4KLSBGb3IgYHByb2plY3QtdHJhbnNmZXIgaW5mZXJlbmNlYCwgc3RhdGUgdGhlIHByb2plY3QgYXNzdW1wdGlvbiBvciBjb25zdHJhaW50IHRoYXQgZW5hYmxlcyB0aGUgdHJhbnNmZXIuCi0gSWYgdGhlIHNvdXJjZSBpcyBhIGZpZ3VyZSwgdGFibGUsIGNhcHRpb24sIG9yIGVxdWF0aW9uLCBpZGVudGlmeSBpdHMgbnVtYmVyIGFuZCBsb2NhdGlvbi4KLSBQcmVmZXIgZXZpZGVuY2UgY292ZXJhZ2Ugb3ZlciBleGNlcnB0IGNvdW50cy4gV2hlbiB0d28gc3VpdGFibGUgZXhjZXJwdHMgZG8gbm90IGV4aXN0LCBzdGF0ZSB3aHkgaW5zdGVhZCBvZiBwYWRkaW5nLgo=
+# Evidence Format
+
+Use this structure for every important viewpoint, method, result, or conclusion:
+
+```md
+### <Evidence ID> <关键观点 / 关键方法 / 关键结果 / 关键结论>
+
+> **层级：** `author-reported` / `analyst synthesis` / `project-transfer inference` / `unconfirmed`
+> **陈述：** 用准确、克制的语言陈述，不夸大，不外推
+> **原文摘录：** 保留支持该陈述所需的最短原文，保持原文语言
+> **页码：** 印刷页码；PDF 页码（两者相同时可只写一个）
+> **说明：** 解释原文如何支撑陈述；若为分析归纳，说明归纳边界
+> **证据状态：** `直接摘录支持` / `结合上下文归纳` / `证据不足` / `需人工复核`
+```
+
+## Rules
+
+- Do not write a substantive conclusion without matching source evidence.
+- Keep the claim and quote tightly aligned.
+- Do not add causal interpretation the paper did not make.
+- For `analyst synthesis`, cite all card evidence used in the synthesis.
+- For `project-transfer inference`, state the project assumption or constraint that enables the transfer.
+- If the source is a figure, table, caption, or equation, identify its number and location.
+- Prefer evidence coverage over excerpt counts. When two suitable excerpts do not exist, state why instead of padding.

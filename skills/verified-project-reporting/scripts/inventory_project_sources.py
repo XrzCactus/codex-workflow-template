@@ -1,1 +1,72 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJJbnZlbnRvcnkgbGlrZWx5IHByb2plY3QgcmVwb3J0aW5nIHNvdXJjZXMgd2l0aG91dCByZWFkaW5nIG9yIG1vZGlmeWluZyB0aGVtLiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgc3lzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKRVhDTFVERUQgPSB7CiAgICAiLmdpdCIsICIuc3ZuIiwgIm5vZGVfbW9kdWxlcyIsICIudmVudiIsICJ2ZW52IiwgIi5lbnZzIiwgInNpdGUtcGFja2FnZXMiLAogICAgImRpc3QiLCAiYnVpbGQiLCAidG1wIiwgIl9fcHljYWNoZV9fIiwgIi5weXRlc3RfY2FjaGUiLCAiLm15cHlfY2FjaGUiLAp9ClJFUE9SVF9FWFRFTlNJT05TID0geyIubWQiLCAiLmpzb24iLCAiLmNzdiIsICIudHN2IiwgIi50eHQiLCAiLmxvZyIsICIueG1sIiwgIi55YW1sIiwgIi55bWwifQoKCmRlZiBleGNsdWRlX2RpcmVjdG9yeShuYW1lOiBzdHIpIC0+IGJvb2w6CiAgICBsb3dlcmVkID0gbmFtZS5sb3dlcigpCiAgICByZXR1cm4gbG93ZXJlZCBpbiBFWENMVURFRCBvciBsb3dlcmVkLnN0YXJ0c3dpdGgoKCIudG94IiwgIm91dHB1dF90ZXN0IiwgInB5dGVzdC0iKSkKCgpkZWYgY2xhc3NpZnkocmVsOiBzdHIpIC0+IHN0ciB8IE5vbmU6CiAgICBwYXRoID0gUGF0aChyZWwpCiAgICBuYW1lID0gcGF0aC5uYW1lLmxvd2VyKCkKICAgIHN1ZmZpeCA9IHBhdGguc3VmZml4Lmxvd2VyKCkKICAgIG5vcm1hbGl6ZWQgPSByZWwucmVwbGFjZSgiXFwiLCAiLyIpLmxvd2VyKCkKICAgIHBhcnRzID0gbm9ybWFsaXplZC5zcGxpdCgiLyIpCiAgICBpZiBuYW1lID09ICJhZ2VudHMubWQiOiByZXR1cm4gInJ1bGVzIgogICAgaWYgbm9ybWFsaXplZC5lbmRzd2l0aCgiLmNvZGV4LW1lbW9yeS9yZWFkbWUubWQiKTogcmV0dXJuICJjdXJyZW50LXN0YXRlIgogICAgaWYgbmFtZSBpbiB7InBsYW4ubWQiLCAidG9kby5tZCJ9OiByZXR1cm4gInBsYW4iCiAgICBpZiBuYW1lID09ICJydW5fbWFuaWZlc3QuanNvbiI6IHJldHVybiAicnVuLW1hbmlmZXN0IgogICAgaWYgInNwZWNzIiBpbiBwYXJ0c1s6LTFdIG9yICJzcGVjLWNvZGluZyIgaW4gcGFydHNbOi0xXSBvciBuYW1lLnN0YXJ0c3dpdGgoKCJzcGVjLSIsICJzcGVjXyIsICIobWFpbilzcGVjIikpIG9yICLmioDmnK/op4TmoLwiIGluIG5hbWU6IHJldHVybiAic3BlY2lmaWNhdGlvbiIKICAgIGlmIHN1ZmZpeCBpbiBSRVBPUlRfRVhURU5TSU9OUyBhbmQgKCJ2ZXJpZmljYXRpb24iIGluIG5hbWUgb3IgInZhbGlkYXRpb24iIGluIG5hbWUgb3IgIumqjOivgSIgaW4gbmFtZSk6IHJldHVybiAidmVyaWZpY2F0aW9uIgogICAgaWYgc3VmZml4IGluIFJFUE9SVF9FWFRFTlNJT05TIGFuZCAoImRlY2lzaW9uIiBpbiBuYW1lIG9yICLlhrPnrZYiIGluIG5hbWUpOiByZXR1cm4gImRlY2lzaW9uIgogICAgaWYgIumhueebruaWh+S7tuS4jui1hOaWmeaAu+e0ouW8lSIgaW4gcmVsIG9yIG5hbWUgaW4geyJmaWxlLWluZGV4Lm1kIiwgIm1hdGVyaWFsLWluZGV4Lm1kIn06IHJldHVybiAiZmlsZS1pbmRleCIKICAgIGlmIG5vcm1hbGl6ZWQuZW5kc3dpdGgoImRvY3Mva25vd2xlZGdlL2luZGV4Lm1kIik6IHJldHVybiAia25vd2xlZGdlLWluZGV4IgogICAgcmV0dXJuIE5vbmUKCgpkZWYgaW52ZW50b3J5KHJvb3Q6IFBhdGgsIG1heF9kZXB0aDogaW50KSAtPiBkaWN0W3N0ciwgbGlzdFtzdHJdXToKICAgIGZvdW5kOiBkaWN0W3N0ciwgbGlzdFtzdHJdXSA9IHt9CiAgICBmb3IgY3VycmVudCwgZGlycywgZmlsZXMgaW4gb3Mud2Fsayhyb290KToKICAgICAgICBjdXJyZW50X3BhdGggPSBQYXRoKGN1cnJlbnQpCiAgICAgICAgZGVwdGggPSBsZW4oY3VycmVudF9wYXRoLnJlbGF0aXZlX3RvKHJvb3QpLnBhcnRzKQogICAgICAgIGRpcnNbOl0gPSBbXSBpZiBkZXB0aCA+PSBtYXhfZGVwdGggZWxzZSBbZCBmb3IgZCBpbiBkaXJzIGlmIG5vdCBleGNsdWRlX2RpcmVjdG9yeShkKV0KICAgICAgICBmb3IgZmlsZW5hbWUgaW4gZmlsZXM6CiAgICAgICAgICAgIHJlbCA9IHN0cigoY3VycmVudF9wYXRoIC8gZmlsZW5hbWUpLnJlbGF0aXZlX3RvKHJvb3QpKQogICAgICAgICAgICBjYXRlZ29yeSA9IGNsYXNzaWZ5KHJlbCkKICAgICAgICAgICAgaWYgY2F0ZWdvcnk6CiAgICAgICAgICAgICAgICBmb3VuZC5zZXRkZWZhdWx0KGNhdGVnb3J5LCBbXSkuYXBwZW5kKHJlbCkKICAgIGZvciBwYXRocyBpbiBmb3VuZC52YWx1ZXMoKToKICAgICAgICBwYXRocy5zb3J0KCkKICAgIHJldHVybiBkaWN0KHNvcnRlZChmb3VuZC5pdGVtcygpKSkKCgpkZWYgbWFpbigpIC0+IGludDoKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKCkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoInByb2plY3Rfcm9vdCIsIHR5cGU9UGF0aCkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tbWF4LWRlcHRoIiwgdHlwZT1pbnQsIGRlZmF1bHQ9NykKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICByb290ID0gYXJncy5wcm9qZWN0X3Jvb3QucmVzb2x2ZSgpCiAgICBpZiBub3Qgcm9vdC5pc19kaXIoKToKICAgICAgICBwcmludChmIkVSUk9SOiBwcm9qZWN0IHJvb3Qgbm90IGZvdW5kOiB7cm9vdH0iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDIKICAgIHByaW50KGpzb24uZHVtcHMoeyJwcm9qZWN0X3Jvb3QiOiBzdHIocm9vdCksICJzb3VyY2VzIjogaW52ZW50b3J5KHJvb3QsIGFyZ3MubWF4X2RlcHRoKX0sIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpKQogICAgcmV0dXJuIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgcmFpc2UgU3lzdGVtRXhpdChtYWluKCkpCg==
+#!/usr/bin/env python3
+"""Inventory likely project reporting sources without reading or modifying them."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+from pathlib import Path
+
+EXCLUDED = {
+    ".git", ".svn", "node_modules", ".venv", "venv", ".envs", "site-packages",
+    "dist", "build", "tmp", "__pycache__", ".pytest_cache", ".mypy_cache",
+}
+REPORT_EXTENSIONS = {".md", ".json", ".csv", ".tsv", ".txt", ".log", ".xml", ".yaml", ".yml"}
+
+
+def exclude_directory(name: str) -> bool:
+    lowered = name.lower()
+    return lowered in EXCLUDED or lowered.startswith((".tox", "output_test", "pytest-"))
+
+
+def classify(rel: str) -> str | None:
+    path = Path(rel)
+    name = path.name.lower()
+    suffix = path.suffix.lower()
+    normalized = rel.replace("\\", "/").lower()
+    parts = normalized.split("/")
+    if name == "agents.md": return "rules"
+    if normalized.endswith(".codex-memory/readme.md"): return "current-state"
+    if name in {"plan.md", "todo.md"}: return "plan"
+    if name == "run_manifest.json": return "run-manifest"
+    if "specs" in parts[:-1] or "spec-coding" in parts[:-1] or name.startswith(("spec-", "spec_", "(main)spec")) or "技术规格" in name: return "specification"
+    if suffix in REPORT_EXTENSIONS and ("verification" in name or "validation" in name or "验证" in name): return "verification"
+    if suffix in REPORT_EXTENSIONS and ("decision" in name or "决策" in name): return "decision"
+    if "项目文件与资料总索引" in rel or name in {"file-index.md", "material-index.md"}: return "file-index"
+    if normalized.endswith("docs/knowledge/index.md"): return "knowledge-index"
+    return None
+
+
+def inventory(root: Path, max_depth: int) -> dict[str, list[str]]:
+    found: dict[str, list[str]] = {}
+    for current, dirs, files in os.walk(root):
+        current_path = Path(current)
+        depth = len(current_path.relative_to(root).parts)
+        dirs[:] = [] if depth >= max_depth else [d for d in dirs if not exclude_directory(d)]
+        for filename in files:
+            rel = str((current_path / filename).relative_to(root))
+            category = classify(rel)
+            if category:
+                found.setdefault(category, []).append(rel)
+    for paths in found.values():
+        paths.sort()
+    return dict(sorted(found.items()))
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("project_root", type=Path)
+    parser.add_argument("--max-depth", type=int, default=7)
+    args = parser.parse_args()
+    root = args.project_root.resolve()
+    if not root.is_dir():
+        print(f"ERROR: project root not found: {root}", file=sys.stderr)
+        return 2
+    print(json.dumps({"project_root": str(root), "sources": inventory(root, args.max_depth)}, ensure_ascii=False, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

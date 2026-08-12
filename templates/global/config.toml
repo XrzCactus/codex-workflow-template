@@ -1,1 +1,48 @@
-IyBTYWZlIHN0YXJ0ZXIgdGVtcGxhdGUgZm9yIH4vLmNvZGV4L2NvbmZpZy50b21sLgojIEtlZXAgYXBwLWdlbmVyYXRlZCBydW50aW1lIHBhdGhzLCBwcm9qZWN0IHRydXN0IGVudHJpZXMsIHByb3ZpZGVyIGNyZWRlbnRpYWxzLAojIG5vdGlmaWNhdGlvbiBjb21tYW5kcywgYW5kIG1hY2hpbmUtc3BlY2lmaWMgb3ZlcnJpZGVzIGluIHRoZSBsb2NhbCBmaWxlIG9ubHkuCgptb2RlbCA9ICJncHQtNS42LXRlcnJhIgptb2RlbF9yZWFzb25pbmdfZWZmb3J0ID0gImhpZ2giCm1vZGVsX3JlYXNvbmluZ19zdW1tYXJ5ID0gImNvbmNpc2UiCnNlcnZpY2VfdGllciA9ICJkZWZhdWx0Igp3ZWJfc2VhcmNoID0gImxpdmUiCnBlcnNvbmFsaXR5ID0gInByYWdtYXRpYyIKYXBwcm92YWxfcG9saWN5ID0gIm9uLXJlcXVlc3QiCmFwcHJvdmFsc19yZXZpZXdlciA9ICJhdXRvX3JldmlldyIKc2FuZGJveF9tb2RlID0gIndvcmtzcGFjZS13cml0ZSIKCltzYW5kYm94X3dvcmtzcGFjZV93cml0ZV0KbmV0d29ya19hY2Nlc3MgPSBmYWxzZQoKW3Byb2ZpbGVzLmRlZXBdCm1vZGVsID0gImdwdC01LjYtc29sIgptb2RlbF9yZWFzb25pbmdfZWZmb3J0ID0gInhoaWdoIgptb2RlbF9yZWFzb25pbmdfc3VtbWFyeSA9ICJkZXRhaWxlZCIKCltwcm9maWxlcy5hbmFseXNpc10KYXBwcm92YWxfcG9saWN5ID0gIm9uLXJlcXVlc3QiCnNhbmRib3hfbW9kZSA9ICJyZWFkLW9ubHkiCm1vZGVsID0gImdwdC01LjYtdGVycmEiCm1vZGVsX3JlYXNvbmluZ19lZmZvcnQgPSAiaGlnaCIKClthZ2VudHNdCmVuYWJsZWQgPSB0cnVlCmRlZmF1bHRfc3ViYWdlbnRfbW9kZWwgPSAiZ3B0LTUuNCIKZGVmYXVsdF9zdWJhZ2VudF9yZWFzb25pbmdfZWZmb3J0ID0gIm1lZGl1bSIKbWF4X2NvbmN1cnJlbnRfdGhyZWFkc19wZXJfc2Vzc2lvbiA9IDMKCltmZWF0dXJlc10KbWVtb3JpZXMgPSB0cnVlCgpbc2hlbGxfZW52aXJvbm1lbnRfcG9saWN5XQppZ25vcmVfZGVmYXVsdF9leGNsdWRlcyA9IGZhbHNlCgpbbWVtb3JpZXNdCmdlbmVyYXRlX21lbW9yaWVzID0gdHJ1ZQp1c2VfbWVtb3JpZXMgPSB0cnVlCgojIERpc2FibGUgZHVwbGljYXRlIHVzZXItYXV0aG9yZWQgc2tpbGxzIHdpdGggW1tza2lsbHMuY29uZmlnXV0gb25seSBhZnRlcgojIGNvbmZpcm1pbmcgYSBidW5kbGVkIG9yIHBsdWdpbiBza2lsbCBjb3ZlcnMgdGhlIHNhbWUgd29ya2Zsb3cuCiMgSG9zdGVkIGFwcC9wbHVnaW4gY29ubmVjdGlvbnMgc2hvdWxkIGJlIGluc3RhbGxlZCB0aHJvdWdoIENvZGV4IHJhdGhlciB0aGFuCiMgZHVwbGljYXRlZCBhcyBtYW51YWwgTUNQIGVudHJpZXMgaGVyZS4K
+# Safe starter template for ~/.codex/config.toml.
+# Keep app-generated runtime paths, project trust entries, provider credentials,
+# notification commands, and machine-specific overrides in the local file only.
+
+model = "gpt-5.6-terra"
+model_reasoning_effort = "high"
+model_reasoning_summary = "concise"
+service_tier = "default"
+web_search = "live"
+personality = "pragmatic"
+approval_policy = "on-request"
+approvals_reviewer = "auto_review"
+sandbox_mode = "workspace-write"
+
+[sandbox_workspace_write]
+network_access = false
+
+[profiles.deep]
+model = "gpt-5.6-sol"
+model_reasoning_effort = "xhigh"
+model_reasoning_summary = "detailed"
+
+[profiles.analysis]
+approval_policy = "on-request"
+sandbox_mode = "read-only"
+model = "gpt-5.6-terra"
+model_reasoning_effort = "high"
+
+[agents]
+enabled = true
+default_subagent_model = "gpt-5.4"
+default_subagent_reasoning_effort = "medium"
+max_concurrent_threads_per_session = 3
+
+[features]
+memories = true
+
+[shell_environment_policy]
+ignore_default_excludes = false
+
+[memories]
+generate_memories = true
+use_memories = true
+
+# Disable duplicate user-authored skills with [[skills.config]] only after
+# confirming a bundled or plugin skill covers the same workflow.
+# Hosted app/plugin connections should be installed through Codex rather than
+# duplicated as manual MCP entries here.

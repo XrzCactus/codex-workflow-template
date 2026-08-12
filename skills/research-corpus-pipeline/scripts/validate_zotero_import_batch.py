@@ -1,1 +1,186 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJWYWxpZGF0ZSBhIGZyb3plbiBab3Rlcm8gaW1wb3J0IG1hbmlmZXN0IGFuZCBvcHRpb25hbCByZWFkLWJhY2sgcmVjb25jaWxpYXRpb24uIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGpzb24KaW1wb3J0IHJlCmltcG9ydCBzeXMKZnJvbSBjb2xsZWN0aW9ucyBpbXBvcnQgQ291bnRlcgpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClpPVEVST19LRVkgPSByZS5jb21waWxlKHIiXltBLVowLTldezh9JCIpCkFDVElPTlMgPSB7ImNyZWF0ZSIsICJsaW5rLWV4aXN0aW5nIiwgIm1lcmdlLXJldmlldyIsICJyZWplY3QifQpDT0xMSVNJT05TID0geyJjbGVhciIsICJyZXNvbHZlZCIsICJ1bnJlc29sdmVkIn0KT1BFUkFUSU9OUyA9IHsiaW1wb3J0IiwgImFkZC10by1jb2xsZWN0aW9uIiwgInRhZyIsICJhdHRhY2gtZnVsbHRleHQiLCAibWVyZ2UiLCAicmVqZWN0In0KUkVBREJBQ0sgPSB7Im5vdC1ydW4iLCAib3V0Y29tZS11bmtub3duIiwgInJlY29uY2lsZWQifQoKCmRlZiB2YWxpZGF0ZShwYXlsb2FkOiBvYmplY3QsIHJlcXVpcmVfcmVjb25jaWxlZDogYm9vbCwgcmVxdWlyZV93cml0ZV9yZWFkeTogYm9vbCwgbWluX2NvdW50OiBpbnQpIC0+IGxpc3Rbc3RyXToKICAgIGVycm9yczogbGlzdFtzdHJdID0gW10KICAgIGlmIG5vdCBpc2luc3RhbmNlKHBheWxvYWQsIGRpY3QpOgogICAgICAgIHJldHVybiBbIm1hbmlmZXN0IG11c3QgYmUgYSBKU09OIG9iamVjdCJdCiAgICByZXF1aXJlZCA9IHsic2NoZW1hX3ZlcnNpb24iLCAiYmF0Y2hfaWQiLCAiY3JlYXRlZF9hdCIsICJzb3VyY2VfZmlsZSIsICJ0YXJnZXRfY29sbGVjdGlvbl9rZXkiLCAiZXhwZWN0ZWRfY291bnQiLCAicmVjb3JkcyIsICJwcmVmbGlnaHQiLCAicmVhZGJhY2sifQogICAgbWlzc2luZyA9IHNvcnRlZChyZXF1aXJlZCAtIHBheWxvYWQua2V5cygpKQogICAgZXh0cmEgPSBzb3J0ZWQocGF5bG9hZC5rZXlzKCkgLSByZXF1aXJlZCkKICAgIGlmIG1pc3Npbmc6CiAgICAgICAgZXJyb3JzLmFwcGVuZChmIm1pc3NpbmcgZmllbGRzOiB7JywgJy5qb2luKG1pc3NpbmcpfSIpCiAgICBpZiBleHRyYToKICAgICAgICBlcnJvcnMuYXBwZW5kKGYidW5rbm93biBmaWVsZHM6IHsnLCAnLmpvaW4oZXh0cmEpfSIpCiAgICBpZiBtaXNzaW5nOgogICAgICAgIHJldHVybiBlcnJvcnMKICAgIGlmIHBheWxvYWRbInNjaGVtYV92ZXJzaW9uIl0gIT0gIjEuMCI6CiAgICAgICAgZXJyb3JzLmFwcGVuZCgic2NoZW1hX3ZlcnNpb24gbXVzdCBiZSAxLjAiKQogICAgZm9yIGZpZWxkIGluICgiYmF0Y2hfaWQiLCAic291cmNlX2ZpbGUiKToKICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShwYXlsb2FkW2ZpZWxkXSwgc3RyKSBvciBub3QgcGF5bG9hZFtmaWVsZF0uc3RyaXAoKToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntmaWVsZH0gbXVzdCBiZSBhIG5vbi1lbXB0eSBzdHJpbmciKQogICAgdHJ5OgogICAgICAgIGRhdGV0aW1lLmZyb21pc29mb3JtYXQoc3RyKHBheWxvYWRbImNyZWF0ZWRfYXQiXSkucmVwbGFjZSgiWiIsICIrMDA6MDAiKSkKICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgIGVycm9ycy5hcHBlbmQoImNyZWF0ZWRfYXQgbXVzdCBiZSBhbiBJU08gODYwMSBkYXRlLXRpbWUiKQogICAgaWYgbm90IGlzaW5zdGFuY2UocGF5bG9hZFsidGFyZ2V0X2NvbGxlY3Rpb25fa2V5Il0sIHN0cikgb3Igbm90IFpPVEVST19LRVkuZnVsbG1hdGNoKHBheWxvYWRbInRhcmdldF9jb2xsZWN0aW9uX2tleSJdKToKICAgICAgICBlcnJvcnMuYXBwZW5kKCJ0YXJnZXRfY29sbGVjdGlvbl9rZXkgbXVzdCBiZSBhbiBlaWdodC1jaGFyYWN0ZXIgWm90ZXJvIGtleSIpCgogICAgcmVjb3JkcyA9IHBheWxvYWRbInJlY29yZHMiXQogICAgZXhwZWN0ZWQgPSBwYXlsb2FkWyJleHBlY3RlZF9jb3VudCJdCiAgICBpZiBub3QgaXNpbnN0YW5jZShyZWNvcmRzLCBsaXN0KToKICAgICAgICBlcnJvcnMuYXBwZW5kKCJyZWNvcmRzIG11c3QgYmUgYW4gYXJyYXkiKQogICAgICAgIHJlY29yZHMgPSBbXQogICAgaWYgbm90IGlzaW5zdGFuY2UoZXhwZWN0ZWQsIGludCkgb3IgaXNpbnN0YW5jZShleHBlY3RlZCwgYm9vbCkgb3Igbm90IDAgPD0gZXhwZWN0ZWQgPD0gMjA6CiAgICAgICAgZXJyb3JzLmFwcGVuZCgiZXhwZWN0ZWRfY291bnQgbXVzdCBiZSBhbiBpbnRlZ2VyIGZyb20gMCB0byAyMCIpCiAgICBlbGlmIGV4cGVjdGVkICE9IGxlbihyZWNvcmRzKToKICAgICAgICBlcnJvcnMuYXBwZW5kKGYiZXhwZWN0ZWRfY291bnQ9e2V4cGVjdGVkfSBkb2VzIG5vdCBtYXRjaCByZWNvcmRzPXtsZW4ocmVjb3Jkcyl9IikKCiAgICBzZWVuX2lkczogc2V0W3N0cl0gPSBzZXQoKQogICAgc2Vlbl9jYW5vbmljYWw6IHNldFtzdHJdID0gc2V0KCkKICAgIGNvdW50czogQ291bnRlcltzdHJdID0gQ291bnRlcigpCiAgICByZWNvcmRfaWRzOiBzZXRbc3RyXSA9IHNldCgpCiAgICBmb3IgaW5kZXgsIHJlY29yZCBpbiBlbnVtZXJhdGUocmVjb3Jkcyk6CiAgICAgICAgbGFiZWwgPSBmInJlY29yZHNbe2luZGV4fV0iCiAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UocmVjb3JkLCBkaWN0KToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH0gbXVzdCBiZSBhbiBvYmplY3QiKQogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGZpZWxkcyA9IHsicmVjb3JkX2lkIiwgImNhbm9uaWNhbF9pZCIsICJhY3Rpb24iLCAibWF0Y2hlZF96b3Rlcm9faXRlbV9rZXkiLCAiY29sbGlzaW9uX3N0YXR1cyIsICJyZXF1ZXN0ZWRfb3BlcmF0aW9ucyJ9CiAgICAgICAgbWlzc2luZ19yZWNvcmQgPSBzb3J0ZWQoZmllbGRzIC0gcmVjb3JkLmtleXMoKSkKICAgICAgICBleHRyYV9yZWNvcmQgPSBzb3J0ZWQocmVjb3JkLmtleXMoKSAtIGZpZWxkcykKICAgICAgICBpZiBtaXNzaW5nX3JlY29yZDoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH0gbWlzc2luZyBmaWVsZHM6IHsnLCAnLmpvaW4obWlzc2luZ19yZWNvcmQpfSIpCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgaWYgZXh0cmFfcmVjb3JkOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfSB1bmtub3duIGZpZWxkczogeycsICcuam9pbihleHRyYV9yZWNvcmQpfSIpCiAgICAgICAgcmVjb3JkX2lkID0gc3RyKHJlY29yZFsicmVjb3JkX2lkIl0pLnN0cmlwKCkKICAgICAgICBjYW5vbmljYWwgPSBzdHIocmVjb3JkWyJjYW5vbmljYWxfaWQiXSkuc3RyaXAoKS5sb3dlcigpCiAgICAgICAgaWYgbm90IHJlY29yZF9pZDoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IHJlY29yZF9pZCByZXF1aXJlZCIpCiAgICAgICAgZWxpZiByZWNvcmRfaWQgaW4gc2Vlbl9pZHM6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7bGFiZWx9OiBkdXBsaWNhdGUgcmVjb3JkX2lkIHtyZWNvcmRfaWR9IikKICAgICAgICBzZWVuX2lkcy5hZGQocmVjb3JkX2lkKQogICAgICAgIHJlY29yZF9pZHMuYWRkKHJlY29yZF9pZCkKICAgICAgICBpZiBub3QgY2Fub25pY2FsOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogY2Fub25pY2FsX2lkIHJlcXVpcmVkIikKICAgICAgICBlbGlmIGNhbm9uaWNhbCBpbiBzZWVuX2Nhbm9uaWNhbDoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IGR1cGxpY2F0ZSBjYW5vbmljYWxfaWQge2Nhbm9uaWNhbH0iKQogICAgICAgIHNlZW5fY2Fub25pY2FsLmFkZChjYW5vbmljYWwpCiAgICAgICAgYWN0aW9uID0gcmVjb3JkWyJhY3Rpb24iXQogICAgICAgIGlmIGFjdGlvbiBub3QgaW4gQUNUSU9OUzoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IGludmFsaWQgYWN0aW9uIHthY3Rpb24hcn0iKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGNvdW50c1thY3Rpb25dICs9IDEKICAgICAgICBjb2xsaXNpb24gPSByZWNvcmRbImNvbGxpc2lvbl9zdGF0dXMiXQogICAgICAgIGlmIGNvbGxpc2lvbiBub3QgaW4gQ09MTElTSU9OUzoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IGludmFsaWQgY29sbGlzaW9uX3N0YXR1cyB7Y29sbGlzaW9uIXJ9IikKICAgICAgICBpZiBjb2xsaXNpb24gPT0gInVucmVzb2x2ZWQiIGFuZCBhY3Rpb24gbm90IGluIHsibWVyZ2UtcmV2aWV3IiwgInJlamVjdCJ9OgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogdW5yZXNvbHZlZCBjb2xsaXNpb24gY2Fubm90IGJlIHdyaXR0ZW4iKQogICAgICAgIG1hdGNoZWQgPSByZWNvcmRbIm1hdGNoZWRfem90ZXJvX2l0ZW1fa2V5Il0KICAgICAgICBpZiBtYXRjaGVkIGlzIG5vdCBOb25lIGFuZCAobm90IGlzaW5zdGFuY2UobWF0Y2hlZCwgc3RyKSBvciBub3QgWk9URVJPX0tFWS5mdWxsbWF0Y2gobWF0Y2hlZCkpOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogaW52YWxpZCBtYXRjaGVkX3pvdGVyb19pdGVtX2tleSIpCiAgICAgICAgaWYgYWN0aW9uID09ICJsaW5rLWV4aXN0aW5nIiBhbmQgbWF0Y2hlZCBpcyBOb25lOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogbGluay1leGlzdGluZyByZXF1aXJlcyBtYXRjaGVkX3pvdGVyb19pdGVtX2tleSIpCiAgICAgICAgb3BlcmF0aW9ucyA9IHJlY29yZFsicmVxdWVzdGVkX29wZXJhdGlvbnMiXQogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKG9wZXJhdGlvbnMsIGxpc3QpIG9yIGxlbihvcGVyYXRpb25zKSAhPSBsZW4oc2V0KG9wZXJhdGlvbnMpKSBvciBhbnkob3Agbm90IGluIE9QRVJBVElPTlMgZm9yIG9wIGluIG9wZXJhdGlvbnMpOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogcmVxdWVzdGVkX29wZXJhdGlvbnMgbXVzdCBiZSB1bmlxdWUgY29udHJvbGxlZCB2YWx1ZXMiKQoKICAgIGlmIHJlcXVpcmVfd3JpdGVfcmVhZHk6CiAgICAgICAgaWYgbGVuKHJlY29yZHMpIDwgbWluX2NvdW50OgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYid3JpdGUtcmVhZHkgcmVxdWlyZXMgYXQgbGVhc3Qge21pbl9jb3VudH0gcmVjb3JkczsgZm91bmQge2xlbihyZWNvcmRzKX0iKQogICAgICAgIGZvciBpbmRleCwgcmVjb3JkIGluIGVudW1lcmF0ZShyZWNvcmRzKToKICAgICAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UocmVjb3JkLCBkaWN0KToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGlmIHJlY29yZC5nZXQoImFjdGlvbiIpIG5vdCBpbiB7ImNyZWF0ZSIsICJsaW5rLWV4aXN0aW5nIn06CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYicmVjb3Jkc1t7aW5kZXh9XTogd3JpdGUtcmVhZHkgcGlsb3QgcGVybWl0cyBvbmx5IGNyZWF0ZSBvciBsaW5rLWV4aXN0aW5nIikKICAgICAgICAgICAgaWYgcmVjb3JkLmdldCgiY29sbGlzaW9uX3N0YXR1cyIpID09ICJ1bnJlc29sdmVkIjoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJyZWNvcmRzW3tpbmRleH1dOiB3cml0ZS1yZWFkeSBwaWxvdCBoYXMgdW5yZXNvbHZlZCBjb2xsaXNpb24iKQogICAgICAgICAgICBpZiBub3QgcmVjb3JkLmdldCgicmVxdWVzdGVkX29wZXJhdGlvbnMiKToKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJyZWNvcmRzW3tpbmRleH1dOiB3cml0ZS1yZWFkeSBwaWxvdCByZXF1aXJlcyBleHBsaWNpdCByZXF1ZXN0ZWRfb3BlcmF0aW9ucyIpCgogICAgcHJlZmxpZ2h0ID0gcGF5bG9hZFsicHJlZmxpZ2h0Il0KICAgIHByZWZsaWdodF9maWVsZHMgPSB7ImNyZWF0ZXMiLCAibGlua19leGlzdGluZyIsICJtZXJnZV9yZXZpZXciLCAicmVqZWN0ZWQifQogICAgaWYgbm90IGlzaW5zdGFuY2UocHJlZmxpZ2h0LCBkaWN0KSBvciBzZXQocHJlZmxpZ2h0KSAhPSBwcmVmbGlnaHRfZmllbGRzOgogICAgICAgIGVycm9ycy5hcHBlbmQoInByZWZsaWdodCBtdXN0IGNvbnRhaW4gY3JlYXRlcywgbGlua19leGlzdGluZywgbWVyZ2VfcmV2aWV3LCByZWplY3RlZCIpCiAgICBlbHNlOgogICAgICAgIG1hcHBlZCA9IHsiY3JlYXRlcyI6ICJjcmVhdGUiLCAibGlua19leGlzdGluZyI6ICJsaW5rLWV4aXN0aW5nIiwgIm1lcmdlX3JldmlldyI6ICJtZXJnZS1yZXZpZXciLCAicmVqZWN0ZWQiOiAicmVqZWN0In0KICAgICAgICBmb3IgZmllbGQsIGFjdGlvbiBpbiBtYXBwZWQuaXRlbXMoKToKICAgICAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UocHJlZmxpZ2h0W2ZpZWxkXSwgaW50KSBvciBpc2luc3RhbmNlKHByZWZsaWdodFtmaWVsZF0sIGJvb2wpIG9yIHByZWZsaWdodFtmaWVsZF0gPCAwOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmInByZWZsaWdodC57ZmllbGR9IG11c3QgYmUgYSBub24tbmVnYXRpdmUgaW50ZWdlciIpCiAgICAgICAgICAgIGVsaWYgcHJlZmxpZ2h0W2ZpZWxkXSAhPSBjb3VudHNbYWN0aW9uXToKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJwcmVmbGlnaHQue2ZpZWxkfT17cHJlZmxpZ2h0W2ZpZWxkXX0gZG9lcyBub3QgbWF0Y2gge2FjdGlvbn0gcmVjb3Jkcz17Y291bnRzW2FjdGlvbl19IikKCiAgICByZWFkYmFjayA9IHBheWxvYWRbInJlYWRiYWNrIl0KICAgIHJlYWRiYWNrX2ZpZWxkcyA9IHsic3RhdHVzIiwgImNyZWF0ZWRfaXRlbV9rZXlzIiwgImxpbmtlZF9pdGVtX2tleXMiLCAidW5yZXNvbHZlZF9yZWNvcmRfaWRzIn0KICAgIGlmIG5vdCBpc2luc3RhbmNlKHJlYWRiYWNrLCBkaWN0KSBvciBzZXQocmVhZGJhY2spICE9IHJlYWRiYWNrX2ZpZWxkczoKICAgICAgICBlcnJvcnMuYXBwZW5kKCJyZWFkYmFjayBoYXMgaW52YWxpZCBmaWVsZHMiKQogICAgZWxzZToKICAgICAgICBzdGF0dXMgPSByZWFkYmFja1sic3RhdHVzIl0KICAgICAgICBpZiBzdGF0dXMgbm90IGluIFJFQURCQUNLOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYiaW52YWxpZCByZWFkYmFjay5zdGF0dXMge3N0YXR1cyFyfSIpCiAgICAgICAgZm9yIGZpZWxkIGluICgiY3JlYXRlZF9pdGVtX2tleXMiLCAibGlua2VkX2l0ZW1fa2V5cyIpOgogICAgICAgICAgICB2YWx1ZXMgPSByZWFkYmFja1tmaWVsZF0KICAgICAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UodmFsdWVzLCBsaXN0KSBvciBsZW4odmFsdWVzKSAhPSBsZW4oc2V0KHZhbHVlcykpIG9yIGFueShub3QgaXNpbnN0YW5jZShrZXksIHN0cikgb3Igbm90IFpPVEVST19LRVkuZnVsbG1hdGNoKGtleSkgZm9yIGtleSBpbiB2YWx1ZXMpOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmInJlYWRiYWNrLntmaWVsZH0gbXVzdCBjb250YWluIHVuaXF1ZSBab3Rlcm8ga2V5cyIpCiAgICAgICAgdW5yZXNvbHZlZCA9IHJlYWRiYWNrWyJ1bnJlc29sdmVkX3JlY29yZF9pZHMiXQogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKHVucmVzb2x2ZWQsIGxpc3QpIG9yIGxlbih1bnJlc29sdmVkKSAhPSBsZW4oc2V0KHVucmVzb2x2ZWQpKSBvciBhbnkoaXRlbSBub3QgaW4gcmVjb3JkX2lkcyBmb3IgaXRlbSBpbiB1bnJlc29sdmVkKToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgicmVhZGJhY2sudW5yZXNvbHZlZF9yZWNvcmRfaWRzIG11c3QgYmUgdW5pcXVlIG1hbmlmZXN0IHJlY29yZCBJRHMiKQogICAgICAgICAgICB1bnJlc29sdmVkID0gW10KICAgICAgICBpZiBzdGF0dXMgPT0gInJlY29uY2lsZWQiOgogICAgICAgICAgICBpZiB1bnJlc29sdmVkOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgicmVjb25jaWxlZCByZWFkYmFjayBjYW5ub3QgY29udGFpbiB1bnJlc29sdmVkIHJlY29yZHMiKQogICAgICAgICAgICBpZiBsZW4ocmVhZGJhY2tbImNyZWF0ZWRfaXRlbV9rZXlzIl0pICE9IGNvdW50c1siY3JlYXRlIl06CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKCJjcmVhdGVkX2l0ZW1fa2V5cyBjb3VudCBkb2VzIG5vdCBtYXRjaCBjcmVhdGUgcmVjb3JkcyIpCiAgICAgICAgICAgIGlmIGxlbihyZWFkYmFja1sibGlua2VkX2l0ZW1fa2V5cyJdKSAhPSBjb3VudHNbImxpbmstZXhpc3RpbmciXToKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoImxpbmtlZF9pdGVtX2tleXMgY291bnQgZG9lcyBub3QgbWF0Y2ggbGluay1leGlzdGluZyByZWNvcmRzIikKICAgICAgICBpZiByZXF1aXJlX3JlY29uY2lsZWQgYW5kIHN0YXR1cyAhPSAicmVjb25jaWxlZCI6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoIi0tcmVxdWlyZS1yZWNvbmNpbGVkIHJlcXVpcmVzIHJlYWRiYWNrLnN0YXR1cz1yZWNvbmNpbGVkIikKICAgIHJldHVybiBlcnJvcnMKCgpkZWYgbWFpbigpIC0+IGludDoKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKCkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIm1hbmlmZXN0IiwgdHlwZT1QYXRoKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1yZXF1aXJlLXJlY29uY2lsZWQiLCBhY3Rpb249InN0b3JlX3RydWUiKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1yZXF1aXJlLXdyaXRlLXJlYWR5IiwgYWN0aW9uPSJzdG9yZV90cnVlIikKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tbWluLWNvdW50IiwgdHlwZT1pbnQsIGRlZmF1bHQ9NSkKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICBpZiBub3QgYXJncy5tYW5pZmVzdC5pc19maWxlKCk6CiAgICAgICAgcHJpbnQoZiJFUlJPUjogbWFuaWZlc3Qgbm90IGZvdW5kOiB7YXJncy5tYW5pZmVzdH0iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDIKICAgIHRyeToKICAgICAgICBwYXlsb2FkID0ganNvbi5sb2FkcyhhcmdzLm1hbmlmZXN0LnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgIGV4Y2VwdCAoT1NFcnJvciwganNvbi5KU09ORGVjb2RlRXJyb3IpIGFzIGV4YzoKICAgICAgICBwcmludChmIkVSUk9SOiBpbnZhbGlkIG1hbmlmZXN0IEpTT046IHtleGN9IiwgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgIHJldHVybiAyCiAgICBpZiBhcmdzLm1pbl9jb3VudCA8IDE6CiAgICAgICAgcHJpbnQoIkVSUk9SOiAtLW1pbi1jb3VudCBtdXN0IGJlIHBvc2l0aXZlIiwgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgIHJldHVybiAyCiAgICBlcnJvcnMgPSB2YWxpZGF0ZShwYXlsb2FkLCBhcmdzLnJlcXVpcmVfcmVjb25jaWxlZCwgYXJncy5yZXF1aXJlX3dyaXRlX3JlYWR5LCBhcmdzLm1pbl9jb3VudCkKICAgIGlmIGVycm9yczoKICAgICAgICBmb3IgZXJyb3IgaW4gZXJyb3JzOgogICAgICAgICAgICBwcmludChmIkVSUk9SOiB7ZXJyb3J9IiwgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgIHJldHVybiAxCiAgICBwcmludChmIk9LOiBab3Rlcm8gaW1wb3J0IGJhdGNoIHZhbGlkOiB7YXJncy5tYW5pZmVzdC5yZXNvbHZlKCl9IikKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHJhaXNlIFN5c3RlbUV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+"""Validate a frozen Zotero import manifest and optional read-back reconciliation."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import Counter
+from datetime import datetime
+from pathlib import Path
+
+ZOTERO_KEY = re.compile(r"^[A-Z0-9]{8}$")
+ACTIONS = {"create", "link-existing", "merge-review", "reject"}
+COLLISIONS = {"clear", "resolved", "unresolved"}
+OPERATIONS = {"import", "add-to-collection", "tag", "attach-fulltext", "merge", "reject"}
+READBACK = {"not-run", "outcome-unknown", "reconciled"}
+
+
+def validate(payload: object, require_reconciled: bool, require_write_ready: bool, min_count: int) -> list[str]:
+    errors: list[str] = []
+    if not isinstance(payload, dict):
+        return ["manifest must be a JSON object"]
+    required = {"schema_version", "batch_id", "created_at", "source_file", "target_collection_key", "expected_count", "records", "preflight", "readback"}
+    missing = sorted(required - payload.keys())
+    extra = sorted(payload.keys() - required)
+    if missing:
+        errors.append(f"missing fields: {', '.join(missing)}")
+    if extra:
+        errors.append(f"unknown fields: {', '.join(extra)}")
+    if missing:
+        return errors
+    if payload["schema_version"] != "1.0":
+        errors.append("schema_version must be 1.0")
+    for field in ("batch_id", "source_file"):
+        if not isinstance(payload[field], str) or not payload[field].strip():
+            errors.append(f"{field} must be a non-empty string")
+    try:
+        datetime.fromisoformat(str(payload["created_at"]).replace("Z", "+00:00"))
+    except ValueError:
+        errors.append("created_at must be an ISO 8601 date-time")
+    if not isinstance(payload["target_collection_key"], str) or not ZOTERO_KEY.fullmatch(payload["target_collection_key"]):
+        errors.append("target_collection_key must be an eight-character Zotero key")
+
+    records = payload["records"]
+    expected = payload["expected_count"]
+    if not isinstance(records, list):
+        errors.append("records must be an array")
+        records = []
+    if not isinstance(expected, int) or isinstance(expected, bool) or not 0 <= expected <= 20:
+        errors.append("expected_count must be an integer from 0 to 20")
+    elif expected != len(records):
+        errors.append(f"expected_count={expected} does not match records={len(records)}")
+
+    seen_ids: set[str] = set()
+    seen_canonical: set[str] = set()
+    counts: Counter[str] = Counter()
+    record_ids: set[str] = set()
+    for index, record in enumerate(records):
+        label = f"records[{index}]"
+        if not isinstance(record, dict):
+            errors.append(f"{label} must be an object")
+            continue
+        fields = {"record_id", "canonical_id", "action", "matched_zotero_item_key", "collision_status", "requested_operations"}
+        missing_record = sorted(fields - record.keys())
+        extra_record = sorted(record.keys() - fields)
+        if missing_record:
+            errors.append(f"{label} missing fields: {', '.join(missing_record)}")
+            continue
+        if extra_record:
+            errors.append(f"{label} unknown fields: {', '.join(extra_record)}")
+        record_id = str(record["record_id"]).strip()
+        canonical = str(record["canonical_id"]).strip().lower()
+        if not record_id:
+            errors.append(f"{label}: record_id required")
+        elif record_id in seen_ids:
+            errors.append(f"{label}: duplicate record_id {record_id}")
+        seen_ids.add(record_id)
+        record_ids.add(record_id)
+        if not canonical:
+            errors.append(f"{label}: canonical_id required")
+        elif canonical in seen_canonical:
+            errors.append(f"{label}: duplicate canonical_id {canonical}")
+        seen_canonical.add(canonical)
+        action = record["action"]
+        if action not in ACTIONS:
+            errors.append(f"{label}: invalid action {action!r}")
+        else:
+            counts[action] += 1
+        collision = record["collision_status"]
+        if collision not in COLLISIONS:
+            errors.append(f"{label}: invalid collision_status {collision!r}")
+        if collision == "unresolved" and action not in {"merge-review", "reject"}:
+            errors.append(f"{label}: unresolved collision cannot be written")
+        matched = record["matched_zotero_item_key"]
+        if matched is not None and (not isinstance(matched, str) or not ZOTERO_KEY.fullmatch(matched)):
+            errors.append(f"{label}: invalid matched_zotero_item_key")
+        if action == "link-existing" and matched is None:
+            errors.append(f"{label}: link-existing requires matched_zotero_item_key")
+        operations = record["requested_operations"]
+        if not isinstance(operations, list) or len(operations) != len(set(operations)) or any(op not in OPERATIONS for op in operations):
+            errors.append(f"{label}: requested_operations must be unique controlled values")
+
+    if require_write_ready:
+        if len(records) < min_count:
+            errors.append(f"write-ready requires at least {min_count} records; found {len(records)}")
+        for index, record in enumerate(records):
+            if not isinstance(record, dict):
+                continue
+            if record.get("action") not in {"create", "link-existing"}:
+                errors.append(f"records[{index}]: write-ready pilot permits only create or link-existing")
+            if record.get("collision_status") == "unresolved":
+                errors.append(f"records[{index}]: write-ready pilot has unresolved collision")
+            if not record.get("requested_operations"):
+                errors.append(f"records[{index}]: write-ready pilot requires explicit requested_operations")
+
+    preflight = payload["preflight"]
+    preflight_fields = {"creates", "link_existing", "merge_review", "rejected"}
+    if not isinstance(preflight, dict) or set(preflight) != preflight_fields:
+        errors.append("preflight must contain creates, link_existing, merge_review, rejected")
+    else:
+        mapped = {"creates": "create", "link_existing": "link-existing", "merge_review": "merge-review", "rejected": "reject"}
+        for field, action in mapped.items():
+            if not isinstance(preflight[field], int) or isinstance(preflight[field], bool) or preflight[field] < 0:
+                errors.append(f"preflight.{field} must be a non-negative integer")
+            elif preflight[field] != counts[action]:
+                errors.append(f"preflight.{field}={preflight[field]} does not match {action} records={counts[action]}")
+
+    readback = payload["readback"]
+    readback_fields = {"status", "created_item_keys", "linked_item_keys", "unresolved_record_ids"}
+    if not isinstance(readback, dict) or set(readback) != readback_fields:
+        errors.append("readback has invalid fields")
+    else:
+        status = readback["status"]
+        if status not in READBACK:
+            errors.append(f"invalid readback.status {status!r}")
+        for field in ("created_item_keys", "linked_item_keys"):
+            values = readback[field]
+            if not isinstance(values, list) or len(values) != len(set(values)) or any(not isinstance(key, str) or not ZOTERO_KEY.fullmatch(key) for key in values):
+                errors.append(f"readback.{field} must contain unique Zotero keys")
+        unresolved = readback["unresolved_record_ids"]
+        if not isinstance(unresolved, list) or len(unresolved) != len(set(unresolved)) or any(item not in record_ids for item in unresolved):
+            errors.append("readback.unresolved_record_ids must be unique manifest record IDs")
+            unresolved = []
+        if status == "reconciled":
+            if unresolved:
+                errors.append("reconciled readback cannot contain unresolved records")
+            if len(readback["created_item_keys"]) != counts["create"]:
+                errors.append("created_item_keys count does not match create records")
+            if len(readback["linked_item_keys"]) != counts["link-existing"]:
+                errors.append("linked_item_keys count does not match link-existing records")
+        if require_reconciled and status != "reconciled":
+            errors.append("--require-reconciled requires readback.status=reconciled")
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("manifest", type=Path)
+    parser.add_argument("--require-reconciled", action="store_true")
+    parser.add_argument("--require-write-ready", action="store_true")
+    parser.add_argument("--min-count", type=int, default=5)
+    args = parser.parse_args()
+    if not args.manifest.is_file():
+        print(f"ERROR: manifest not found: {args.manifest}", file=sys.stderr)
+        return 2
+    try:
+        payload = json.loads(args.manifest.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"ERROR: invalid manifest JSON: {exc}", file=sys.stderr)
+        return 2
+    if args.min_count < 1:
+        print("ERROR: --min-count must be positive", file=sys.stderr)
+        return 2
+    errors = validate(payload, args.require_reconciled, args.require_write_ready, args.min_count)
+    if errors:
+        for error in errors:
+            print(f"ERROR: {error}", file=sys.stderr)
+        return 1
+    print(f"OK: Zotero import batch valid: {args.manifest.resolve()}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,1 +1,107 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJWYWxpZGF0ZSBmdWxsLXRleHQgcHJvdmVuYW5jZSwgaWRlbnRpdHksIGNvbXBsZXRlbmVzcywgcmVhZGFiaWxpdHksIGFuZCBoYXNoZXMuIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGNzdgppbXBvcnQgaGFzaGxpYgppbXBvcnQgcmUKaW1wb3J0IHN5cwpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUkVRVUlSRUQgPSBbInJlY29yZF9pZCIsICJtYXRlcmlhbF9pZCIsICJtYXRlcmlhbF9yb2xlIiwgInNvdXJjZV91cmwiLCAicmlnaHRzX2Jhc2lzIiwgImFjcXVpc2l0aW9uX2RhdGUiLCAiZG9jdW1lbnRfdmVyc2lvbiIsICJsb2NhbF9wYXRoIiwgInpvdGVyb19hdHRhY2htZW50X2tleSIsICJzaGEyNTYiLCAiaWRlbnRpdHlfc3RhdHVzIiwgImNvbXBsZXRlbmVzc19zdGF0dXMiLCAicmVhZGFiaWxpdHlfc3RhdHVzIiwgImxhc3RfdmVyaWZpZWQiLCAic3RhdHVzX25vdGUiXQpNQVRFUklBTF9ST0xFUyA9IHsicHJpbWFyeS1mdWxsdGV4dCIsICJhY2NlcHRlZC1tYW51c2NyaXB0IiwgInByZXByaW50IiwgImNvbmZlcmVuY2UtdmVyc2lvbiIsICJzdXBwbGVtZW50IiwgImRhdGFzZXQiLCAiYXBwZW5kaXgiLCAib3RoZXIifQpSSUdIVFMgPSB7Im9wZW4tYWNjZXNzIiwgImluc3RpdHV0aW9uYWwtYWNjZXNzIiwgImF1dGhvci1zaGFyZWQiLCAidXNlci1zdXBwbGllZCIsICJwcm9qZWN0LWFyY2hpdmUiLCAib3RoZXItYXBwcm92ZWQifQpTSEEyNTYgPSByZS5jb21waWxlKHIiXlswLTlhLWZBLUZdezY0fSQiKQpaT1RFUk9fS0VZID0gcmUuY29tcGlsZShyIl5bQS1aMC05XXs4fSQiKQoKCmRlZiBkaWdlc3QocGF0aDogUGF0aCkgLT4gc3RyOgogICAgc2hhID0gaGFzaGxpYi5zaGEyNTYoKQogICAgd2l0aCBwYXRoLm9wZW4oInJiIikgYXMgaGFuZGxlOgogICAgICAgIGZvciBjaHVuayBpbiBpdGVyKGxhbWJkYTogaGFuZGxlLnJlYWQoMTAyNCAqIDEwMjQpLCBiIiIpOgogICAgICAgICAgICBzaGEudXBkYXRlKGNodW5rKQogICAgcmV0dXJuIHNoYS5oZXhkaWdlc3QoKQoKCmRlZiB2YWxpZGF0ZShwYXRoOiBQYXRoLCByb290OiBQYXRoKSAtPiBsaXN0W3N0cl06CiAgICBlcnJvcnM6IGxpc3Rbc3RyXSA9IFtdCiAgICBzZWVuOiBzZXRbc3RyXSA9IHNldCgpCiAgICBwcmltYXJ5OiBzZXRbc3RyXSA9IHNldCgpCiAgICB3aXRoIHBhdGgub3BlbigiciIsIGVuY29kaW5nPSJ1dGYtOC1zaWciLCBuZXdsaW5lPSIiKSBhcyBoYW5kbGU6CiAgICAgICAgcmVhZGVyID0gY3N2LkRpY3RSZWFkZXIoaGFuZGxlKQogICAgICAgIGlmIHJlYWRlci5maWVsZG5hbWVzICE9IFJFUVVJUkVEOgogICAgICAgICAgICByZXR1cm4gW2YiaGVhZGVyIG11c3QgYmUgZXhhY3RseTogeycsJy5qb2luKFJFUVVJUkVEKX0iXQogICAgICAgIGZvciBsaW5lLCByb3cgaW4gZW51bWVyYXRlKHJlYWRlciwgc3RhcnQ9Mik6CiAgICAgICAgICAgIHByZWZpeCA9IGYibGluZSB7bGluZX0iCiAgICAgICAgICAgIHJlY29yZF9pZCA9IHJvd1sicmVjb3JkX2lkIl0uc3RyaXAoKQogICAgICAgICAgICBtYXRlcmlhbF9pZCA9IHJvd1sibWF0ZXJpYWxfaWQiXS5zdHJpcCgpCiAgICAgICAgICAgIGtleSA9IGYie3JlY29yZF9pZH06e21hdGVyaWFsX2lkfSIKICAgICAgICAgICAgaWYgbm90IHJlY29yZF9pZCBvciBub3QgbWF0ZXJpYWxfaWQ6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie3ByZWZpeH06IHJlY29yZF9pZCBhbmQgbWF0ZXJpYWxfaWQgYXJlIHJlcXVpcmVkIikKICAgICAgICAgICAgZWxpZiBrZXkgaW4gc2VlbjoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cHJlZml4fTogZHVwbGljYXRlIG1hdGVyaWFsIGlkZW50aXR5IHtrZXl9IikKICAgICAgICAgICAgc2Vlbi5hZGQoa2V5KQogICAgICAgICAgICByb2xlID0gcm93WyJtYXRlcmlhbF9yb2xlIl0uc3RyaXAoKQogICAgICAgICAgICBpZiByb2xlIG5vdCBpbiBNQVRFUklBTF9ST0xFUzoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cHJlZml4fTogaW52YWxpZCBtYXRlcmlhbF9yb2xlIHtyb2xlIXJ9IikKICAgICAgICAgICAgaWYgcm9sZSA9PSAicHJpbWFyeS1mdWxsdGV4dCI6CiAgICAgICAgICAgICAgICBpZiByZWNvcmRfaWQgaW4gcHJpbWFyeToKICAgICAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie3ByZWZpeH06IG11bHRpcGxlIHByaW1hcnkgZnVsbCB0ZXh0cyBmb3Ige3JlY29yZF9pZH0iKQogICAgICAgICAgICAgICAgcHJpbWFyeS5hZGQocmVjb3JkX2lkKQogICAgICAgICAgICBpZiByb3dbInJpZ2h0c19iYXNpcyJdLnN0cmlwKCkgbm90IGluIFJJR0hUUzoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cHJlZml4fTogaW52YWxpZCByaWdodHNfYmFzaXMiKQogICAgICAgICAgICBmb3IgZmllbGQgaW4gKCJhY3F1aXNpdGlvbl9kYXRlIiwgImxhc3RfdmVyaWZpZWQiKToKICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICBkYXRlLmZyb21pc29mb3JtYXQocm93W2ZpZWxkXS5zdHJpcCgpKQogICAgICAgICAgICAgICAgZXhjZXB0IFZhbHVlRXJyb3I6CiAgICAgICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntwcmVmaXh9OiB7ZmllbGR9IG11c3QgYmUgWVlZWS1NTS1ERCIpCiAgICAgICAgICAgIGlmIG5vdCByb3dbInNvdXJjZV91cmwiXS5zdHJpcCgpOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntwcmVmaXh9OiBzb3VyY2VfdXJsIGlzIHJlcXVpcmVkIikKICAgICAgICAgICAgaWYgbm90IHJvd1siZG9jdW1lbnRfdmVyc2lvbiJdLnN0cmlwKCk6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie3ByZWZpeH06IGRvY3VtZW50X3ZlcnNpb24gaXMgcmVxdWlyZWQiKQogICAgICAgICAgICBpZiByb3dbImlkZW50aXR5X3N0YXR1cyJdLnN0cmlwKCkgIT0gInZlcmlmaWVkIjoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cHJlZml4fTogaWRlbnRpdHlfc3RhdHVzIG11c3QgYmUgdmVyaWZpZWQiKQogICAgICAgICAgICBpZiByb3dbImNvbXBsZXRlbmVzc19zdGF0dXMiXS5zdHJpcCgpICE9ICJjb21wbGV0ZSI6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie3ByZWZpeH06IGNvbXBsZXRlbmVzc19zdGF0dXMgbXVzdCBiZSBjb21wbGV0ZSIpCiAgICAgICAgICAgIGlmIHJvd1sicmVhZGFiaWxpdHlfc3RhdHVzIl0uc3RyaXAoKSAhPSAicmVhZGFibGUiOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntwcmVmaXh9OiByZWFkYWJpbGl0eV9zdGF0dXMgbXVzdCBiZSByZWFkYWJsZSIpCiAgICAgICAgICAgIGF0dGFjaG1lbnQgPSByb3dbInpvdGVyb19hdHRhY2htZW50X2tleSJdLnN0cmlwKCkKICAgICAgICAgICAgaWYgYXR0YWNobWVudCBhbmQgbm90IFpPVEVST19LRVkuZnVsbG1hdGNoKGF0dGFjaG1lbnQpOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntwcmVmaXh9OiBpbnZhbGlkIHpvdGVyb19hdHRhY2htZW50X2tleSIpCiAgICAgICAgICAgIHJlbCA9IHJvd1sibG9jYWxfcGF0aCJdLnN0cmlwKCkKICAgICAgICAgICAgbG9jYWwgPSAocm9vdCAvIHJlbCkucmVzb2x2ZSgpCiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIGxvY2FsLnJlbGF0aXZlX3RvKHJvb3QucmVzb2x2ZSgpKQogICAgICAgICAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cHJlZml4fTogbG9jYWxfcGF0aCBlc2NhcGVzIHByb2plY3Qgcm9vdCIpCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBleHBlY3RlZCA9IHJvd1sic2hhMjU2Il0uc3RyaXAoKQogICAgICAgICAgICBpZiBub3QgbG9jYWwuaXNfZmlsZSgpOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntwcmVmaXh9OiBsb2NhbCBmaWxlIG5vdCBmb3VuZDoge3JlbH0iKQogICAgICAgICAgICBlbGlmIG5vdCBTSEEyNTYuZnVsbG1hdGNoKGV4cGVjdGVkKSBvciBkaWdlc3QobG9jYWwpLmxvd2VyKCkgIT0gZXhwZWN0ZWQubG93ZXIoKToKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cHJlZml4fTogc2hhMjU2IGludmFsaWQgb3IgbWlzbWF0Y2hlZCIpCiAgICByZXR1cm4gZXJyb3JzCgoKZGVmIG1haW4oKSAtPiBpbnQ6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCJsZWRnZXIiLCB0eXBlPVBhdGgpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLXByb2plY3Qtcm9vdCIsIHR5cGU9UGF0aCwgcmVxdWlyZWQ9VHJ1ZSkKICAgIGFyZ3MgPSBwYXJzZXIucGFyc2VfYXJncygpCiAgICBpZiBub3QgYXJncy5sZWRnZXIuaXNfZmlsZSgpIG9yIG5vdCBhcmdzLnByb2plY3Rfcm9vdC5pc19kaXIoKToKICAgICAgICBwcmludCgiRVJST1I6IGxlZGdlciBvciBwcm9qZWN0IHJvb3Qgbm90IGZvdW5kIiwgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgIHJldHVybiAyCiAgICBlcnJvcnMgPSB2YWxpZGF0ZShhcmdzLmxlZGdlciwgYXJncy5wcm9qZWN0X3Jvb3QucmVzb2x2ZSgpKQogICAgaWYgZXJyb3JzOgogICAgICAgIGZvciBlcnJvciBpbiBlcnJvcnM6CiAgICAgICAgICAgIHByaW50KGYiRVJST1I6IHtlcnJvcn0iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDEKICAgIHByaW50KGYiT0s6IGFjcXVpc2l0aW9uIGxlZGdlciB2YWxpZDoge2FyZ3MubGVkZ2VyLnJlc29sdmUoKX0iKQogICAgcmV0dXJuIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgcmFpc2UgU3lzdGVtRXhpdChtYWluKCkpCg==
+#!/usr/bin/env python3
+"""Validate full-text provenance, identity, completeness, readability, and hashes."""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+REQUIRED = ["record_id", "material_id", "material_role", "source_url", "rights_basis", "acquisition_date", "document_version", "local_path", "zotero_attachment_key", "sha256", "identity_status", "completeness_status", "readability_status", "last_verified", "status_note"]
+MATERIAL_ROLES = {"primary-fulltext", "accepted-manuscript", "preprint", "conference-version", "supplement", "dataset", "appendix", "other"}
+RIGHTS = {"open-access", "institutional-access", "author-shared", "user-supplied", "project-archive", "other-approved"}
+SHA256 = re.compile(r"^[0-9a-fA-F]{64}$")
+ZOTERO_KEY = re.compile(r"^[A-Z0-9]{8}$")
+
+
+def digest(path: Path) -> str:
+    sha = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            sha.update(chunk)
+    return sha.hexdigest()
+
+
+def validate(path: Path, root: Path) -> list[str]:
+    errors: list[str] = []
+    seen: set[str] = set()
+    primary: set[str] = set()
+    with path.open("r", encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        if reader.fieldnames != REQUIRED:
+            return [f"header must be exactly: {','.join(REQUIRED)}"]
+        for line, row in enumerate(reader, start=2):
+            prefix = f"line {line}"
+            record_id = row["record_id"].strip()
+            material_id = row["material_id"].strip()
+            key = f"{record_id}:{material_id}"
+            if not record_id or not material_id:
+                errors.append(f"{prefix}: record_id and material_id are required")
+            elif key in seen:
+                errors.append(f"{prefix}: duplicate material identity {key}")
+            seen.add(key)
+            role = row["material_role"].strip()
+            if role not in MATERIAL_ROLES:
+                errors.append(f"{prefix}: invalid material_role {role!r}")
+            if role == "primary-fulltext":
+                if record_id in primary:
+                    errors.append(f"{prefix}: multiple primary full texts for {record_id}")
+                primary.add(record_id)
+            if row["rights_basis"].strip() not in RIGHTS:
+                errors.append(f"{prefix}: invalid rights_basis")
+            for field in ("acquisition_date", "last_verified"):
+                try:
+                    date.fromisoformat(row[field].strip())
+                except ValueError:
+                    errors.append(f"{prefix}: {field} must be YYYY-MM-DD")
+            if not row["source_url"].strip():
+                errors.append(f"{prefix}: source_url is required")
+            if not row["document_version"].strip():
+                errors.append(f"{prefix}: document_version is required")
+            if row["identity_status"].strip() != "verified":
+                errors.append(f"{prefix}: identity_status must be verified")
+            if row["completeness_status"].strip() != "complete":
+                errors.append(f"{prefix}: completeness_status must be complete")
+            if row["readability_status"].strip() != "readable":
+                errors.append(f"{prefix}: readability_status must be readable")
+            attachment = row["zotero_attachment_key"].strip()
+            if attachment and not ZOTERO_KEY.fullmatch(attachment):
+                errors.append(f"{prefix}: invalid zotero_attachment_key")
+            rel = row["local_path"].strip()
+            local = (root / rel).resolve()
+            try:
+                local.relative_to(root.resolve())
+            except ValueError:
+                errors.append(f"{prefix}: local_path escapes project root")
+                continue
+            expected = row["sha256"].strip()
+            if not local.is_file():
+                errors.append(f"{prefix}: local file not found: {rel}")
+            elif not SHA256.fullmatch(expected) or digest(local).lower() != expected.lower():
+                errors.append(f"{prefix}: sha256 invalid or mismatched")
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("ledger", type=Path)
+    parser.add_argument("--project-root", type=Path, required=True)
+    args = parser.parse_args()
+    if not args.ledger.is_file() or not args.project_root.is_dir():
+        print("ERROR: ledger or project root not found", file=sys.stderr)
+        return 2
+    errors = validate(args.ledger, args.project_root.resolve())
+    if errors:
+        for error in errors:
+            print(f"ERROR: {error}", file=sys.stderr)
+        return 1
+    print(f"OK: acquisition ledger valid: {args.ledger.resolve()}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

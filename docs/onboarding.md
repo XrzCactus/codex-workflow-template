@@ -1,1 +1,95 @@
-IyDmlrDpobnnm67mjqXlhaXmjIfljJcKCuacrOaMh+WMl+eUqOS6juaKiuaooeadv+S7k+aOpeWFpeS4gOS4quaWsOmhueebruOAggoKIyMg55uu5qCHCgrmjqXlhaXlrozmiJDlkI7vvIzkvaDlupTog73muIXmpZrljLrliIbvvJoKCi0g5YWo5bGA6KeE5YiZ5pS+5ZOq6YeMCi0g6aG555uu6KeE5YiZ5pS+5ZOq6YeMCi0g5pys5py656eB5pyJ6YWN572u5pS+5ZOq6YeMCi0g5b2T5YmN5bel5L2c6K6w5b+G5pS+5ZOq6YeMCi0g6ZW/5pyf55+l6K+G5rKJ5reA5pS+5ZOq6YeMCi0g5paw5Lu75Yqh5aaC5L2V5o+P6L+wCi0g5aSN5p2C5Lu75Yqh5L2V5pe25YWI5YaZ6K6h5YiSCi0g546w5oiQ6IO95Yqb5bqU6K+l5LuO5ZOq6YeM5byA5aeL5qOA57SiCgojIyDpobnnm67lsYLmjqXlhaXmraXpqqQKCjEuIOWcqOmhueebruagueebruW9leWkjeWItiBgdGVtcGxhdGVzL3Byb2plY3QvYCDkuK3nmoTmlofku7bkuI7nm67lvZXnu5PmnoQKMi4g5oqKIGB0ZW1wbGF0ZXMvcHJvamVjdC8uZ2l0aWdub3JlYCDlkIjlubbliLDpobnnm67moLkgYC5naXRpZ25vcmVgCjMuIOWcqOmhueebrueahCBgZG9jcy9gIOS4reWkjeWItuS7peS4i+aooeadv+aWh+aho++8mgogICAtIFt0YXNrLXRlbXBsYXRlLm1kXSh0YXNrLXRlbXBsYXRlLm1kKQogICAtIFtwbGFuLXRlbXBsYXRlLm1kXShwbGFuLXRlbXBsYXRlLm1kKQogICAtIFtwbGFuLWhpZXJhcmNoeS5tZF0ocGxhbi1oaWVyYXJjaHkubWQpCiAgIC0gW3Jldmlldy1jaGVja2xpc3QubWRdKHJldmlldy1jaGVja2xpc3QubWQpCiAgIC0g5aaC5p6c6aG555uu57uP5bi46YeH55So4oCc5omL5Yqo5qOA57SiICsgQ29kZXgg5b2S57qz4oCd77yM5YaN5aSN5Yi2IFttYW51YWwtc2VhcmNoLXN5bnRoZXNpcy13b3JrZmxvdy5tZF0obWFudWFsLXNlYXJjaC1zeW50aGVzaXMtd29ya2Zsb3cubWQpCiAgIC0g5aaC5p6c6aG555uu6ZyA6KaB5a6M5pW055qE56CU56m257u86L+w5LiO5pa55rOV5b2S57qz5rWB56iL77yM5YaN5aSN5Yi2IFtyZXNlYXJjaC1yZXZpZXctdG8tbWV0aG9kLXN5bnRoZXNpcy13b3JrZmxvdy5tZF0ocmVzZWFyY2gtcmV2aWV3LXRvLW1ldGhvZC1zeW50aGVzaXMtd29ya2Zsb3cubWQpIOWSjCBgdGVtcGxhdGVzL3Byb2plY3QvZG9jcy9wbGFucy9yZXNlYXJjaC1yZXZpZXcvYAogICAtIOWmguaenOmhueebruS8mumVv+acn+enr+e0r+WkmueJiOacrOaWh+aho+S4jui1hOaWme+8jOWGjeWkjeWItiBbZmlsZS1zdGF0dXMtYW5kLW1hdGVyaWFsLWluZGV4LWdvdmVybmFuY2UubWRdKGZpbGUtc3RhdHVzLWFuZC1tYXRlcmlhbC1pbmRleC1nb3Zlcm5hbmNlLm1kKSDlkowgYHRlbXBsYXRlcy9wcm9qZWN0L2RvY3Mv6aG555uu5paH5Lu25LiO6LWE5paZ5oC757Si5byVLm1kYAo0LiDlnKjmnKzmnLrliJvlu7rpobnnm67nuqcgYC5jb2RleC9sb2NhbC9gCjUuIOagueaNrumhueebruWunumZheaDheWGteS/ruaUuemhueebruaguSBgQUdFTlRTLm1kYAo2LiDmoLnmja7pobnnm67lrp7pmYXmg4XlhrXkv67mlLkgYC5jb2RleC9XT1JLU1BBQ0VfUlVMRVMubWRgCjcuIOS/neeVmSBgLmNvZGV4LW1lbW9yeS9gIOmqqOaetu+8jOS9huS4jeimgeaKiuecn+WunuW9k+WJjeeKtuaAgeWGmei/m+eJiOacrOW6kwo4LiDlvIDlp4vmiornqLPlrprnn6Xor4bmlbTnkIbliLAgYGRvY3Mva25vd2xlZGdlL2AKOS4g5aaC5p6c6aG555uu5bey5pyJ5Lit6ZW/5pyf5o6o6L+b6ZyA6KaB77yM5Yib5bu6IGBkb2NzL3BsYW5zL2Ag5bm25bu656uL6Iez5bCR5LiA5Lu96aG555uu5oC7IHBsYW4KMTAuIOWmguaenOmhueebrumcgOimgeaOpeWFpSBob3N0ZWQgTm90aW9uIE1DUO+8jOS/neeVmSBgLmNvZGV4L2NvbmZpZy50b21sYCDph4znmoQgYG5vdGlvbmAg6YWN572u77yM5bm25ZCM5q2lIGAuY29kZXgvTk9USU9OX01DUF9SRUNPVkVSWS5tZGAKCiMjIOWFqOWxgOWxguaOpeWFpeatpemqpAoKMS4g5aSN5Yi2IGB0ZW1wbGF0ZXMvZ2xvYmFsL0FHRU5UUy5tZGAg5YiwIGB+Ly5jb2RleC9BR0VOVFMubWRgCjIuIOWPguiAgyBgdGVtcGxhdGVzL2dsb2JhbC9jb25maWcudG9tbGAg5pW055CG5YWo5bGA6YWN572uCjMuIOWkjeWItiBgdGVtcGxhdGVzL2dsb2JhbC9USElSRF9QQVJUWV9DQVRBTE9HLm1kYCDliLAgYH4vLmNvZGV4L1RISVJEX1BBUlRZX0NBVEFMT0cubWRgCjQuIOWkjeWItiBgdGVtcGxhdGVzL2dsb2JhbC9jYXRhbG9nL29wZW5haS9gIOWIsCBgfi8uY29kZXgvY2F0YWxvZy9vcGVuYWkvYAo1LiDlpoLpnIDnu7TmiqTlhajlsYAgYGFnZW50c2AgLyBgc2tpbGxzYO+8jOWIm+W7uiBgfi8uY29kZXgvYWdlbnRzL2Ag5LiOIGB+Ly5jb2RleC9za2lsbHMvYAo2LiDlnKggYH4vLmNvZGV4L2xvY2FsL2Ag5L+d5a2Y5Liq5Lq6IHByb3ZpZGVy44CB5py65Zmo5beu5byC5LiO56eB5pyJ6K+05piOCjcuIOWmguWQr+eUqCBob3N0ZWQgTm90aW9uIE1DUO+8jOWujOaIkOmFjee9ruWQjui/kOihjCBgY29kZXggbWNwIGxvZ2luIG5vdGlvbmAKCiMjIOesrOS4ieaWueiDveWKm+aOpeWFpemhuuW6jwoK6YGH5Yiw4oCc6L+Z5Lu25LqL5Y+v6IO95bey57uP5pyJ546w5oiQ6IO95Yqb4oCd5pe277yM5LyY5YWI5oyJ5LiL6Z2i6aG65bqP5p+l77yaCgoxLiBgfi8uY29kZXgvY2F0YWxvZy9vcGVuYWkvcGx1Z2lucy9JTkRFWC5tZGAKMi4gYH4vLmNvZGV4L2NhdGFsb2cvb3BlbmFpL3NraWxscy9JTkRFWC5tZGAKMy4g5pys5Zyw57yT5a2Y5rqQ56CBCjQuIOS4iua4uOS7k+W6kwoK6buY6K6k5Yik5pat6KeE5YiZ77yaCgotIOW5s+WPsOmbhuaIkOexu+mcgOaxguWFiOafpSBwbHVnaW4KLSDku7vliqHlnovog73lipvlhYjmn6Ugc2tpbGwKLSBwbHVnaW4g6Iul5Ye6546wIGBhcHAgdW5hdmFpbGFibGVg77yM5YWI6aqM6K+B5bqV5bGC6IO95Yqb5piv5ZCm5bey6IO95bel5L2cCgojIyBTa2lsbHMg5o6l5YWlCgoxLiBza2lsbHMg5L2c5Li65LuT5bqT6LWE5Lqn5L+d5a2Y5ZyoIGBza2lsbHMvYAoyLiDnnJ/mraPkvb/nlKjml7bvvIzlsIbnm67moIcgc2tpbGwg55uu5b2V5aSN5Yi25YiwIGB+Ly5jb2RleC9za2lsbHMvYAozLiDlvZPliY3njq/looPpu5jorqTkvb/nlKggYH4vLmNvZGV4L3NraWxsc2AKNC4g5aaC5p6c5Y+C6ICD5a6Y5pa55paH5qGj77yM5Lmf5Y+v5oqK6L+Z55CG6Kej5Li65LiOIGAuYWdlbnRzL3NraWxsc2Ag5a+55bqU55qE5LiA5bGCCjUuIOWmgumcgOagh+WHhuWMliBOb3Rpb24gTUNQIOeahOi/nuaOpeOAgeaBouWkjeS4jumqjOaUtu+8jOS8mOWFiOS9v+eUqCBgc2tpbGxzL25vdGlvbi1tY3AtY29ubmVjdC9gCjYuIOaWh+eMrumhueebruebtOaOpeiwg+eUqOWFqOWxgCBgcmVzZWFyY2gtY29ycHVzLXBpcGVsaW5lYO+8m+WPquaciemhueebrue8uuWwkeetieS7t+Wlkee6puaXtu+8jOaJjeS7jiBza2lsbCDnmoQgYGFzc2V0cy9gIOWunuS+i+WMliByZWdpc3RyeSDmiJYgdGFnIOaooeadvwo3LiDnp5HnoJTorqHnrpfov5vlhaXmraPlvI/miqXlkYrmiJblhrPnrZbliY3vvIzosIPnlKggYHNjaWVudGlmaWMtZXhwZXJpbWVudC1nb3Zlcm5hbmNlYCDlubblnKjpobnnm67nuqblrprnmoQgYHJ1bnMvYCDmiJbnrYnku7fnm67lvZXlrp7kvovljJYgcnVuIOaooeadvwo4LiDlkajmiqXlkozpmLbmrrXmiqXlkYrosIPnlKggYHZlcmlmaWVkLXByb2plY3QtcmVwb3J0aW5nYO+8m+S6i+WuniBsZWRnZXIg5pS+5Zyo6aG555uu5YaF77yMc2tpbGwg5pys5L2T57un57ut5L+d55WZ5Zyo5YWo5bGA55uu5b2VCgojIyDnp4HmnInovrnnlYwKCi0g55yf5a6eIGBjb25maWcudG9tbGAg5Y+v5Lul5q+U5qih5p2/5pu05aSN5p2C77yM5L2G5pWP5oSf6aG55Y+q55WZ5Zyo5pys5py6Ci0g55yf5a6eIGAuY29kZXgtbWVtb3J5YCDlhoXlrrnpu5jorqTkuI3mj5DkuqQKLSDnnJ/lrp7npLrkvovkuI3opoHopobnm5bmqKHmnb/ku5PkuK3nmoTohLHmlY/npLrkvosKCiMjIOmmluasoeS8muivneW7uuiurgoK5paw5Lya6K+d6L+b5YWl6aG555uu5ZCO77yM5bu66K6u5oyJ5Lul5LiL6aG65bqP5bu656uL5LiK5LiL5paH77yaCgoxLiDlhajlsYAgYEFHRU5UUy5tZGAKMi4g6aG555uu5qC5IGBBR0VOVFMubWRgCjMuIGAuY29kZXgvV09SS1NQQUNFX1JVTEVTLm1kYAo0LiBgZG9jcy90YXNrLXRlbXBsYXRlLm1kYAo1LiBgZG9jcy9wbGFuLXRlbXBsYXRlLm1kYAo2LiBgZG9jcy9wbGFuLWhpZXJhcmNoeS5tZGAKNy4gYGRvY3MvcmV2aWV3LWNoZWNrbGlzdC5tZGAKOC4g5aaC5p6c6aG555uu5L6d6LWW5aSW6YOo5omL5Yqo56CU56m277yM5YaN6K+7IGBkb2NzL21hbnVhbC1zZWFyY2gtc3ludGhlc2lzLXdvcmtmbG93Lm1kYAo5LiDlpoLmnpzpobnnm67pnIDopoHnoJTnqbbnu7zov7DliLDmlrnms5XlvZLnurPvvIzlho3or7sgYGRvY3MvcmVzZWFyY2gtcmV2aWV3LXRvLW1ldGhvZC1zeW50aGVzaXMtd29ya2Zsb3cubWRgCjEwLiDlpoLmnpzpobnnm67lrZjlnKjlpJrniYjmnKzmlofmoaPlkozlpI3mnYLotYTmlpnvvIzlho3or7sgYGRvY3MvZmlsZS1zdGF0dXMtYW5kLW1hdGVyaWFsLWluZGV4LWdvdmVybmFuY2UubWRgIOS4jumhueebruaAu+e0ouW8lQoxMS4gYGRvY3Mva25vd2xlZGdlL2luZGV4Lm1kYAoxMi4gYC5jb2RleC1tZW1vcnkvUkVBRE1FLm1kYAo=
+# 新项目接入指北
+
+本指北用于把模板仓接入一个新项目。
+
+## 目标
+
+接入完成后，你应能清楚区分：
+
+- 全局规则放哪里
+- 项目规则放哪里
+- 本机私有配置放哪里
+- 当前工作记忆放哪里
+- 长期知识沉淀放哪里
+- 新任务如何描述
+- 复杂任务何时先写计划
+- 现成能力应该从哪里开始检索
+
+## 项目层接入步骤
+
+1. 在项目根目录复制 `templates/project/` 中的文件与目录结构
+2. 把 `templates/project/.gitignore` 合并到项目根 `.gitignore`
+3. 在项目的 `docs/` 中复制以下模板文档：
+   - [task-template.md](task-template.md)
+   - [plan-template.md](plan-template.md)
+   - [plan-hierarchy.md](plan-hierarchy.md)
+   - [review-checklist.md](review-checklist.md)
+   - 如果项目经常采用“手动检索 + Codex 归纳”，再复制 [manual-search-synthesis-workflow.md](manual-search-synthesis-workflow.md)
+   - 如果项目需要完整的研究综述与方法归纳流程，再复制 [research-review-to-method-synthesis-workflow.md](research-review-to-method-synthesis-workflow.md) 和 `templates/project/docs/plans/research-review/`
+   - 如果项目会长期积累多版本文档与资料，再复制 [file-status-and-material-index-governance.md](file-status-and-material-index-governance.md) 和 `templates/project/docs/项目文件与资料总索引.md`
+4. 在本机创建项目级 `.codex/local/`
+5. 根据项目实际情况修改项目根 `AGENTS.md`
+6. 根据项目实际情况修改 `.codex/WORKSPACE_RULES.md`
+7. 保留 `.codex-memory/` 骨架，但不要把真实当前状态写进版本库
+8. 开始把稳定知识整理到 `docs/knowledge/`
+9. 如果项目已有中长期推进需要，创建 `docs/plans/` 并建立至少一份项目总 plan
+10. 如果项目需要接入 hosted Notion MCP，保留 `.codex/config.toml` 里的 `notion` 配置，并同步 `.codex/NOTION_MCP_RECOVERY.md`
+
+## 全局层接入步骤
+
+1. 复制 `templates/global/AGENTS.md` 到 `~/.codex/AGENTS.md`
+2. 参考 `templates/global/config.toml` 整理全局配置
+3. 复制 `templates/global/THIRD_PARTY_CATALOG.md` 到 `~/.codex/THIRD_PARTY_CATALOG.md`
+4. 复制 `templates/global/catalog/openai/` 到 `~/.codex/catalog/openai/`
+5. 如需维护全局 `agents` / `skills`，创建 `~/.codex/agents/` 与 `~/.codex/skills/`
+6. 在 `~/.codex/local/` 保存个人 provider、机器差异与私有说明
+7. 如启用 hosted Notion MCP，完成配置后运行 `codex mcp login notion`
+
+## 第三方能力接入顺序
+
+遇到“这件事可能已经有现成能力”时，优先按下面顺序查：
+
+1. `~/.codex/catalog/openai/plugins/INDEX.md`
+2. `~/.codex/catalog/openai/skills/INDEX.md`
+3. 本地缓存源码
+4. 上游仓库
+
+默认判断规则：
+
+- 平台集成类需求先查 plugin
+- 任务型能力先查 skill
+- plugin 若出现 `app unavailable`，先验证底层能力是否已能工作
+
+## Skills 接入
+
+1. skills 作为仓库资产保存在 `skills/`
+2. 真正使用时，将目标 skill 目录复制到 `~/.codex/skills/`
+3. 当前环境默认使用 `~/.codex/skills`
+4. 如果参考官方文档，也可把这理解为与 `.agents/skills` 对应的一层
+5. 如需标准化 Notion MCP 的连接、恢复与验收，优先使用 `skills/notion-mcp-connect/`
+6. 文献项目直接调用全局 `research-corpus-pipeline`；只有项目缺少等价契约时，才从 skill 的 `assets/` 实例化 registry 或 tag 模板
+7. 科研计算进入正式报告或决策前，调用 `scientific-experiment-governance` 并在项目约定的 `runs/` 或等价目录实例化 run 模板
+8. 周报和阶段报告调用 `verified-project-reporting`；事实 ledger 放在项目内，skill 本体继续保留在全局目录
+
+## 私有边界
+
+- 真实 `config.toml` 可以比模板更复杂，但敏感项只留在本机
+- 真实 `.codex-memory` 内容默认不提交
+- 真实示例不要覆盖模板仓中的脱敏示例
+
+## 首次会话建议
+
+新会话进入项目后，建议按以下顺序建立上下文：
+
+1. 全局 `AGENTS.md`
+2. 项目根 `AGENTS.md`
+3. `.codex/WORKSPACE_RULES.md`
+4. `docs/task-template.md`
+5. `docs/plan-template.md`
+6. `docs/plan-hierarchy.md`
+7. `docs/review-checklist.md`
+8. 如果项目依赖外部手动研究，再读 `docs/manual-search-synthesis-workflow.md`
+9. 如果项目需要研究综述到方法归纳，再读 `docs/research-review-to-method-synthesis-workflow.md`
+10. 如果项目存在多版本文档和复杂资料，再读 `docs/file-status-and-material-index-governance.md` 与项目总索引
+11. `docs/knowledge/index.md`
+12. `.codex-memory/README.md`

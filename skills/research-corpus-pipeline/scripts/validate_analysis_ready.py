@@ -1,1 +1,92 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDcm9zcy1jaGVjayB0aGUgY29ycHVzIHJlZ2lzdHJ5IGFuZCBhY3F1aXNpdGlvbiBsZWRnZXIgZm9yIGFuYWx5c2lzIHJlYWRpbmVzcy4iIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgY3N2CmltcG9ydCBzeXMKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpTVEFUVVNfUkFOSyA9IHsKICAgICJjYW5kaWRhdGUiOiAwLAogICAgInNjcmVlbmVkLWluIjogMSwKICAgICJtZXRhZGF0YS12ZXJpZmllZCI6IDIsCiAgICAiem90ZXJvLWxpbmtlZCI6IDMsCiAgICAiZnVsbHRleHQtcmVhZHkiOiA0LAogICAgImFuYWx5emVkIjogNSwKICAgICJtYXRyaXgtcmVhZHkiOiA2LAogICAgImNpdGVkIjogNywKfQoKCmRlZiByb3dzKHBhdGg6IFBhdGgpIC0+IGxpc3RbZGljdFtzdHIsIHN0cl1dOgogICAgd2l0aCBwYXRoLm9wZW4oInIiLCBlbmNvZGluZz0idXRmLTgtc2lnIiwgbmV3bGluZT0iIikgYXMgaGFuZGxlOgogICAgICAgIHJldHVybiBsaXN0KGNzdi5EaWN0UmVhZGVyKGhhbmRsZSkpCgoKZGVmIHZhbGlkYXRlKHJlZ2lzdHJ5X3BhdGg6IFBhdGgsIGFjcXVpc2l0aW9uX3BhdGg6IFBhdGgsIG1pbl9jb3VudDogaW50KSAtPiBsaXN0W3N0cl06CiAgICBlcnJvcnM6IGxpc3Rbc3RyXSA9IFtdCiAgICByZWdpc3RyeV9yb3dzID0gcm93cyhyZWdpc3RyeV9wYXRoKQogICAgYWNxdWlzaXRpb25fcm93cyA9IHJvd3MoYWNxdWlzaXRpb25fcGF0aCkKICAgIHJlYWR5ID0gewogICAgICAgIHJvdy5nZXQoInJlY29yZF9pZCIsICIiKS5zdHJpcCgpOiByb3cKICAgICAgICBmb3Igcm93IGluIHJlZ2lzdHJ5X3Jvd3MKICAgICAgICBpZiBTVEFUVVNfUkFOSy5nZXQocm93LmdldCgic3RhdHVzIiwgIiIpLnN0cmlwKCksIC0xKSA+PSBTVEFUVVNfUkFOS1siZnVsbHRleHQtcmVhZHkiXQogICAgfQogICAgaWYgbGVuKHJlYWR5KSA8IG1pbl9jb3VudDoKICAgICAgICBlcnJvcnMuYXBwZW5kKGYiYW5hbHlzaXMtcmVhZHkgcmVxdWlyZXMgYXQgbGVhc3Qge21pbl9jb3VudH0gZnVsbHRleHQtcmVhZHkgcmVjb3JkczsgZm91bmQge2xlbihyZWFkeSl9IikKICAgIHByaW1hcnk6IGRpY3Rbc3RyLCBsaXN0W2RpY3Rbc3RyLCBzdHJdXV0gPSB7fQogICAgZm9yIHJvdyBpbiBhY3F1aXNpdGlvbl9yb3dzOgogICAgICAgIGlmIHJvdy5nZXQoIm1hdGVyaWFsX3JvbGUiLCAiIikuc3RyaXAoKSA9PSAicHJpbWFyeS1mdWxsdGV4dCI6CiAgICAgICAgICAgIHByaW1hcnkuc2V0ZGVmYXVsdChyb3cuZ2V0KCJyZWNvcmRfaWQiLCAiIikuc3RyaXAoKSwgW10pLmFwcGVuZChyb3cpCiAgICBmb3IgcmVjb3JkX2lkLCByZWdpc3RyeSBpbiBzb3J0ZWQocmVhZHkuaXRlbXMoKSk6CiAgICAgICAgbWF0Y2hlcyA9IHByaW1hcnkuZ2V0KHJlY29yZF9pZCwgW10pCiAgICAgICAgaWYgbGVuKG1hdGNoZXMpICE9IDE6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cmVjb3JkX2lkfTogcmVxdWlyZXMgZXhhY3RseSBvbmUgcHJpbWFyeS1mdWxsdGV4dCBhY3F1aXNpdGlvbiByb3c7IGZvdW5kIHtsZW4obWF0Y2hlcyl9IikKICAgICAgICAgICAgY29udGludWUKICAgICAgICBtYXRlcmlhbCA9IG1hdGNoZXNbMF0KICAgICAgICByZWdpc3RyeV9zaGEgPSByZWdpc3RyeS5nZXQoImZ1bGx0ZXh0X3NoYTI1NiIsICIiKS5zdHJpcCgpLmxvd2VyKCkKICAgICAgICBtYXRlcmlhbF9zaGEgPSBtYXRlcmlhbC5nZXQoInNoYTI1NiIsICIiKS5zdHJpcCgpLmxvd2VyKCkKICAgICAgICBpZiBub3QgcmVnaXN0cnlfc2hhIG9yIHJlZ2lzdHJ5X3NoYSAhPSBtYXRlcmlhbF9zaGE6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cmVjb3JkX2lkfTogcmVnaXN0cnkvYWNxdWlzaXRpb24gZnVsbC10ZXh0IFNIQS0yNTYgbWlzbWF0Y2giKQogICAgICAgIGF0dGFjaG1lbnQgPSByZWdpc3RyeS5nZXQoImF0dGFjaG1lbnRfa2V5IiwgIiIpLnN0cmlwKCkKICAgICAgICBhc3NldF9pZCA9IHJlZ2lzdHJ5LmdldCgiZnVsbHRleHRfYXNzZXRfaWQiLCAiIikuc3RyaXAoKQogICAgICAgIGxlZGdlcl9hdHRhY2htZW50ID0gbWF0ZXJpYWwuZ2V0KCJ6b3Rlcm9fYXR0YWNobWVudF9rZXkiLCAiIikuc3RyaXAoKQogICAgICAgIG1hdGVyaWFsX2lkID0gbWF0ZXJpYWwuZ2V0KCJtYXRlcmlhbF9pZCIsICIiKS5zdHJpcCgpCiAgICAgICAgaWYgYXR0YWNobWVudDoKICAgICAgICAgICAgaWYgYXR0YWNobWVudCAhPSBsZWRnZXJfYXR0YWNobWVudDoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cmVjb3JkX2lkfTogcHJpbWFyeSBab3Rlcm8gYXR0YWNobWVudCBrZXkgZG9lcyBub3QgbWF0Y2ggYWNxdWlzaXRpb24gbGVkZ2VyIikKICAgICAgICBlbGlmIGFzc2V0X2lkOgogICAgICAgICAgICBpZiBhc3NldF9pZCAhPSBtYXRlcmlhbF9pZDoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7cmVjb3JkX2lkfTogZXh0ZXJuYWwgZnVsbHRleHRfYXNzZXRfaWQgbXVzdCBtYXRjaCBwcmltYXJ5IG1hdGVyaWFsX2lkIikKICAgICAgICAgICAgaWYgbGVkZ2VyX2F0dGFjaG1lbnQ6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie3JlY29yZF9pZH06IGV4dGVybmFsIGZ1bGwtdGV4dCByb3cgY2Fubm90IGFsc28gZGVjbGFyZSBhIFpvdGVybyBhdHRhY2htZW50IGtleSIpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntyZWNvcmRfaWR9OiBtaXNzaW5nIHByaW1hcnkgYXR0YWNobWVudF9rZXkgb3IgZnVsbHRleHRfYXNzZXRfaWQiKQogICAgcmV0dXJuIGVycm9ycwoKCmRlZiBtYWluKCkgLT4gaW50OgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1yZWdpc3RyeSIsIHR5cGU9UGF0aCwgcmVxdWlyZWQ9VHJ1ZSkKICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tYWNxdWlzaXRpb24tbGVkZ2VyIiwgdHlwZT1QYXRoLCByZXF1aXJlZD1UcnVlKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1taW4tY291bnQiLCB0eXBlPWludCwgZGVmYXVsdD01KQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKICAgIGlmIG5vdCBhcmdzLnJlZ2lzdHJ5LmlzX2ZpbGUoKSBvciBub3QgYXJncy5hY3F1aXNpdGlvbl9sZWRnZXIuaXNfZmlsZSgpOgogICAgICAgIHByaW50KCJFUlJPUjogcmVnaXN0cnkgb3IgYWNxdWlzaXRpb24gbGVkZ2VyIG5vdCBmb3VuZCIsIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICByZXR1cm4gMgogICAgaWYgYXJncy5taW5fY291bnQgPCAxOgogICAgICAgIHByaW50KCJFUlJPUjogLS1taW4tY291bnQgbXVzdCBiZSBwb3NpdGl2ZSIsIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICByZXR1cm4gMgogICAgZXJyb3JzID0gdmFsaWRhdGUoYXJncy5yZWdpc3RyeSwgYXJncy5hY3F1aXNpdGlvbl9sZWRnZXIsIGFyZ3MubWluX2NvdW50KQogICAgaWYgZXJyb3JzOgogICAgICAgIGZvciBlcnJvciBpbiBlcnJvcnM6CiAgICAgICAgICAgIHByaW50KGYiRVJST1I6IHtlcnJvcn0iLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDEKICAgIHByaW50KGYiT0s6IGNvcnB1cyBwYXNzZWQgYW5hbHlzaXMtcmVhZHkgY3Jvc3MtY2hlY2sgZm9yIGF0IGxlYXN0IHthcmdzLm1pbl9jb3VudH0gcmVjb3JkcyIpCiAgICByZXR1cm4gMAoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICByYWlzZSBTeXN0ZW1FeGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""Cross-check the corpus registry and acquisition ledger for analysis readiness."""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import sys
+from pathlib import Path
+
+STATUS_RANK = {
+    "candidate": 0,
+    "screened-in": 1,
+    "metadata-verified": 2,
+    "zotero-linked": 3,
+    "fulltext-ready": 4,
+    "analyzed": 5,
+    "matrix-ready": 6,
+    "cited": 7,
+}
+
+
+def rows(path: Path) -> list[dict[str, str]]:
+    with path.open("r", encoding="utf-8-sig", newline="") as handle:
+        return list(csv.DictReader(handle))
+
+
+def validate(registry_path: Path, acquisition_path: Path, min_count: int) -> list[str]:
+    errors: list[str] = []
+    registry_rows = rows(registry_path)
+    acquisition_rows = rows(acquisition_path)
+    ready = {
+        row.get("record_id", "").strip(): row
+        for row in registry_rows
+        if STATUS_RANK.get(row.get("status", "").strip(), -1) >= STATUS_RANK["fulltext-ready"]
+    }
+    if len(ready) < min_count:
+        errors.append(f"analysis-ready requires at least {min_count} fulltext-ready records; found {len(ready)}")
+    primary: dict[str, list[dict[str, str]]] = {}
+    for row in acquisition_rows:
+        if row.get("material_role", "").strip() == "primary-fulltext":
+            primary.setdefault(row.get("record_id", "").strip(), []).append(row)
+    for record_id, registry in sorted(ready.items()):
+        matches = primary.get(record_id, [])
+        if len(matches) != 1:
+            errors.append(f"{record_id}: requires exactly one primary-fulltext acquisition row; found {len(matches)}")
+            continue
+        material = matches[0]
+        registry_sha = registry.get("fulltext_sha256", "").strip().lower()
+        material_sha = material.get("sha256", "").strip().lower()
+        if not registry_sha or registry_sha != material_sha:
+            errors.append(f"{record_id}: registry/acquisition full-text SHA-256 mismatch")
+        attachment = registry.get("attachment_key", "").strip()
+        asset_id = registry.get("fulltext_asset_id", "").strip()
+        ledger_attachment = material.get("zotero_attachment_key", "").strip()
+        material_id = material.get("material_id", "").strip()
+        if attachment:
+            if attachment != ledger_attachment:
+                errors.append(f"{record_id}: primary Zotero attachment key does not match acquisition ledger")
+        elif asset_id:
+            if asset_id != material_id:
+                errors.append(f"{record_id}: external fulltext_asset_id must match primary material_id")
+            if ledger_attachment:
+                errors.append(f"{record_id}: external full-text row cannot also declare a Zotero attachment key")
+        else:
+            errors.append(f"{record_id}: missing primary attachment_key or fulltext_asset_id")
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--registry", type=Path, required=True)
+    parser.add_argument("--acquisition-ledger", type=Path, required=True)
+    parser.add_argument("--min-count", type=int, default=5)
+    args = parser.parse_args()
+    if not args.registry.is_file() or not args.acquisition_ledger.is_file():
+        print("ERROR: registry or acquisition ledger not found", file=sys.stderr)
+        return 2
+    if args.min_count < 1:
+        print("ERROR: --min-count must be positive", file=sys.stderr)
+        return 2
+    errors = validate(args.registry, args.acquisition_ledger, args.min_count)
+    if errors:
+        for error in errors:
+            print(f"ERROR: {error}", file=sys.stderr)
+        return 1
+    print(f"OK: corpus passed analysis-ready cross-check for at least {args.min_count} records")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,1 +1,20 @@
-IyDkuovlrp7pqbHliqjmiqXlkYrmiafooYzmuIXljZUKCiMjIE5vdwoKLSDml6DvvJvpmLbmrrXlt7LmlLblj6PjgIIKCiMjIE5leHQKCi0g5peg44CCCgojIyBCbG9ja2VkCgotIOaXoOOAggoKIyMgRG9uZQoKLSBbeF0g5Yid5aeL5YyWIHNraWxsIOS4jiBVSSBtZXRhZGF0YeOAggotIFt4XSDlu7rnq4sgZXZpZGVuY2UgbGVkZ2Vy44CB5oql5ZGK5qih5p2/44CB6K+B5o2u5pe25pWI5ZKM6IGa5ZCI54q25oCB6KeE5YiZ44CCCi0gW3hdIOWvueaOpSBNYXJrZG93bi9ET0NYL1BERi9TbGlkZXMg55qE5Li75rqQ5LiO5Y+R5biDIFFBIOi+ueeVjOOAggotIFt4XSDkvb/nlKjnnJ/lrp7pobnnm67lm57lvZLkv67mraPkuovlrp7mupDor6/miqXvvIzlubblronoo4XliLDlhajlsYDnm67lvZXjgIIK
+# 事实驱动报告执行清单
+
+## Now
+
+- 无；阶段已收口。
+
+## Next
+
+- 无。
+
+## Blocked
+
+- 无。
+
+## Done
+
+- [x] 初始化 skill 与 UI metadata。
+- [x] 建立 evidence ledger、报告模板、证据时效和聚合状态规则。
+- [x] 对接 Markdown/DOCX/PDF/Slides 的主源与发布 QA 边界。
+- [x] 使用真实项目回归修正事实源误报，并安装到全局目录。

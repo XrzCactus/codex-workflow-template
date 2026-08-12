@@ -1,1 +1,21 @@
-ewogICJzY2hlbWFfdmVyc2lvbiI6ICIxLjAiLAogICJiYXRjaF9pZCI6ICJaT1RFUk8tSU1QT1JULVlZWVlNTURELTAwMSIsCiAgImNyZWF0ZWRfYXQiOiAiWVlZWS1NTS1ERFRISDpNTTpTU1oiLAogICJzb3VyY2VfZmlsZSI6ICJwYXRoL3RvL2ltcG9ydC5iaWIiLAogICJ0YXJnZXRfY29sbGVjdGlvbl9rZXkiOiAiWFhYWFhYWFgiLAogICJleHBlY3RlZF9jb3VudCI6IDAsCiAgInJlY29yZHMiOiBbXSwKICAicHJlZmxpZ2h0IjogewogICAgImNyZWF0ZXMiOiAwLAogICAgImxpbmtfZXhpc3RpbmciOiAwLAogICAgIm1lcmdlX3JldmlldyI6IDAsCiAgICAicmVqZWN0ZWQiOiAwCiAgfSwKICAicmVhZGJhY2siOiB7CiAgICAic3RhdHVzIjogIm5vdC1ydW4iLAogICAgImNyZWF0ZWRfaXRlbV9rZXlzIjogW10sCiAgICAibGlua2VkX2l0ZW1fa2V5cyI6IFtdLAogICAgInVucmVzb2x2ZWRfcmVjb3JkX2lkcyI6IFtdCiAgfQp9Cg==
+{
+  "schema_version": "1.0",
+  "batch_id": "ZOTERO-IMPORT-YYYYMMDD-001",
+  "created_at": "YYYY-MM-DDTHH:MM:SSZ",
+  "source_file": "path/to/import.bib",
+  "target_collection_key": "XXXXXXXX",
+  "expected_count": 0,
+  "records": [],
+  "preflight": {
+    "creates": 0,
+    "link_existing": 0,
+    "merge_review": 0,
+    "rejected": 0
+  },
+  "readback": {
+    "status": "not-run",
+    "created_item_keys": [],
+    "linked_item_keys": [],
+    "unresolved_record_ids": []
+  }
+}

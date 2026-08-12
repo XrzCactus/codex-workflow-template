@@ -1,1 +1,100 @@
-IyDmnrbmnoTor7TmmI4KCui/meWll+W3peS9nOa1geWIhuaIkOWbm+WxguOAggoKIyMgMS4g5YWo5bGA5bGCCgrlhajlsYDlsYLkvY3kuo7nlKjmiLfnm67lvZXvvIzlvZPliY3pu5jorqTlrp7njrDot6/lvoTmmK8gYH4vLmNvZGV4YOOAggoK6IGM6LSj77yaCgotIOS/neWtmOS4quS6uumVv+acn+m7mOiupOinhOWImQotIOS/neWtmOi3qOmhueebruWkjeeUqOeahCBgYWdlbnRzYCAvIGBza2lsbHNgCi0g5L+d5a2Y5py65Zmo57qnIGBjb25maWcudG9tbGAKLSDkv53lrZjot6jpobnnm67lj6/lpI3nlKjjgIHkuJTkuI3lkKvnp4Hlr4blh63or4HnmoQgTUNQIOmFjee9rgotIOS/neWtmOesrOS4ieaWueiDveWKm+ajgOe0ouWFpeWPo+S4juWumOaWueiDveWKm+e0ouW8lQotIOS/neWtmOS4jeS8mui/m+WFpemhueebruS7k+W6k+eahOacrOacuuengeacieimhueblgoK5o6o6I2Q5paH5Lu277yaCgotIGB+Ly5jb2RleC9BR0VOVFMubWRgCi0gYH4vLmNvZGV4L2NvbmZpZy50b21sYAotIGB+Ly5jb2RleC9USElSRF9QQVJUWV9DQVRBTE9HLm1kYAotIGB+Ly5jb2RleC9jYXRhbG9nL29wZW5haS9gCi0gYH4vLmNvZGV4L2FnZW50cy9gCi0gYH4vLmNvZGV4L3NraWxscy9gCi0gYH4vLmNvZGV4L2xvY2FsL2AKCuivtOaYju+8mgoKLSDlrpjmlrnmlofmoaPmnInml7bkvJrkvb/nlKggYH4vLmFnZW50c2Ag55qE6K+05rOVCi0g5b2T5YmN5qih5p2/6buY6K6k5YW85a655pys5py65bey57uP5Zyo5L2/55So55qEIGB+Ly5jb2RleGAKLSDlg48gaG9zdGVkIE5vdGlvbiBNQ1Ag6L+Z56eN5Z+65LqOIE9BdXRoIOeahOWuieWFqOWFpeWPo++8jOWPr+S7peaUvuWcqCBgfi8uY29kZXgvY29uZmlnLnRvbWxgCgojIyAyLiDpobnnm67lsYIKCumhueebruWxguS9jeS6jumhueebruagueebruW9leOAggoK6IGM6LSj77yaCgotIOWumuS5iemhueebruWFpeWPo+inhOWImQotIOWumuS5iemhueebrue6pyBgLmNvZGV4YCDphY3nva7kuI7lt6XkvZzljLrop4TliJkKLSDmmI7noa7or6Xpobnnm67nmoTnn6Xor4bmsonmt4Dot6/lvoTkuI7lt6XkvZzorrDlv4bot6/lvoQKLSDkv53lrZjlj6rlr7nlvZPliY3pobnnm67mjqXlhaXmlrnlvI/mnInmhI/kuYnnmoTmgaLlpI3or7TmmI7miJbpm4bmiJDnuqblrpoKLSDlj6/pgInnu7TmiqTlj6rpgILnlKjkuo7lvZPliY3pobnnm67nmoQgYC5jb2RleC9hZ2VudHMvYCDmiJYgYC5jb2RleC9za2lsbHMvYAoK5o6o6I2Q5paH5Lu277yaCgotIGBBR0VOVFMubWRgCi0gYC5jb2RleC9jb25maWcudG9tbGAKLSBgLmNvZGV4L1dPUktTUEFDRV9SVUxFUy5tZGAKLSBgLmNvZGV4L05PVElPTl9NQ1BfUkVDT1ZFUlkubWRgCi0gYC5jb2RleC9hZ2VudHMvYAotIGAuY29kZXgvc2tpbGxzL2AKLSBgLmNvZGV4L2xvY2FsL2AKLSBgZG9jcy/pobnnm67mlofku7bkuI7otYTmlpnmgLvntKLlvJUubWRg77yI6ZW/5pyf44CB5aSa54mI5pys5oiW6LWE5paZ5aSN5p2C6aG555uu77yJCgrlr7nkuo7plb/mnJ/pobnnm67vvIzpobnnm67mgLvntKLlvJXotJ/otKPnu5/kuIDnmbvorrDlvZPliY3kuLvmlofmoaPjgIHljoblj7LniYjmnKzjgIHlj4LogIPotYTmlpnjgIHotYTmlpnnrYnnuqflkozlt7Lnn6Xpl67popjjgILor6bnu4bop4TliJnop4EgW2ZpbGUtc3RhdHVzLWFuZC1tYXRlcmlhbC1pbmRleC1nb3Zlcm5hbmNlLm1kXShmaWxlLXN0YXR1cy1hbmQtbWF0ZXJpYWwtaW5kZXgtZ292ZXJuYW5jZS5tZCnjgIIKCiMjIDMuIOW3peS9nOiusOW/huWxggoK5bel5L2c6K6w5b+G5bGC5L2N5LqOIGAuY29kZXgtbWVtb3J5L2DvvIzlj6rmib/ovb3lvZPliY3ku7vliqHkuI7nn63kuK3mnJ/kuIrkuIvmlofjgIIKCuiBjOi0o++8mgoKLSDorrDlvZXlvZPliY3nirbmgIEKLSDnu7TmiqTnqLPlrprop4TliJnntKLlvJUKLSDnu7TmiqTmtLvot4Pku7vliqHntKLlvJUKLSDlrZjmlL7pnIDopoHov73muq/ml7bmiY3nnIvnmoTlvZLmoaMKCkdpdCDnrZbnlaXvvJoKCi0g5Y+q5o+Q5Lqk6aqo5p625LiO57Si5byV5qih5p2/Ci0g5LiN6buY6K6k5o+Q5Lqk55yf5a6eIGBjdXJyZW50Lm1kYOOAgea0u+i3g+S7u+WKoeivpuaDheOAgeW9kuaho+ato+aWhwoKIyMgNC4g6ZW/5pyf55+l6K+G5bGCCgrplb/mnJ/nn6Xor4blsYLkvY3kuo4gYGRvY3Mva25vd2xlZGdlL2DjgIIKCuiBjOi0o++8mgoKLSDkv53lrZjnu4/mlbTnkIblkI7nmoTnqLPlrprnn6Xor4YKLSDkv53lrZjlj6/lpI3nlKjnmoTljp/lrZDnrJTorrDjgIHntKLlvJXjgIHmnK/or63kuI7mjqXlj6Por7TmmI4KLSDkvZzkuLrpobnnm67otYTkuqfov5vlhaUgR2l0CgojIyDkv6Hmga/mtYEKCjEuIOWFiOivu+WFqOWxgCBgQUdFTlRTLm1kYAoyLiDlho3or7vpobnnm64gYEFHRU5UUy5tZGAKMy4g5qC55o2u6aG555uu5YWl5Y+j6K+75Y+WIGAuY29kZXgvV09SS1NQQUNFX1JVTEVTLm1kYAo0LiDlpoLmnpzku7vliqHmtonlj4rnjrDmiJDog73lipvmo4DntKLvvIznu6fnu63mn6UgYFRISVJEX1BBUlRZX0NBVEFMT0cubWRgIOS4jiBgY2F0YWxvZy9vcGVuYWkvYAo1LiDlvZPliY3lt6XkvZznirbmgIHlhpnlhaXmnKzlnLAgYC5jb2RleC1tZW1vcnlgCjYuIOeos+Wumue7k+iuuuWGjeWNh+e6p+WIsCBgZG9jcy9rbm93bGVkZ2UvYAoKIyMg5Y+v5aSN55So6LWE5Lqn5LiO5a6J6KOF5Ymv5pysCgotIOacrOS7k+W6kyBgc2tpbGxzL2Ag5pivIHJlcG8tbWFuYWdlZCBza2lsbHMg55qE5p2D5aiB5p2l5rqQ44CCCi0gYH4vLmNvZGV4L3NraWxscy9gIOaYr+acrOacuuWuieijheWJr+acrO+8jOWboOatpOWFtuS7luacrOWcsOmhueebruaXoOmcgOWGjeasoeWkjeWItuWQjOS4gCBza2lsbOOAggotIOS9v+eUqCBgc2NyaXB0cy9zeW5jX2dsb2JhbF9za2lsbHMucHkgY2hlY2sgPHNraWxsLi4uPmAg5q+U6L6D6YCS5b2SIFNIQS0yNTbvvJvkvb/nlKggYGluc3RhbGxgIOWuieijhee8uuWksSBza2lsbOOAggotIOW3suWtmOWcqOS4lOS4jeWQjOeahCBza2lsbCDpu5jorqTkuI3opobnm5bvvJvnoa7orqTlkI7kvb/nlKggYC0tcmVwbGFjZWDvvIzohJrmnKzlhYjlnKggYH4vLmNvZGV4L2JhY2t1cHMvYCDliJvlu7rlpIfku73jgIIKLSDpobnnm67lj6rlrp7kvovljJYgc2tpbGwgYGFzc2V0cy9gIOS4reWunumZhemcgOimgeeahCByZWdpc3RyeeOAgW1hbmlmZXN0IOaIluaKpeWRiuaooeadv++8jOS4jeWkjeWItiBza2lsbCDmnKzkvZPjgIIK
+# 架构说明
+
+这套工作流分成四层。
+
+## 1. 全局层
+
+全局层位于用户目录，当前默认实现路径是 `~/.codex`。
+
+职责：
+
+- 保存个人长期默认规则
+- 保存跨项目复用的 `agents` / `skills`
+- 保存机器级 `config.toml`
+- 保存跨项目可复用、且不含私密凭证的 MCP 配置
+- 保存第三方能力检索入口与官方能力索引
+- 保存不会进入项目仓库的本机私有覆盖
+
+推荐文件：
+
+- `~/.codex/AGENTS.md`
+- `~/.codex/config.toml`
+- `~/.codex/THIRD_PARTY_CATALOG.md`
+- `~/.codex/catalog/openai/`
+- `~/.codex/agents/`
+- `~/.codex/skills/`
+- `~/.codex/local/`
+
+说明：
+
+- 官方文档有时会使用 `~/.agents` 的说法
+- 当前模板默认兼容本机已经在使用的 `~/.codex`
+- 像 hosted Notion MCP 这种基于 OAuth 的安全入口，可以放在 `~/.codex/config.toml`
+
+## 2. 项目层
+
+项目层位于项目根目录。
+
+职责：
+
+- 定义项目入口规则
+- 定义项目级 `.codex` 配置与工作区规则
+- 明确该项目的知识沉淀路径与工作记忆路径
+- 保存只对当前项目接入方式有意义的恢复说明或集成约定
+- 可选维护只适用于当前项目的 `.codex/agents/` 或 `.codex/skills/`
+
+推荐文件：
+
+- `AGENTS.md`
+- `.codex/config.toml`
+- `.codex/WORKSPACE_RULES.md`
+- `.codex/NOTION_MCP_RECOVERY.md`
+- `.codex/agents/`
+- `.codex/skills/`
+- `.codex/local/`
+- `docs/项目文件与资料总索引.md`（长期、多版本或资料复杂项目）
+
+对于长期项目，项目总索引负责统一登记当前主文档、历史版本、参考资料、资料等级和已知问题。详细规则见 [file-status-and-material-index-governance.md](file-status-and-material-index-governance.md)。
+
+## 3. 工作记忆层
+
+工作记忆层位于 `.codex-memory/`，只承载当前任务与短中期上下文。
+
+职责：
+
+- 记录当前状态
+- 维护稳定规则索引
+- 维护活跃任务索引
+- 存放需要追溯时才看的归档
+
+Git 策略：
+
+- 只提交骨架与索引模板
+- 不默认提交真实 `current.md`、活跃任务详情、归档正文
+
+## 4. 长期知识层
+
+长期知识层位于 `docs/knowledge/`。
+
+职责：
+
+- 保存经整理后的稳定知识
+- 保存可复用的原子笔记、索引、术语与接口说明
+- 作为项目资产进入 Git
+
+## 信息流
+
+1. 先读全局 `AGENTS.md`
+2. 再读项目 `AGENTS.md`
+3. 根据项目入口读取 `.codex/WORKSPACE_RULES.md`
+4. 如果任务涉及现成能力检索，继续查 `THIRD_PARTY_CATALOG.md` 与 `catalog/openai/`
+5. 当前工作状态写入本地 `.codex-memory`
+6. 稳定结论再升级到 `docs/knowledge/`
+
+## 可复用资产与安装副本
+
+- 本仓库 `skills/` 是 repo-managed skills 的权威来源。
+- `~/.codex/skills/` 是本机安装副本，因此其他本地项目无需再次复制同一 skill。
+- 使用 `scripts/sync_global_skills.py check <skill...>` 比较递归 SHA-256；使用 `install` 安装缺失 skill。
+- 已存在且不同的 skill 默认不覆盖；确认后使用 `--replace`，脚本先在 `~/.codex/backups/` 创建备份。
+- 项目只实例化 skill `assets/` 中实际需要的 registry、manifest 或报告模板，不复制 skill 本体。

@@ -1,1 +1,47 @@
-IyBTZWFyY2ggUHJvdG9jb2wgVGVtcGxhdGUKCmBgYG1kCiMgTGl0ZXJhdHVyZSBTZWFyY2ggUHJvdG9jb2wKCiMjIFJldmlldyBRdWVzdGlvbgoKLSBQcmltYXJ5IHF1ZXN0aW9uOgotIFNlY29uZGFyeSBxdWVzdGlvbnM6Ci0gRG9jdW1lbnQgdHlwZTogYHJlc2VhcmNoLXN0YXR1cyByZXZpZXdgIC8gYG1ldGhvZCBzdXJ2ZXlgIC8gYHByb2plY3QgbWV0aG9kIHJlcG9ydGAKCiMjIFNjb3BlCgotIFRvcGljcyBhbmQgbWV0aG9kIGZhbWlsaWVzOgotIFRpbWUgd2luZG93OgotIExhbmd1YWdlczoKLSBQdWJsaWNhdGlvbiB0eXBlczoKLSBHZW9ncmFwaGljIG9yIGluc3RpdHV0aW9uYWwgc2NvcGU6Ci0gS25vd24gZXhjbHVzaW9uczoKCiMjIEVsaWdpYmlsaXR5CgojIyMgSW5jbHVkZQoKLQoKIyMjIEV4Y2x1ZGUKCi0KCiMjIFF1ZXJ5IEZhbWlsaWVzCgp8IFF1ZXJ5IElEIHwgQ29uY2VwdCBncm91cCB8IEVuZ2xpc2ggdGVybXMgfCBDaGluZXNlIHRlcm1zIHwgTm90ZXMgfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CgojIyBTb3VyY2VzCgp8IFNvdXJjZSB8IFNlYXJjaCBtb2RlIHwgUGxhbm5lZCBxdWVyeSBJRHMgfCBBY2Nlc3MgY29uc3RyYWludHMgfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CgojIyBTdG9wcGluZyBSdWxlcwoKLSBSZXF1aXJlZCBtZXRob2QtZmFtaWx5IGNvdmVyYWdlOgotIENpdGF0aW9uLWNoYXNpbmcgZGVwdGg6Ci0gRGF0ZSBvciByZXN1bHQtY291bnQgYm91bmRhcnk6Ci0gQ29uZGl0aW9ucyB0aGF0IHRyaWdnZXIgYSB0YXJnZXRlZCBmb2xsb3ctdXAgc2VhcmNoOgpgYGAK
+# Search Protocol Template
+
+```md
+# Literature Search Protocol
+
+## Review Question
+
+- Primary question:
+- Secondary questions:
+- Document type: `research-status review` / `method survey` / `project method report`
+
+## Scope
+
+- Topics and method families:
+- Time window:
+- Languages:
+- Publication types:
+- Geographic or institutional scope:
+- Known exclusions:
+
+## Eligibility
+
+### Include
+
+-
+
+### Exclude
+
+-
+
+## Query Families
+
+| Query ID | Concept group | English terms | Chinese terms | Notes |
+| --- | --- | --- | --- | --- |
+
+## Sources
+
+| Source | Search mode | Planned query IDs | Access constraints |
+| --- | --- | --- | --- |
+
+## Stopping Rules
+
+- Required method-family coverage:
+- Citation-chasing depth:
+- Date or result-count boundary:
+- Conditions that trigger a targeted follow-up search:
+```

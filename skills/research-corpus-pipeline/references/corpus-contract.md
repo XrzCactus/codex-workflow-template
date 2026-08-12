@@ -1,1 +1,83 @@
-IyBDb3JwdXMgQ29udHJhY3QKCiMjIFN0YWJsZSBpZGVudGl0aWVzCgp8IEZpZWxkIHwgTWVhbmluZyB8IFJ1bGUgfAp8IC0tLSB8IC0tLSB8IC0tLSB8CnwgYHJlY29yZF9pZGAgfCBTdGFibGUgcHJvamVjdCBjb3JwdXMgaWRlbnRpdHkgfCBDcmVhdGUgb25jZTsgbmV2ZXIgZGVyaXZlIGZ1dHVyZSBpZGVudGl0eSBmcm9tIGEgbXV0YWJsZSBmaWxlbmFtZSBvciB0aXRsZS4gfAp8IGBzb3VyY2VfdHlwZWAgfCBNYXRlcmlhbCBjbGFzcyB8IE9uZSBvZiBgcGFwZXJgLCBgcGF0ZW50YCwgYHN0YW5kYXJkYCwgYHJlcG9ydGAsIGBkYXRhc2V0YCwgYG90aGVyYC4gfAp8IGBjYW5vbmljYWxfaWRgIHwgRXh0ZXJuYWwgbm9ybWFsaXplZCBpZGVudGl0eSB8IFByZWZlciBsb3dlcmNhc2UgRE9JIHdpdGhvdXQgVVJMIHByZWZpeDsgcGF0ZW50IGZhbWlseSBJRCBmb3IgcGF0ZW50czsgYXBwcm92ZWQgc3RhYmxlIElEIG90aGVyd2lzZS4gfAp8IGB6b3Rlcm9faXRlbV9rZXlgIHwgWm90ZXJvIGRhdGFiYXNlIGlkZW50aXR5IHwgRWlnaHQtY2hhcmFjdGVyIGtleTsgbm90IGEgY2l0YXRpb24ga2V5LiB8CnwgYGJpYnRleF9rZXlgIHwgVGV4dCBjaXRhdGlvbiBpZGVudGl0eSB8IFpvdGVyby9CZXR0ZXIgQmliVGVYIGNpdGF0aW9uIGtleTsgZG8gbm90IGhhbmQtbWFpbnRhaW4gaW4gYC5iaWJgLiB8CnwgYGF0dGFjaG1lbnRfa2V5YCB8IFByaW1hcnkgWm90ZXJvIGZ1bGwtdGV4dCBhdHRhY2htZW50IGlkZW50aXR5IHwgS2VlcCBzZXBhcmF0ZSBmcm9tIHRoZSBwYXJlbnQgaXRlbSBrZXk7IHN1cHBsZW1lbnRhcnkvdmVyc2lvbiBhdHRhY2htZW50cyB1c2UgdGhlIGFjcXVpc2l0aW9uIGxlZGdlci4gfAp8IGBmdWxsdGV4dF9hc3NldF9pZGAgfCBBcHByb3ZlZCBleHRlcm5hbCBpbW11dGFibGUgZnVsbC10ZXh0IGlkZW50aXR5IHwgVXNlIHdoZW4gdGhlIHByaW1hcnkgZnVsbCB0ZXh0IGludGVudGlvbmFsbHkgcmVtYWlucyBvdXRzaWRlIFpvdGVyby4gfAp8IGBjYXJkX3BhdGhgIHwgTG9jYWwgZXZpZGVuY2UtY2FyZCBwYXRoIHwgUmVsYXRpdmUgdG8gcHJvamVjdCByb290IHdoZW4gcHJhY3RpY2FsLiB8CgpSZWNvbW1lbmRlZCBgcmVjb3JkX2lkYCBmb3JtcyBhcmUgYFBBUEVSLTAwMDFgLCBgUEFURU5ULTAwMDFgLCBgU1RELTAwMDFgLCBvciBhbiBlc3RhYmxpc2hlZCBwcm9qZWN0IGNvbnZlbnRpb24uIFByZXNlcnZlIGFuIGV4aXN0aW5nIHN0YWJsZSBQYXBlciBJRCBzeXN0ZW0uCgojIyBTdGF0dXMgbW9kZWwKClVzZSBvbmx5IHRoZXNlIGZvcndhcmQgc3RhdGVzOgoKYGBgdGV4dApjYW5kaWRhdGUKc2NyZWVuZWQtaW4KbWV0YWRhdGEtdmVyaWZpZWQKem90ZXJvLWxpbmtlZApmdWxsdGV4dC1yZWFkeQphbmFseXplZAptYXRyaXgtcmVhZHkKY2l0ZWQKYGBgCgpVc2UgYHNjcmVlbmVkLW91dGAsIGBibG9ja2VkYCwgb3IgYHN1cGVyc2VkZWRgIGFzIHRlcm1pbmFsL2V4Y2VwdGlvbiBzdGF0ZXMgd2l0aCBgc3RhdHVzX25vdGVgIHBvcHVsYXRlZC4KCk1pbmltdW0gZXZpZGVuY2UgZm9yIHRyYW5zaXRpb25zOgoKfCBUYXJnZXQgc3RhdGUgfCBSZXF1aXJlZCBldmlkZW5jZSB8CnwgLS0tIHwgLS0tIHwKfCBgc2NyZWVuZWQtaW5gIHwgUmVjb3JkZWQgaW5jbHVzaW9uIGRlY2lzaW9uIGFnYWluc3QgZnJvemVuIGNyaXRlcmlhLiB8CnwgYG1ldGFkYXRhLXZlcmlmaWVkYCB8IENhbm9uaWNhbCBJRCBhbmQgY29yZSBiaWJsaW9ncmFwaGljIGZpZWxkcyBjaGVja2VkIGFnYWluc3QgYW4gYXV0aG9yaXRhdGl2ZSBzb3VyY2UuIHwKfCBgem90ZXJvLWxpbmtlZGAgfCBab3Rlcm8gaXRlbSBrZXkgcmVhZCBiYWNrIGZyb20gdGhlIGludGVuZGVkIGNvbGxlY3Rpb24uIHwKfCBgZnVsbHRleHQtcmVhZHlgIHwgQ29ycmVjdCByZWFkYWJsZSB2ZXJzaW9uLCBzb3VyY2UsIGFuZCBTSEEtMjU2IHJlY29yZGVkOyBwcmltYXJ5IGBhdHRhY2htZW50X2tleWAgb3IgYGZ1bGx0ZXh0X2Fzc2V0X2lkYCByZXNvbHZlcy4gfAp8IGBhbmFseXplZGAgfCBQYWdlLXRyYWNlYWJsZSBldmlkZW5jZSBjYXJkIGV4aXN0cyBhbmQgcGFzc2VkIGl0cyBvd24gcXVhbGl0eSBnYXRlLiB8CnwgYG1hdHJpeC1yZWFkeWAgfCBSZXF1aXJlZCBjb21wYXJpc29uIGZpZWxkcyBhcmUgcG9wdWxhdGVkIG9yIGV4cGxpY2l0bHkgdW5rbm93bi4gfAp8IGBjaXRlZGAgfCBDaXRhdGlvbiBrZXkgYXBwZWFycyBpbiB0aGUgYXBwcm92ZWQgY2xhaW0gbWFwIG9yIGRyYWZ0IGFuZCBpbiBnZW5lcmF0ZWQgYmlibGlvZ3JhcGh5IG91dHB1dC4gfAoKIyMgRmlyc3QtcGlsb3QgcmVhZGluZXNzCgpEZWZhdWx0IHRvIGZpdmUgcmVjb3Jkcy4gQSBwcm9qZWN0IG1heSBzZXQgYW5vdGhlciBiYXRjaCBzaXplIGJlZm9yZSBpbXBvcnQuIFRoZSBmaXJzdCBwaWxvdCBpcyByZWFkeSBmb3IgZXZpZGVuY2UtY2FyZCBhbmFseXNpcyB3aGVuOgoKLSBldmVyeSBwaWxvdCByZWNvcmQgaXMgYGZ1bGx0ZXh0LXJlYWR5YCBvciBsYXRlcjsKLSBjYW5vbmljYWwgaWRlbnRpZmllcnMgaGF2ZSBubyB1bnJlc29sdmVkIGNvbGxpc2lvbnM7Ci0gWm90ZXJvIGl0ZW0ga2V5cyBhbmQgZWl0aGVyIHByaW1hcnkgYXR0YWNobWVudCBrZXlzIG9yIGFwcHJvdmVkIGV4dGVybmFsIGFzc2V0IElEcyB3ZXJlIHJlYWQgYmFjay9yZXNvbHZlZDsKLSB0aGUgZnJvemVuIGltcG9ydCBiYXRjaCByZWNvbmNpbGVzIHBsYW5uZWQgYW5kIGFjdHVhbCByZWNvcmRzOwotIGVhY2ggUERGL2Z1bGwgdGV4dCBoYXMgbGF3ZnVsIHByb3ZlbmFuY2UsIGNvcnJlY3QtdmVyc2lvbiBjb25maXJtYXRpb24sIGFuZCBTSEEtMjU2OwotIHRoZSByZWdpc3RyeSB2YWxpZGF0b3IgcGFzc2VzIHdpdGggdGhlIHJlcXVpcmVkIHN0YXR1cy9jb3VudCBnYXRlLgotIHRoZSBhbmFseXNpcy1yZWFkeSBjcm9zcy1jaGVjayBwcm92ZXMgZXZlcnkgcmVhZHkgcmVnaXN0cnkgcm93IHJlc29sdmVzIHRvIGV4YWN0bHkgb25lIG1hdGNoaW5nIHByaW1hcnkgZnVsbC10ZXh0IGFjcXVpc2l0aW9uIHJvdyB3aXRoIHRoZSBzYW1lIFNIQS0yNTYgYW5kIGF0dGFjaG1lbnQvYXNzZXQgaWRlbnRpdHkuCgpEbyBub3QgY2FsbCB0aGlzIGBjb3JwdXMgY29tcGxldGVgLCBgYW5hbHl6ZWRgLCBvciBgbWF0cml4LXJlYWR5YC4KCiMjIFJvbGUgYW5kIHRhZyBhdXRob3JpdHkKClRoZSByZWdpc3RyeSBgcm9sZWAgZmllbGQgaXMgdGhlIHByb2plY3QtcHJvY2Vzc2luZyByb2xlIGF1dGhvcml0eS4gV2hlbiBab3Rlcm8gbmVlZHMgdGhlIHNhbWUgY2xhc3NpZmljYXRpb24sIGRlcml2ZSBleGFjdGx5IG9uZSBgcm9sZTo8cm9sZT5gIHRhZyBkdXJpbmcgYSBnb3Zlcm5lZCBzeW5jLiBEbyBub3QgYWxzbyBzdG9yZSBgcm9sZToqYCBpbnNpZGUgcmVnaXN0cnkgYHByb2plY3RfdGFnc2A7IGEgY29uZmxpY3QgbXVzdCBzdG9wIHRoZSBzeW5jLgoKVGhlIHByaW1hcnkgZnVsbCB0ZXh0IGlzIGlkZW50aWZpZWQgYnkgYGF0dGFjaG1lbnRfa2V5YCBvciBgZnVsbHRleHRfYXNzZXRfaWRgLiBBZGRpdGlvbmFsIHZlcnNpb25zLCBzdXBwbGVtZW50YXJ5IGZpbGVzLCBkYXRhc2V0cywgYW5kIGFwcGVuZGljZXMgdXNlIHNlcGFyYXRlIHJvd3MgaW4gYGZ1bGx0ZXh0LWFjcXVpc2l0aW9uLWxlZGdlci5jc3ZgIHdpdGggYG1hdGVyaWFsX3JvbGVgIGFuZCB0aGVpciBvd24gaGFzaGVzLiBEbyBub3QgY29uY2F0ZW5hdGUgbXVsdGlwbGUgWm90ZXJvIGtleXMgaW50byBvbmUgcmVnaXN0cnkgY2VsbC4KCiMjIENvbnRyb2xsZWQgdGFncwoKVXNlIG5hbWVzcGFjZWQgdGFnczoKCi0gYHByb2plY3Q6PHN0YWJsZS1wcm9qZWN0LWlkPmAKLSBgdG9waWM6PG5vcm1hbGl6ZWQtdG9waWM+YAotIGBtZXRob2Q6PHJlY29nbml6ZWQtbWV0aG9kPmAKLSBgcm9sZTo8bWV0aG9kLXNvdXJjZXx2YWxpZGF0aW9uLXNvdXJjZXxkYXRhLXNvdXJjZXxyZXZpZXd8cHJpb3ItYXJ0fGJhY2tncm91bmQ+YAotIGBzdGF0dXM6PGZ1bGx0ZXh0LW5lZWRlZHxtZXRhZGF0YS1yZXZpZXd8cmVhZHl8YW5hbHl6ZWR8Y2l0ZWQ+YAotIGBldmlkZW5jZTo8YWJzdHJhY3Qtb25seXxmdWxsdGV4dHxwYWdlLXZlcmlmaWVkPmAKLSBgcmlzazo8bG93fG1lZGl1bXxoaWdoPmAKCkNvbGxlY3Rpb25zIGV4cHJlc3MgcHJvamVjdCBvciBjb3JwdXMgbWVtYmVyc2hpcC4gVGFncyBleHByZXNzIGNyb3NzLWN1dHRpbmcgcHJvcGVydGllcy4gVGhlIHJlZ2lzdHJ5IHN0b3JlcyBgcm9sZWAgc2VwYXJhdGVseSBhbmQgZGVyaXZlcyB0aGUgWm90ZXJvIHJvbGUgdGFnIGR1cmluZyBzeW5jLiBEbyBub3QgY3JlYXRlIGNhc2UgdmFyaWFudHMsIHRyYW5zbGF0ZWQgZHVwbGljYXRlcywgZGVjb3JhdGl2ZSBzdGFycywgb3IgZnJlZS1mb3JtIHdvcmtmbG93IHN0YXR1cyB3aGVuIGEgY29udHJvbGxlZCB0YWcgZXhpc3RzLgoKIyMgUmVnaXN0cnkgb3duZXJzaGlwCgpUaGUgcmVnaXN0cnkgY29udGFpbnMgbWFwcGluZyBhbmQgd29ya2Zsb3cgc3RhdGUsIG5vdCBhIGR1cGxpY2F0ZWQgYmlibGlvZ3JhcGh5LiBEbyBub3QgYWRkIGF1dGhvciBsaXN0cywgYWJzdHJhY3RzLCBqb3VybmFsIHRpdGxlcywgb3IgZnVsbCBub3RlcyB1bmxlc3MgYSBwcm9qZWN0IGhhcyBhIGRvY3VtZW50ZWQgbm9uLVpvdGVybyBhdXRob3JpdHkgbW9kZWwuCg==
+# Corpus Contract
+
+## Stable identities
+
+| Field | Meaning | Rule |
+| --- | --- | --- |
+| `record_id` | Stable project corpus identity | Create once; never derive future identity from a mutable filename or title. |
+| `source_type` | Material class | One of `paper`, `patent`, `standard`, `report`, `dataset`, `other`. |
+| `canonical_id` | External normalized identity | Prefer lowercase DOI without URL prefix; patent family ID for patents; approved stable ID otherwise. |
+| `zotero_item_key` | Zotero database identity | Eight-character key; not a citation key. |
+| `bibtex_key` | Text citation identity | Zotero/Better BibTeX citation key; do not hand-maintain in `.bib`. |
+| `attachment_key` | Primary Zotero full-text attachment identity | Keep separate from the parent item key; supplementary/version attachments use the acquisition ledger. |
+| `fulltext_asset_id` | Approved external immutable full-text identity | Use when the primary full text intentionally remains outside Zotero. |
+| `card_path` | Local evidence-card path | Relative to project root when practical. |
+
+Recommended `record_id` forms are `PAPER-0001`, `PATENT-0001`, `STD-0001`, or an established project convention. Preserve an existing stable Paper ID system.
+
+## Status model
+
+Use only these forward states:
+
+```text
+candidate
+screened-in
+metadata-verified
+zotero-linked
+fulltext-ready
+analyzed
+matrix-ready
+cited
+```
+
+Use `screened-out`, `blocked`, or `superseded` as terminal/exception states with `status_note` populated.
+
+Minimum evidence for transitions:
+
+| Target state | Required evidence |
+| --- | --- |
+| `screened-in` | Recorded inclusion decision against frozen criteria. |
+| `metadata-verified` | Canonical ID and core bibliographic fields checked against an authoritative source. |
+| `zotero-linked` | Zotero item key read back from the intended collection. |
+| `fulltext-ready` | Correct readable version, source, and SHA-256 recorded; primary `attachment_key` or `fulltext_asset_id` resolves. |
+| `analyzed` | Page-traceable evidence card exists and passed its own quality gate. |
+| `matrix-ready` | Required comparison fields are populated or explicitly unknown. |
+| `cited` | Citation key appears in the approved claim map or draft and in generated bibliography output. |
+
+## First-pilot readiness
+
+Default to five records. A project may set another batch size before import. The first pilot is ready for evidence-card analysis when:
+
+- every pilot record is `fulltext-ready` or later;
+- canonical identifiers have no unresolved collisions;
+- Zotero item keys and either primary attachment keys or approved external asset IDs were read back/resolved;
+- the frozen import batch reconciles planned and actual records;
+- each PDF/full text has lawful provenance, correct-version confirmation, and SHA-256;
+- the registry validator passes with the required status/count gate.
+- the analysis-ready cross-check proves every ready registry row resolves to exactly one matching primary full-text acquisition row with the same SHA-256 and attachment/asset identity.
+
+Do not call this `corpus complete`, `analyzed`, or `matrix-ready`.
+
+## Role and tag authority
+
+The registry `role` field is the project-processing role authority. When Zotero needs the same classification, derive exactly one `role:<role>` tag during a governed sync. Do not also store `role:*` inside registry `project_tags`; a conflict must stop the sync.
+
+The primary full text is identified by `attachment_key` or `fulltext_asset_id`. Additional versions, supplementary files, datasets, and appendices use separate rows in `fulltext-acquisition-ledger.csv` with `material_role` and their own hashes. Do not concatenate multiple Zotero keys into one registry cell.
+
+## Controlled tags
+
+Use namespaced tags:
+
+- `project:<stable-project-id>`
+- `topic:<normalized-topic>`
+- `method:<recognized-method>`
+- `role:<method-source|validation-source|data-source|review|prior-art|background>`
+- `status:<fulltext-needed|metadata-review|ready|analyzed|cited>`
+- `evidence:<abstract-only|fulltext|page-verified>`
+- `risk:<low|medium|high>`
+
+Collections express project or corpus membership. Tags express cross-cutting properties. The registry stores `role` separately and derives the Zotero role tag during sync. Do not create case variants, translated duplicates, decorative stars, or free-form workflow status when a controlled tag exists.
+
+## Registry ownership
+
+The registry contains mapping and workflow state, not a duplicated bibliography. Do not add author lists, abstracts, journal titles, or full notes unless a project has a documented non-Zotero authority model.

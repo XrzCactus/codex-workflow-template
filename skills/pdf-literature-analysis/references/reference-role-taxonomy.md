@@ -1,1 +1,33 @@
-IyBSZWZlcmVuY2UgUm9sZSBUYXhvbm9teQoKQ2xhc3NpZnkgYSBjaXRlZCByZWZlcmVuY2UgYnkgaG93IHRoZSBjdXJyZW50IHBhcGVyIHVzZXMgaXQsIG5vdCBieSB0aXRsZSBhbG9uZS4KCiMjIE1vZGVzCgotIGBzdGFuZGFyZGA6IGNsYXNzaWZ5IG1ldGhvZCBmb3VuZGF0aW9ucywgdmFsaWRhdGlvbi9kYXRhIHNvdXJjZXMsIGNvbXBhcmlzb24gbWV0aG9kcywgZnJlcXVlbnRseSBjaXRlZCBpdGVtcywgYW5kIHJlZmVyZW5jZXMgZGlyZWN0bHkgcmVsZXZhbnQgdG8gdGhlIHJldmlldyBxdWVzdGlvbi4KLSBgZXhoYXVzdGl2ZWA6IGF0dGVtcHQgdG8gY2xhc3NpZnkgZXZlcnkgcmVmZXJlbmNlLiBVc2UgZm9yIGZvdW5kYXRpb25hbCBwYXBlcnMgb3Igd2hlbiBleHBsaWNpdGx5IHJlcXVlc3RlZC4KClJlY29yZCB0aGUgc2VsZWN0ZWQgbW9kZSBpbiB0aGUgY2FyZC4gSW4gZWl0aGVyIG1vZGUsIG1hcmsgdW5jZXJ0YWluIHJvd3MgYOW+heWIpOWummAuCgojIyBBbGxvd2VkIFByaW1hcnkgUm9sZXMKCi0gYOeglOeptuiDjOaZr2AKLSBg546w54q2L+e7vOi/sGAKLSBg55u05o6l5pa55rOV5Z+656GAYAotIGDmlrnms5XmianlsZUv5L+u5q2jYAotIGDlr7nmr5Tmlrnms5Uv5pu/5Luj5pa55rOVYAotIGDop4LngrnmiJbnu5PorrrmlK/mkpFgCi0gYOaVsOaNruaUr+aSkWAKLSBg5a6e6aqML2JlbmNobWFya+adpea6kGAKLSBg5qih5Z6LL+i9r+S7ti/lt6XlhbfmnaXmupBgCi0gYOagh+WHhi/ov5DooYzop4TojINgCi0gYOW+heWIpOWummAKCiMjIENsYXNzaWZpY2F0aW9uIFJ1bGVzCgotIFVzZSBvbmUgcHJpbWFyeSByb2xlIGFuZCByZWNvcmQgc2Vjb25kYXJ5IHJvbGVzIGluIG5vdGVzLgotIENpdGUgdGhlIGxvY2F0aW9uIG9yIGNvbnRleHQgaW4gd2hpY2ggdGhlIHJlZmVyZW5jZSBpcyB1c2VkIHdoZW4gcG9zc2libGUuCi0gRG8gbm90IGltcGx5IHRoYXQgYSBjaXRlZCByZXN1bHQgd2FzIGluZGVwZW5kZW50bHkgdmVyaWZpZWQgYnkgdGhlIGN1cnJlbnQgcGFwZXIuCi0gTWFyayBmcmVxdWVudGx5IGNpdGVkLCBkaXJlY3QtbWV0aG9kLCBkYXRhLCBhbmQgYmVuY2htYXJrIHNvdXJjZXMgYXMgaGlnaC1wcmlvcml0eSBmb2xsb3ctdXAgcmVhZGluZy4KLSBBZGQgWm90ZXJvIG9yIGxvY2FsLWxpYnJhcnkgbWFwcGluZyBvbmx5IHdoZW4gZGlzY292ZXJhYmxlLgotIERvIG5vdCByZWN1cnNpdmVseSBhbmFseXplIGV2ZXJ5IGNpdGVkIHBhcGVyIGR1cmluZyB0aGlzIHRhc2suCg==
+# Reference Role Taxonomy
+
+Classify a cited reference by how the current paper uses it, not by title alone.
+
+## Modes
+
+- `standard`: classify method foundations, validation/data sources, comparison methods, frequently cited items, and references directly relevant to the review question.
+- `exhaustive`: attempt to classify every reference. Use for foundational papers or when explicitly requested.
+
+Record the selected mode in the card. In either mode, mark uncertain rows `待判定`.
+
+## Allowed Primary Roles
+
+- `研究背景`
+- `现状/综述`
+- `直接方法基础`
+- `方法扩展/修正`
+- `对比方法/替代方法`
+- `观点或结论支撑`
+- `数据支撑`
+- `实验/benchmark来源`
+- `模型/软件/工具来源`
+- `标准/运行规范`
+- `待判定`
+
+## Classification Rules
+
+- Use one primary role and record secondary roles in notes.
+- Cite the location or context in which the reference is used when possible.
+- Do not imply that a cited result was independently verified by the current paper.
+- Mark frequently cited, direct-method, data, and benchmark sources as high-priority follow-up reading.
+- Add Zotero or local-library mapping only when discoverable.
+- Do not recursively analyze every cited paper during this task.

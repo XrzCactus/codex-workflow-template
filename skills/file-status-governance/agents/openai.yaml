@@ -1,1 +1,7 @@
-aW50ZXJmYWNlOgogIGRpc3BsYXlfbmFtZTogIkZpbGUgU3RhdHVzIEdvdmVybmFuY2UiCiAgc2hvcnRfZGVzY3JpcHRpb246ICJHb3Zlcm4gZG9jdW1lbnQgdmVyc2lvbnMgYW5kIHByb2plY3QgbWF0ZXJpYWwgaW5kZXhlcyIKICBkZWZhdWx0X3Byb21wdDogIlVzZSAkZmlsZS1zdGF0dXMtZ292ZXJuYW5jZSB0byBvcmdhbml6ZSB0aGlzIHByb2plY3QgZG9jdW1lbnQgc2V0IGFuZCByZXBhaXIgaXRzIGluZGV4IHNhZmVseS4iCgpwb2xpY3k6CiAgYWxsb3dfaW1wbGljaXRfaW52b2NhdGlvbjogdHJ1ZQo=
+interface:
+  display_name: "File Status Governance"
+  short_description: "Govern document versions and project material indexes"
+  default_prompt: "Use $file-status-governance to organize this project document set and repair its index safely."
+
+policy:
+  allow_implicit_invocation: true

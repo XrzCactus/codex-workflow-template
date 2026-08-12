@@ -1,1 +1,56 @@
-IyDnu7TmiqTmjIfljZcKCui/meWll+W3peS9nOa1geaYr+WPr+i/reS7o+eahO+8jOS7peS4i+inpuWPkeadoeS7tuWHuueOsOaXtuW6lOabtOaWsOaooeadv+aIluinhOWImeOAggoKIyMg5pu05pawIGBBR0VOVFMubWRgCgotIOWQjOS4gOexu+aMh+S7pOWcqOS4jeWQjOS8muivneS4remHjeWkjeS4pOasoeS7peS4igotIENvZGV4IOWcqOWQjOexu+S7u+WKoeS4reWPjeWkjeeKr+WQjOS4gOenjemUmeivrwotIOmhueebruWFpeWPo+mhuuW6j+W3sue7j+WbuuWumu+8jOS9huW9k+WJjSBgQUdFTlRTLm1kYCDmnKrkvZPnjrAKLSDnlKjmiLfmmI7noa7ooajnpLrigJzov5nmnaHlgZrms5Xku6XlkI7opoHpu5jorqTov5nmoLflgZrigJ3vvIzkuJTlt7Lnu4/og73mir3osaHmiJDplb/mnJ/op4TliJkKCiMjIOabtOaWsCBgLmNvZGV4L1dPUktTUEFDRV9SVUxFUy5tZGAKCi0g6aG555uu5paw5aKe5LqG56iz5a6a55qE5pWw5o2u5rqQ44CB55uu5b2V6L6555WM5oiW6aqM6K+B6KeE5YiZCi0g5aSa5Liq5a2Q5Lu75Yqh6YO95L6d6LWW5ZCM5LiA57G75rWB56iL57qm5p2fCi0g5p+Q5Liq5a2Q55uu5b2V5bey57uP5b2i5oiQ6ZW/5pyf5pyJ5pWI55qE5LiT6aG56KeE5YiZCgojIyDmm7TmlrDmqKHmnb/ku5MKCi0g5paw6aG555uu5o6l5YWl5pe25Y+I5YGa5LqG5LiA5qyh5ZCM5qC355qE55uu5b2V6LCD5pW0Ci0g546w5pyJ5qih5p2/5peg5rOV5riF5qWa6KGo6L6+5YWs5byA6L6555WM5LiO56eB5pyJ6L6555WMCi0g56S65L6L6aG555uu5bey57uP5LiN6IO95YeG56Gu5Y+N5pig5o6o6I2Q57uT5p6ECi0g5b2T5YmN5Lu75Yqh5pq06Zyy5Ye65LiA5aWX5YC85b6X6ZW/5pyf5aSN55So55qE5rKJ5reA5qih5p2/44CB5Lqk5o6l5qih5p2/5oiWIHdvcmtmbG93IOe7k+aehAoKIyMg5pu05paw5paH5Lu25LiO6LWE5paZ57Si5byVCgotIOaWsOW7uuOAgeaUueWQjeOAgeabv+S7o+OAgeS9nOW6n+aIluW9kuaho+WFs+mUruS6uuW3peaWh+aho+aXtu+8jOabtOaWsOmhueebruaWh+S7tuS4jui1hOaWmeaAu+e0ouW8lQotIOavj+S4quaWh+aho+aXj+S/neaMgeWUr+S4gCBgKE1BSU4pYO+8m+aXp+eJiOacrOWPiuaXtui9rOS4uiBgKFNVUClgIOaIliBgKEFSQylgCi0gYChTVVApYCDnmbvorrDlkI7nu6fmlofku7bvvIxgKFZPSUQpYCDnmbvorrDkvZzlup/ljp/lm6Dlkozmm7/ku6Pmlofku7YKLSDljp/lp4vor4Hmja7jgIHlm7rlrprlhaXlj6PlkoznqLPlrpogUGFwZXIgSUQg5paH54yu5Y2h5LiN5Zug54q25oCB566h55CG6ICM6aKR57mB6YeN5ZG95ZCNCi0g5om56YeP6YeN5ZG95ZCN5ZCO5qOA5p+l5pen6Lev5b6E5q6L55WZ5ZKMIE1hcmtkb3duIOmTvuaOpQotIOivpue7huinhOWImeingSBbZmlsZS1zdGF0dXMtYW5kLW1hdGVyaWFsLWluZGV4LWdvdmVybmFuY2UubWRdKGZpbGUtc3RhdHVzLWFuZC1tYXRlcmlhbC1pbmRleC1nb3Zlcm5hbmNlLm1kKQoKIyMg6KeE5YiZ5Y2H57qn6K+05piO56i/CgotIOW9k+eUqOaIt+aPkOWHuuKAnOi/meadoeinhOWImSAvIHdvcmtmbG93IOW6lOivpeayiea3gOKAneaXtu+8jOm7mOiupOWFiOS6p+WHuuivtOaYjueov++8jOiAjOS4jeaYr+ebtOaOpeaUueaMgeS5hemFjee9rgotIOivtOaYjueov+S8mOWFiOS9v+eUqCBbcnVsZS1wcm9tb3Rpb24tdGVtcGxhdGUubWRdKHJ1bGUtcHJvbW90aW9uLXRlbXBsYXRlLm1kKQotIOWPquacieWcqOeUqOaIt+aYjuehruimgeaxguaXtu+8jOWGjee7p+e7reS/ruaUueWFqOWxgOiuvue9ruOAgXdvcmtmbG93IOW6k+OAgXNraWxsIOaIliBzdWJhZ2VudAoKIyMg5pu05paw55+l6K+G5bGCCgotIOafkOS4que7k+iuuui3qOS4pOS4quS7peS4iuS7u+WKoemHjeWkjeS9v+eUqAotIOafkOS4quacr+ivreOAgeaOpeWPo+OAgeezu+e7n+ivtOaYjuW8gOWni+iiq+mikee5geW8leeUqAotIOW9k+WJjeW3peS9nOiusOW/huS4reeahOWGheWuueW3sue7j+eos+Wumu+8jOS4jeWGjeWPquaYr+S4tOaXtueKtuaAgQoKIyMg5pqC57yT5aSE55CG55qE5LqL6aG5CgotIOS4jeeos+WumueahOS4quS6uuWwj+S5oOaDr+WFiOS4jeimgeWGmei/m+aooeadvwotIOi/mOmcgOimgemikee5geS6uuW3pee6oOWBj+eahOa1geeoi++8jOaaguS4jeiHquWKqOWMlgotIOmrmOmikemHjeWkjea1geeoi+WPr+WFiOiusOW9leWAmemAiSBza2lsbO+8jOS9hummlueJiOS4jeS6pOS7mCBza2lsbCDmiJDlk4EKCiMjIOabtOaWsOesrOS4ieaWueWAmemAiea4heWNlQoKLSDlvZPkvaDnu5nlpJbpg6ggc2tpbGwgLyBzdWJhZ2VudCDku5PlupPliqDkuoYgYHN0YXJgIOaIliBgd2F0Y2hgIOWQju+8jOWPr+aMieWbuuWumuiKguWlj+aJi+W3peajgOafpeabtOaWsAotIOWmguaenOS9oOi/nue7reS4pOasoeinieW+l+KAnOi/memHjOW6lOivpeacieeOsOaIkOiDveWKm+WPr+S7peWkjeeUqOKAne+8jOW6lOabtOaWsOWFqOWxgOWAmemAiea4heWNlQotIOaWsOadoeebruWFiOi/m+WFpeWAmemAiea4heWNle+8jOWGjeWGs+WumuaYr+WQpuivleijheWIsOmhueebrue6p+aIluWFqOWxgAo=
+# 维护指南
+
+这套工作流是可迭代的，以下触发条件出现时应更新模板或规则。
+
+## 更新 `AGENTS.md`
+
+- 同一类指令在不同会话中重复两次以上
+- Codex 在同类任务中反复犯同一种错误
+- 项目入口顺序已经固定，但当前 `AGENTS.md` 未体现
+- 用户明确表示“这条做法以后要默认这样做”，且已经能抽象成长期规则
+
+## 更新 `.codex/WORKSPACE_RULES.md`
+
+- 项目新增了稳定的数据源、目录边界或验证规则
+- 多个子任务都依赖同一类流程约束
+- 某个子目录已经形成长期有效的专项规则
+
+## 更新模板仓
+
+- 新项目接入时又做了一次同样的目录调整
+- 现有模板无法清楚表达公开边界与私有边界
+- 示例项目已经不能准确反映推荐结构
+- 当前任务暴露出一套值得长期复用的沉淀模板、交接模板或 workflow 结构
+
+## 更新文件与资料索引
+
+- 新建、改名、替代、作废或归档关键人工文档时，更新项目文件与资料总索引
+- 每个文档族保持唯一 `(MAIN)`；旧版本及时转为 `(SUP)` 或 `(ARC)`
+- `(SUP)` 登记后继文件，`(VOID)` 登记作废原因和替代文件
+- 原始证据、固定入口和稳定 Paper ID 文献卡不因状态管理而频繁重命名
+- 批量重命名后检查旧路径残留和 Markdown 链接
+- 详细规则见 [file-status-and-material-index-governance.md](file-status-and-material-index-governance.md)
+
+## 规则升级说明稿
+
+- 当用户提出“这条规则 / workflow 应该沉淀”时，默认先产出说明稿，而不是直接改持久配置
+- 说明稿优先使用 [rule-promotion-template.md](rule-promotion-template.md)
+- 只有在用户明确要求时，再继续修改全局设置、workflow 库、skill 或 subagent
+
+## 更新知识层
+
+- 某个结论跨两个以上任务重复使用
+- 某个术语、接口、系统说明开始被频繁引用
+- 当前工作记忆中的内容已经稳定，不再只是临时状态
+
+## 暂缓处理的事项
+
+- 不稳定的个人小习惯先不要写进模板
+- 还需要频繁人工纠偏的流程，暂不自动化
+- 高频重复流程可先记录候选 skill，但首版不交付 skill 成品
+
+## 更新第三方候选清单
+
+- 当你给外部 skill / subagent 仓库加了 `star` 或 `watch` 后，可按固定节奏手工检查更新
+- 如果你连续两次觉得“这里应该有现成能力可以复用”，应更新全局候选清单
+- 新条目先进入候选清单，再决定是否试装到项目级或全局

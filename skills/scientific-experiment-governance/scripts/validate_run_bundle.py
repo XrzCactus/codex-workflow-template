@@ -1,1 +1,442 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJWYWxpZGF0ZSBhIHNjaWVudGlmaWMgcnVuIGJ1bmRsZSB3aXRob3V0IG1vZGlmeWluZyBpdC4iIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgY3N2CmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCByZQppbXBvcnQgc3lzCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGUsIGRhdGV0aW1lCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIHVybGxpYi5wYXJzZSBpbXBvcnQgdXJscGFyc2UKClNIQTI1NiA9IHJlLmNvbXBpbGUociJeWzAtOWEtZkEtRl17NjR9JCIpClJVTl9LSU5EUyA9IHsiZXhwbG9yYXRvcnkiLCAiZm9ybWFsIiwgInJlbGVhc2UifQpMSUZFQ1lDTEUgPSB7InBsYW5uZWQiLCAicnVubmluZyIsICJjb21wbGV0ZWQiLCAidmVyaWZpZWQiLCAicmVsZWFzZWQiLCAiZmFpbGVkIiwgInN1cGVyc2VkZWQifQpWRVJJRklDQVRJT04gPSB7InBhc3NlZCIsICJmYWlsZWQiLCAicGFydGlhbCIsICJub3QtcnVuIn0KQ0hFQ0tfU1RBVFVTRVMgPSBWRVJJRklDQVRJT04gfCB7Im5vdC1hcHBsaWNhYmxlIn0KUkVRVUlSRUQgPSB7CiAgICAic2NoZW1hX3ZlcnNpb24iLCAicnVuX2lkIiwgInJ1bl9raW5kIiwgImxpZmVjeWNsZV9zdGF0dXMiLCAiY3JlYXRlZF9hdCIsCiAgICAicHJvamVjdF9pZCIsICJjb2RlIiwgIm1vZGVsIiwgImV4ZWN1dGlvbiIsICJlbnZpcm9ubWVudCIsICJyYW5kb21uZXNzIiwKICAgICJjb25maWciLCAiaW5wdXRzIiwgIm91dHB1dHMiLCAiZmlndXJlcyIsICJ2ZXJpZmljYXRpb24iLCAiYmFzZWxpbmUiLAogICAgImNsYWltc19zdXBwb3J0ZWQiLCAibGltaXRhdGlvbnMiLAp9CkxJTkVBR0VfSEVBREVSID0gWwogICAgImZpZ3VyZV9pZCIsICJydW5faWQiLCAiZmlndXJlX3BhdGgiLCAiZmlndXJlX3NoYTI1NiIsICJzb3VyY2Vfb3V0cHV0X2lkcyIsCiAgICAiZ2VuZXJhdGlvbl9zY3JpcHQiLCAiZ2VuZXJhdGlvbl9zY3JpcHRfc2hhMjU2IiwgInBhcmFtZXRlcnNfanNvbiIsCiAgICAiY2xhaW1faWRzIiwgImNhcHRpb24iLCAic3RhdHVzIiwgImxhc3RfdmVyaWZpZWQiLApdCgoKZGVmIGRpZ2VzdChwYXRoOiBQYXRoKSAtPiBzdHI6CiAgICBzaGEgPSBoYXNobGliLnNoYTI1NigpCiAgICB3aXRoIHBhdGgub3BlbigicmIiKSBhcyBoYW5kbGU6CiAgICAgICAgZm9yIGNodW5rIGluIGl0ZXIobGFtYmRhOiBoYW5kbGUucmVhZCgxMDI0ICogMTAyNCksIGIiIik6CiAgICAgICAgICAgIHNoYS51cGRhdGUoY2h1bmspCiAgICByZXR1cm4gc2hhLmhleGRpZ2VzdCgpCgoKZGVmIGlzX3VyaSh2YWx1ZTogc3RyKSAtPiBib29sOgogICAgcmV0dXJuIHVybHBhcnNlKHZhbHVlKS5zY2hlbWUgaW4geyJodHRwIiwgImh0dHBzIiwgInMzIiwgImRvaSIsICJ6b3Rlcm8ifQoKCmRlZiBsb2NhbF9maWxlKHJvb3Q6IFBhdGgsIHJlbDogc3RyLCBsYWJlbDogc3RyLCBlcnJvcnM6IGxpc3Rbc3RyXSkgLT4gUGF0aCB8IE5vbmU6CiAgICBpZiBub3QgcmVsOgogICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7bGFiZWx9OiBwYXRoIGlzIHJlcXVpcmVkIikKICAgICAgICByZXR1cm4gTm9uZQogICAgcGF0aCA9IChyb290IC8gcmVsKS5yZXNvbHZlKCkKICAgIHRyeToKICAgICAgICBwYXRoLnJlbGF0aXZlX3RvKHJvb3QucmVzb2x2ZSgpKQogICAgZXhjZXB0IFZhbHVlRXJyb3I6CiAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IHBhdGggZXNjYXBlcyBydW4gZGlyZWN0b3J5OiB7cmVsfSIpCiAgICAgICAgcmV0dXJuIE5vbmUKICAgIGlmIG5vdCBwYXRoLmlzX2ZpbGUoKToKICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogZmlsZSBub3QgZm91bmQ6IHtyZWx9IikKICAgICAgICByZXR1cm4gTm9uZQogICAgcmV0dXJuIHBhdGgKCgpkZWYgY2hlY2tfYXJ0aWZhY3QoCiAgICByb290OiBQYXRoLAogICAgYXJ0aWZhY3Q6IG9iamVjdCwKICAgIGxhYmVsOiBzdHIsCiAgICBlcnJvcnM6IGxpc3Rbc3RyXSwKICAgICosCiAgICBhbGxvd191cmk6IGJvb2wgPSBGYWxzZSwKKSAtPiB0dXBsZVtzdHIgfCBOb25lLCBzdHIgfCBOb25lXToKICAgIGlmIG5vdCBpc2luc3RhbmNlKGFydGlmYWN0LCBkaWN0KToKICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogbXVzdCBiZSBhbiBvYmplY3QiKQogICAgICAgIHJldHVybiBOb25lLCBOb25lCiAgICBmb3Iga2V5IGluICgiaWQiLCAicm9sZSIsICJzaGEyNTYiKToKICAgICAgICBpZiBub3QgYXJ0aWZhY3QuZ2V0KGtleSk6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7bGFiZWx9OiBtaXNzaW5nIHtrZXl9IikKICAgIGFydGlmYWN0X2lkID0gc3RyKGFydGlmYWN0LmdldCgiaWQiLCAiIikpIG9yIE5vbmUKICAgIGV4cGVjdGVkID0gc3RyKGFydGlmYWN0LmdldCgic2hhMjU2IiwgIiIpKQogICAgaWYgbm90IFNIQTI1Ni5mdWxsbWF0Y2goZXhwZWN0ZWQpOgogICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7bGFiZWx9OiBpbnZhbGlkIHNoYTI1NiIpCiAgICBoYXNfcGF0aCA9IGJvb2woYXJ0aWZhY3QuZ2V0KCJwYXRoIikpCiAgICBoYXNfdXJpID0gYm9vbChhcnRpZmFjdC5nZXQoInVyaSIpKQogICAgaWYgaGFzX3BhdGggPT0gaGFzX3VyaToKICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogc3BlY2lmeSBleGFjdGx5IG9uZSBvZiBwYXRoIG9yIHVyaSIpCiAgICAgICAgcmV0dXJuIGFydGlmYWN0X2lkLCBOb25lCiAgICBpZiBoYXNfdXJpOgogICAgICAgIHVyaSA9IHN0cihhcnRpZmFjdC5nZXQoInVyaSIpKQogICAgICAgIGlmIG5vdCBhbGxvd191cmkgb3Igbm90IGlzX3VyaSh1cmkpOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogdW5zdXBwb3J0ZWQgb3IgZm9yYmlkZGVuIHVyaToge3VyaX0iKQogICAgICAgIHJldHVybiBhcnRpZmFjdF9pZCwgdXJpCiAgICByZWwgPSBzdHIoYXJ0aWZhY3QuZ2V0KCJwYXRoIikpCiAgICBwYXRoID0gbG9jYWxfZmlsZShyb290LCByZWwsIGxhYmVsLCBlcnJvcnMpCiAgICBpZiBwYXRoIGlzIG5vdCBOb25lIGFuZCBTSEEyNTYuZnVsbG1hdGNoKGV4cGVjdGVkKSBhbmQgZGlnZXN0KHBhdGgpLmxvd2VyKCkgIT0gZXhwZWN0ZWQubG93ZXIoKToKICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogc2hhMjU2IG1pc21hdGNoOiB7cmVsfSIpCiAgICByZXR1cm4gYXJ0aWZhY3RfaWQsIHJlbAoKCmRlZiBwYXJzZV9kYXRldGltZSh2YWx1ZTogb2JqZWN0LCBsYWJlbDogc3RyLCBlcnJvcnM6IGxpc3Rbc3RyXSkgLT4gZGF0ZXRpbWUgfCBOb25lOgogICAgaWYgbm90IGlzaW5zdGFuY2UodmFsdWUsIHN0cik6CiAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IGRhdGUtdGltZSBzdHJpbmcgcmVxdWlyZWQiKQogICAgICAgIHJldHVybiBOb25lCiAgICB0cnk6CiAgICAgICAgcmV0dXJuIGRhdGV0aW1lLmZyb21pc29mb3JtYXQodmFsdWUucmVwbGFjZSgiWiIsICIrMDA6MDAiKSkKICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7bGFiZWx9OiBpbnZhbGlkIGRhdGUtdGltZSIpCiAgICAgICAgcmV0dXJuIE5vbmUKCgpkZWYgdmFsaWRhdGVfdmFsaWRhdGlvbl9yZXBvcnQoCiAgICByb290OiBQYXRoLAogICAgcmVwb3J0OiBQYXRoLAogICAgcnVuX2lkOiBvYmplY3QsCiAgICBtYW5pZmVzdF9zdGF0dXM6IG9iamVjdCwKICAgIG1hbmlmZXN0X2FjY2VwdGFuY2U6IG9iamVjdCwKICAgIHN0cnVjdHVyYWxfb25seTogYm9vbCwKICAgIGVycm9yczogbGlzdFtzdHJdLAopIC0+IE5vbmU6CiAgICB0cnk6CiAgICAgICAgcGF5bG9hZCA9IGpzb24ubG9hZHMocmVwb3J0LnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgIGV4Y2VwdCAoT1NFcnJvciwganNvbi5KU09ORGVjb2RlRXJyb3IpIGFzIGV4YzoKICAgICAgICBlcnJvcnMuYXBwZW5kKGYiaW52YWxpZCB2YWxpZGF0aW9uIHJlcG9ydDoge2V4Y30iKQogICAgICAgIHJldHVybgogICAgcmVxdWlyZWQgPSB7CiAgICAgICAgInNjaGVtYV92ZXJzaW9uIiwgInJ1bl9pZCIsICJvdmVyYWxsX3N0YXR1cyIsICJjaGVja3MiLAogICAgICAgICJjYWxpYnJhdGlvbl9kYXRhc2V0X2lkcyIsICJ2YWxpZGF0aW9uX2RhdGFzZXRfaWRzIiwKICAgICAgICAiZGF0YXNldF9vdmVybGFwX2p1c3RpZmljYXRpb24iLCAibGltaXRhdGlvbnMiLCAiYWNjZXB0YW5jZSIsCiAgICB9CiAgICBtaXNzaW5nID0gc29ydGVkKHJlcXVpcmVkIC0gcGF5bG9hZC5rZXlzKCkpIGlmIGlzaW5zdGFuY2UocGF5bG9hZCwgZGljdCkgZWxzZSBzb3J0ZWQocmVxdWlyZWQpCiAgICBpZiBtaXNzaW5nOgogICAgICAgIGVycm9ycy5hcHBlbmQoZiJ2YWxpZGF0aW9uIHJlcG9ydCBtaXNzaW5nIGZpZWxkczogeycsICcuam9pbihtaXNzaW5nKX0iKQogICAgICAgIHJldHVybgogICAgaWYgcGF5bG9hZC5nZXQoInNjaGVtYV92ZXJzaW9uIikgIT0gIjEuMCI6CiAgICAgICAgZXJyb3JzLmFwcGVuZCgidmFsaWRhdGlvbiByZXBvcnQgc2NoZW1hX3ZlcnNpb24gbXVzdCBiZSAxLjAiKQogICAgaWYgcGF5bG9hZC5nZXQoInJ1bl9pZCIpICE9IHJ1bl9pZDoKICAgICAgICBlcnJvcnMuYXBwZW5kKCJ2YWxpZGF0aW9uIHJlcG9ydCBydW5faWQgZG9lcyBub3QgbWF0Y2ggbWFuaWZlc3QiKQogICAgb3ZlcmFsbCA9IHBheWxvYWQuZ2V0KCJvdmVyYWxsX3N0YXR1cyIpCiAgICBpZiBvdmVyYWxsIG5vdCBpbiBWRVJJRklDQVRJT046CiAgICAgICAgZXJyb3JzLmFwcGVuZCgiaW52YWxpZCB2YWxpZGF0aW9uIHJlcG9ydCBvdmVyYWxsX3N0YXR1cyIpCiAgICBpZiBvdmVyYWxsICE9IG1hbmlmZXN0X3N0YXR1czoKICAgICAgICBlcnJvcnMuYXBwZW5kKCJ2YWxpZGF0aW9uIHJlcG9ydCBvdmVyYWxsX3N0YXR1cyBkb2VzIG5vdCBtYXRjaCBtYW5pZmVzdCIpCgogICAgY2hlY2tzID0gcGF5bG9hZC5nZXQoImNoZWNrcyIpCiAgICBpZiBub3QgaXNpbnN0YW5jZShjaGVja3MsIGxpc3QpIG9yIG5vdCBjaGVja3M6CiAgICAgICAgZXJyb3JzLmFwcGVuZCgidmFsaWRhdGlvbiByZXBvcnQgY2hlY2tzIG11c3QgYmUgYSBub24tZW1wdHkgYXJyYXkiKQogICAgICAgIGNoZWNrcyA9IFtdCiAgICBzZWVuOiBzZXRbc3RyXSA9IHNldCgpCiAgICBub25wYXNzaW5nOiBsaXN0W3N0cl0gPSBbXQogICAgaGFzX3dhaXZlciA9IEZhbHNlCiAgICBmb3IgaW5kZXgsIGNoZWNrIGluIGVudW1lcmF0ZShjaGVja3MpOgogICAgICAgIGxhYmVsID0gZiJ2YWxpZGF0aW9uIGNoZWNrW3tpbmRleH1dIgogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKGNoZWNrLCBkaWN0KToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IG11c3QgYmUgYW4gb2JqZWN0IikKICAgICAgICAgICAgY29udGludWUKICAgICAgICBmb3Iga2V5IGluICgiaWQiLCAicmVxdWlyZW1lbnRfaWRzIiwgImNhdGVnb3J5IiwgInN0YXR1cyIsICJldmlkZW5jZSIsICJtZXNzYWdlIiwgIm5vdF9ydW5fcmVhc29uIik6CiAgICAgICAgICAgIGlmIGtleSBub3QgaW4gY2hlY2s6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogbWlzc2luZyB7a2V5fSIpCiAgICAgICAgY2hlY2tfaWQgPSBzdHIoY2hlY2suZ2V0KCJpZCIsICIiKSkKICAgICAgICBpZiBub3QgY2hlY2tfaWQ6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7bGFiZWx9OiBpZCByZXF1aXJlZCIpCiAgICAgICAgZWxpZiBjaGVja19pZCBpbiBzZWVuOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogZHVwbGljYXRlIGlkIHtjaGVja19pZH0iKQogICAgICAgIHNlZW4uYWRkKGNoZWNrX2lkKQogICAgICAgIHN0YXR1cyA9IGNoZWNrLmdldCgic3RhdHVzIikKICAgICAgICBpZiBzdGF0dXMgbm90IGluIENIRUNLX1NUQVRVU0VTOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogaW52YWxpZCBzdGF0dXMiKQogICAgICAgIGlmIHN0YXR1cyBpbiB7ImZhaWxlZCIsICJwYXJ0aWFsIiwgIm5vdC1ydW4ifToKICAgICAgICAgICAgbm9ucGFzc2luZy5hcHBlbmQoY2hlY2tfaWQgb3IgbGFiZWwpCiAgICAgICAgaWYgc3RhdHVzID09ICJub3QtYXBwbGljYWJsZSI6CiAgICAgICAgICAgIGhhc193YWl2ZXIgPSBUcnVlCiAgICAgICAgcmVhc29uID0gY2hlY2suZ2V0KCJub3RfcnVuX3JlYXNvbiIpCiAgICAgICAgaWYgc3RhdHVzIGluIHsibm90LXJ1biIsICJub3QtYXBwbGljYWJsZSJ9IGFuZCBub3QgcmVhc29uOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfToge3N0YXR1c30gcmVxdWlyZXMgbm90X3J1bl9yZWFzb24iKQogICAgICAgIHJlcXVpcmVtZW50X2lkcyA9IGNoZWNrLmdldCgicmVxdWlyZW1lbnRfaWRzIikKICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShyZXF1aXJlbWVudF9pZHMsIGxpc3QpIG9yIG5vdCByZXF1aXJlbWVudF9pZHM6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7bGFiZWx9OiByZXF1aXJlbWVudF9pZHMgbXVzdCBiZSBub24tZW1wdHkiKQogICAgICAgIGV2aWRlbmNlID0gY2hlY2suZ2V0KCJldmlkZW5jZSIpCiAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UoZXZpZGVuY2UsIGxpc3QpOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogZXZpZGVuY2UgbXVzdCBiZSBhbiBhcnJheSIpCiAgICAgICAgICAgIGV2aWRlbmNlID0gW10KICAgICAgICBpZiBzdGF0dXMgPT0gInBhc3NlZCIgYW5kIG5vdCBldmlkZW5jZToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IHBhc3NlZCBjaGVjayByZXF1aXJlcyBldmlkZW5jZSIpCiAgICAgICAgZm9yIGV2aWRlbmNlX3BhdGggaW4gZXZpZGVuY2U6CiAgICAgICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKGV2aWRlbmNlX3BhdGgsIHN0cik6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogZXZpZGVuY2UgZW50cmllcyBtdXN0IGJlIHN0cmluZ3MiKQogICAgICAgICAgICBlbGlmIG5vdCBpc191cmkoZXZpZGVuY2VfcGF0aCk6CiAgICAgICAgICAgICAgICBsb2NhbF9maWxlKHJvb3QsIGV2aWRlbmNlX3BhdGgsIGYie2xhYmVsfSBldmlkZW5jZSIsIGVycm9ycykKCiAgICBhY2NlcHRhbmNlID0gcGF5bG9hZC5nZXQoImFjY2VwdGFuY2UiKQogICAgaWYgYWNjZXB0YW5jZSAhPSBtYW5pZmVzdF9hY2NlcHRhbmNlOgogICAgICAgIGVycm9ycy5hcHBlbmQoInZhbGlkYXRpb24gcmVwb3J0IGFjY2VwdGFuY2UgZG9lcyBub3QgbWF0Y2ggbWFuaWZlc3QiKQogICAgaWYgaGFzX3dhaXZlcjoKICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShhY2NlcHRhbmNlLCBkaWN0KToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgibm90LWFwcGxpY2FibGUgY2hlY2tzIHJlcXVpcmUgYSBwcmUtYXBwcm92ZWQgYWNjZXB0YW5jZSByZWNvcmQiKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGZvciBmaWVsZCBpbiAoInJldmlld2VyIiwgImF1dGhvcml0eSIsICJyYXRpb25hbGUiLCAiZXZpZGVuY2VfcGF0aCIsICJhY2NlcHRlZF9hdCIpOgogICAgICAgICAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UoYWNjZXB0YW5jZS5nZXQoZmllbGQpLCBzdHIpIG9yIG5vdCBhY2NlcHRhbmNlW2ZpZWxkXS5zdHJpcCgpOgogICAgICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJhY2NlcHRhbmNlLntmaWVsZH0gaXMgcmVxdWlyZWQiKQogICAgICAgICAgICBldmlkZW5jZV9wYXRoID0gYWNjZXB0YW5jZS5nZXQoImV2aWRlbmNlX3BhdGgiKQogICAgICAgICAgICBpZiBpc2luc3RhbmNlKGV2aWRlbmNlX3BhdGgsIHN0cikgYW5kIGV2aWRlbmNlX3BhdGguc3RyaXAoKToKICAgICAgICAgICAgICAgIGxvY2FsX2ZpbGUocm9vdCwgZXZpZGVuY2VfcGF0aCwgImFjY2VwdGFuY2UgZXZpZGVuY2UiLCBlcnJvcnMpCiAgICAgICAgICAgIHBhcnNlX2RhdGV0aW1lKGFjY2VwdGFuY2UuZ2V0KCJhY2NlcHRlZF9hdCIpLCAiYWNjZXB0YW5jZS5hY2NlcHRlZF9hdCIsIGVycm9ycykKICAgIGVsaWYgYWNjZXB0YW5jZSBpcyBub3QgTm9uZToKICAgICAgICBlcnJvcnMuYXBwZW5kKCJhY2NlcHRhbmNlIG11c3QgYmUgbnVsbCB3aGVuIG5vIGNoZWNrIGlzIG5vdC1hcHBsaWNhYmxlIikKCiAgICBjYWxpYnJhdGlvbiA9IHNldChwYXlsb2FkLmdldCgiY2FsaWJyYXRpb25fZGF0YXNldF9pZHMiKSBvciBbXSkKICAgIHZhbGlkYXRpb24gPSBzZXQocGF5bG9hZC5nZXQoInZhbGlkYXRpb25fZGF0YXNldF9pZHMiKSBvciBbXSkKICAgIGlmIGNhbGlicmF0aW9uICYgdmFsaWRhdGlvbiBhbmQgbm90IHBheWxvYWQuZ2V0KCJkYXRhc2V0X292ZXJsYXBfanVzdGlmaWNhdGlvbiIpOgogICAgICAgIGVycm9ycy5hcHBlbmQoImNhbGlicmF0aW9uL3ZhbGlkYXRpb24gZGF0YXNldCBvdmVybGFwIHJlcXVpcmVzIGp1c3RpZmljYXRpb24iKQogICAgaWYgbm90IHN0cnVjdHVyYWxfb25seToKICAgICAgICBpZiBvdmVyYWxsICE9ICJwYXNzZWQiOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKCJmb3JtYWwgdmVyaWZpY2F0aW9uIGdhdGUgcmVxdWlyZXMgcGFzc2VkIHZhbGlkYXRpb24gcmVwb3J0IikKICAgICAgICBpZiBub25wYXNzaW5nOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYiZm9ybWFsIHZlcmlmaWNhdGlvbiBnYXRlIGhhcyBub24tcGFzc2luZyBjaGVja3M6IHsnLCAnLmpvaW4obm9ucGFzc2luZyl9IikKCgpkZWYgdmFsaWRhdGVfbGluZWFnZSgKICAgIHJvb3Q6IFBhdGgsCiAgICBtYW5pZmVzdDogZGljdCwKICAgIG91dHB1dF9pZHM6IHNldFtzdHJdLAogICAgZmlndXJlX2FydGlmYWN0czogZGljdFtzdHIsIGRpY3RdLAogICAgZXJyb3JzOiBsaXN0W3N0cl0sCikgLT4gTm9uZToKICAgIGxpbmVhZ2UgPSByb290IC8gImZpZ3VyZV9saW5lYWdlLmNzdiIKICAgIGlmIGZpZ3VyZV9hcnRpZmFjdHMgYW5kIG5vdCBsaW5lYWdlLmlzX2ZpbGUoKToKICAgICAgICBlcnJvcnMuYXBwZW5kKCJtYW5pZmVzdCBmaWd1cmVzIHJlcXVpcmUgZmlndXJlX2xpbmVhZ2UuY3N2IikKICAgICAgICByZXR1cm4KICAgIGlmIG5vdCBsaW5lYWdlLmlzX2ZpbGUoKToKICAgICAgICByZXR1cm4KICAgIHNlZW46IHNldFtzdHJdID0gc2V0KCkKICAgIGxpbmVhZ2VfcGF0aHM6IHNldFtzdHJdID0gc2V0KCkKICAgIHdpdGggbGluZWFnZS5vcGVuKCJyIiwgZW5jb2Rpbmc9InV0Zi04LXNpZyIsIG5ld2xpbmU9IiIpIGFzIGhhbmRsZToKICAgICAgICByZWFkZXIgPSBjc3YuRGljdFJlYWRlcihoYW5kbGUpCiAgICAgICAgaWYgcmVhZGVyLmZpZWxkbmFtZXMgIT0gTElORUFHRV9IRUFERVI6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJmaWd1cmVfbGluZWFnZSBoZWFkZXIgbXVzdCBiZSBleGFjdGx5OiB7JywnLmpvaW4oTElORUFHRV9IRUFERVIpfSIpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIGZvciBsaW5lLCByb3cgaW4gZW51bWVyYXRlKHJlYWRlciwgc3RhcnQ9Mik6CiAgICAgICAgICAgIGxhYmVsID0gZiJmaWd1cmVfbGluZWFnZSBsaW5lIHtsaW5lfSIKICAgICAgICAgICAgZmlndXJlX2lkID0gcm93WyJmaWd1cmVfaWQiXS5zdHJpcCgpCiAgICAgICAgICAgIGlmIG5vdCBmaWd1cmVfaWQgb3IgZmlndXJlX2lkIGluIHNlZW46CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogbWlzc2luZyBvciBkdXBsaWNhdGUgZmlndXJlX2lkIikKICAgICAgICAgICAgc2Vlbi5hZGQoZmlndXJlX2lkKQogICAgICAgICAgICBpZiByb3dbInJ1bl9pZCJdLnN0cmlwKCkgIT0gbWFuaWZlc3QuZ2V0KCJydW5faWQiKToKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7bGFiZWx9OiBydW5faWQgbWlzbWF0Y2giKQogICAgICAgICAgICBmaWd1cmVfcGF0aCA9IHJvd1siZmlndXJlX3BhdGgiXS5zdHJpcCgpCiAgICAgICAgICAgIGxpbmVhZ2VfcGF0aHMuYWRkKGZpZ3VyZV9wYXRoKQogICAgICAgICAgICBmaWd1cmVfZmlsZSA9IGxvY2FsX2ZpbGUocm9vdCwgZmlndXJlX3BhdGgsIGYie2xhYmVsfSBmaWd1cmUiLCBlcnJvcnMpCiAgICAgICAgICAgIGZpZ3VyZV9zaGEgPSByb3dbImZpZ3VyZV9zaGEyNTYiXS5zdHJpcCgpCiAgICAgICAgICAgIGlmIGZpZ3VyZV9maWxlIGlzIG5vdCBOb25lIGFuZCAobm90IFNIQTI1Ni5mdWxsbWF0Y2goZmlndXJlX3NoYSkgb3IgZGlnZXN0KGZpZ3VyZV9maWxlKS5sb3dlcigpICE9IGZpZ3VyZV9zaGEubG93ZXIoKSk6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogZmlndXJlIGhhc2ggaW52YWxpZCBvciBtaXNtYXRjaGVkIikKICAgICAgICAgICAgbWFuaWZlc3RfYXJ0aWZhY3QgPSBmaWd1cmVfYXJ0aWZhY3RzLmdldChmaWd1cmVfaWQpCiAgICAgICAgICAgIGlmIG1hbmlmZXN0X2FydGlmYWN0IGlzIE5vbmU6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogZmlndXJlX2lkIG5vdCBkZWNsYXJlZCBpbiBtYW5pZmVzdCBmaWd1cmVzIikKICAgICAgICAgICAgZWxpZiBtYW5pZmVzdF9hcnRpZmFjdC5nZXQoInBhdGgiKSAhPSBmaWd1cmVfcGF0aCBvciBzdHIobWFuaWZlc3RfYXJ0aWZhY3QuZ2V0KCJzaGEyNTYiLCAiIikpLmxvd2VyKCkgIT0gZmlndXJlX3NoYS5sb3dlcigpOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IGZpZ3VyZSBwYXRoL2hhc2ggZG9lcyBub3QgbWF0Y2ggbWFuaWZlc3QiKQoKICAgICAgICAgICAgc291cmNlX2lkcyA9IHt2YWx1ZS5zdHJpcCgpIGZvciB2YWx1ZSBpbiByb3dbInNvdXJjZV9vdXRwdXRfaWRzIl0uc3BsaXQoInwiKSBpZiB2YWx1ZS5zdHJpcCgpfQogICAgICAgICAgICBpZiBub3Qgc291cmNlX2lkczoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7bGFiZWx9OiBzb3VyY2Vfb3V0cHV0X2lkcyByZXF1aXJlZCIpCiAgICAgICAgICAgIHVua25vd25fb3V0cHV0cyA9IHNvcnRlZChzb3VyY2VfaWRzIC0gb3V0cHV0X2lkcykKICAgICAgICAgICAgaWYgdW5rbm93bl9vdXRwdXRzOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IHVua25vd24gc291cmNlIG91dHB1dHM6IHsnLCAnLmpvaW4odW5rbm93bl9vdXRwdXRzKX0iKQogICAgICAgICAgICBzY3JpcHQgPSBsb2NhbF9maWxlKHJvb3QsIHJvd1siZ2VuZXJhdGlvbl9zY3JpcHQiXS5zdHJpcCgpLCBmIntsYWJlbH0gZ2VuZXJhdGlvbiBzY3JpcHQiLCBlcnJvcnMpCiAgICAgICAgICAgIHNjcmlwdF9zaGEgPSByb3dbImdlbmVyYXRpb25fc2NyaXB0X3NoYTI1NiJdLnN0cmlwKCkKICAgICAgICAgICAgaWYgc2NyaXB0IGlzIG5vdCBOb25lIGFuZCAobm90IFNIQTI1Ni5mdWxsbWF0Y2goc2NyaXB0X3NoYSkgb3IgZGlnZXN0KHNjcmlwdCkubG93ZXIoKSAhPSBzY3JpcHRfc2hhLmxvd2VyKCkpOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IGdlbmVyYXRpb24gc2NyaXB0IGhhc2ggaW52YWxpZCBvciBtaXNtYXRjaGVkIikKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgcGFyYW1zID0ganNvbi5sb2Fkcyhyb3dbInBhcmFtZXRlcnNfanNvbiJdKQogICAgICAgICAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UocGFyYW1zLCBkaWN0KToKICAgICAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogcGFyYW1ldGVyc19qc29uIG11c3QgYmUgYW4gb2JqZWN0IikKICAgICAgICAgICAgZXhjZXB0IGpzb24uSlNPTkRlY29kZUVycm9yOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IHBhcmFtZXRlcnNfanNvbiBpbnZhbGlkIikKICAgICAgICAgICAgY2xhaW1faWRzID0ge3ZhbHVlLnN0cmlwKCkgZm9yIHZhbHVlIGluIHJvd1siY2xhaW1faWRzIl0uc3BsaXQoInwiKSBpZiB2YWx1ZS5zdHJpcCgpfQogICAgICAgICAgICB1bmtub3duX2NsYWltcyA9IHNvcnRlZChjbGFpbV9pZHMgLSBzZXQobWFuaWZlc3QuZ2V0KCJjbGFpbXNfc3VwcG9ydGVkIikgb3IgW10pKQogICAgICAgICAgICBpZiB1bmtub3duX2NsYWltczoKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJ7bGFiZWx9OiB1bmtub3duIGNsYWltIElEczogeycsICcuam9pbih1bmtub3duX2NsYWltcyl9IikKICAgICAgICAgICAgaWYgbm90IHJvd1siY2FwdGlvbiJdLnN0cmlwKCk6CiAgICAgICAgICAgICAgICBlcnJvcnMuYXBwZW5kKGYie2xhYmVsfTogY2FwdGlvbiByZXF1aXJlZCIpCiAgICAgICAgICAgIGlmIHJvd1sic3RhdHVzIl0uc3RyaXAoKSBub3QgaW4geyJkcmFmdCIsICJ2ZXJpZmllZCIsICJyZWxlYXNlZCJ9OgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IGludmFsaWQgc3RhdHVzIikKICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgZGF0ZS5mcm9taXNvZm9ybWF0KHJvd1sibGFzdF92ZXJpZmllZCJdLnN0cmlwKCkpCiAgICAgICAgICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntsYWJlbH06IGxhc3RfdmVyaWZpZWQgbXVzdCBiZSBZWVlZLU1NLUREIikKICAgIG1hbmlmZXN0X3BhdGhzID0ge3N0cihpdGVtLmdldCgicGF0aCIsICIiKSkgZm9yIGl0ZW0gaW4gZmlndXJlX2FydGlmYWN0cy52YWx1ZXMoKX0KICAgIGlmIGxpbmVhZ2VfcGF0aHMgIT0gbWFuaWZlc3RfcGF0aHM6CiAgICAgICAgZXJyb3JzLmFwcGVuZCgiZmlndXJlX2xpbmVhZ2Ugcm93cyBkbyBub3QgZXhhY3RseSBjb3ZlciBtYW5pZmVzdCBmaWd1cmVzIikKCgpkZWYgdmFsaWRhdGUocm9vdDogUGF0aCwgc3RydWN0dXJhbF9vbmx5OiBib29sID0gRmFsc2UpIC0+IGxpc3Rbc3RyXToKICAgIGVycm9yczogbGlzdFtzdHJdID0gW10KICAgIG1hbmlmZXN0X3BhdGggPSByb290IC8gInJ1bl9tYW5pZmVzdC5qc29uIgogICAgaWYgbm90IG1hbmlmZXN0X3BhdGguaXNfZmlsZSgpOgogICAgICAgIHJldHVybiBbInJ1bl9tYW5pZmVzdC5qc29uIG5vdCBmb3VuZCJdCiAgICB0cnk6CiAgICAgICAgbWFuaWZlc3QgPSBqc29uLmxvYWRzKG1hbmlmZXN0X3BhdGgucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQogICAgZXhjZXB0IChPU0Vycm9yLCBqc29uLkpTT05EZWNvZGVFcnJvcikgYXMgZXhjOgogICAgICAgIHJldHVybiBbZiJpbnZhbGlkIHJ1bl9tYW5pZmVzdC5qc29uOiB7ZXhjfSJdCiAgICBpZiBub3QgaXNpbnN0YW5jZShtYW5pZmVzdCwgZGljdCk6CiAgICAgICAgcmV0dXJuIFsicnVuX21hbmlmZXN0Lmpzb24gbXVzdCBjb250YWluIGFuIG9iamVjdCJdCiAgICBtaXNzaW5nID0gc29ydGVkKFJFUVVJUkVEIC0gbWFuaWZlc3Qua2V5cygpKQogICAgaWYgbWlzc2luZzoKICAgICAgICBlcnJvcnMuYXBwZW5kKGYibWFuaWZlc3QgbWlzc2luZyBmaWVsZHM6IHsnLCAnLmpvaW4obWlzc2luZyl9IikKICAgIGlmIG1hbmlmZXN0LmdldCgic2NoZW1hX3ZlcnNpb24iKSAhPSAiMS4wIjoKICAgICAgICBlcnJvcnMuYXBwZW5kKCJzY2hlbWFfdmVyc2lvbiBtdXN0IGJlIDEuMCIpCiAgICBpZiBtYW5pZmVzdC5nZXQoInJ1bl9raW5kIikgbm90IGluIFJVTl9LSU5EUzoKICAgICAgICBlcnJvcnMuYXBwZW5kKCJpbnZhbGlkIHJ1bl9raW5kIikKICAgIGlmIG1hbmlmZXN0LmdldCgibGlmZWN5Y2xlX3N0YXR1cyIpIG5vdCBpbiBMSUZFQ1lDTEU6CiAgICAgICAgZXJyb3JzLmFwcGVuZCgiaW52YWxpZCBsaWZlY3ljbGVfc3RhdHVzIikKICAgIGlmIG5vdCBzdHJ1Y3R1cmFsX29ubHk6CiAgICAgICAgaWYgbWFuaWZlc3QuZ2V0KCJydW5fa2luZCIpIG5vdCBpbiB7ImZvcm1hbCIsICJyZWxlYXNlIn06CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoImZvcm1hbCB2ZXJpZmljYXRpb24gZ2F0ZSByZXF1aXJlcyBmb3JtYWwgb3IgcmVsZWFzZSBydW5fa2luZCIpCiAgICAgICAgaWYgbWFuaWZlc3QuZ2V0KCJsaWZlY3ljbGVfc3RhdHVzIikgbm90IGluIHsidmVyaWZpZWQiLCAicmVsZWFzZWQifToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgiZm9ybWFsIHZlcmlmaWNhdGlvbiBnYXRlIHJlcXVpcmVzIHZlcmlmaWVkIG9yIHJlbGVhc2VkIGxpZmVjeWNsZV9zdGF0dXMiKQogICAgcGFyc2VfZGF0ZXRpbWUobWFuaWZlc3QuZ2V0KCJjcmVhdGVkX2F0IiksICJjcmVhdGVkX2F0IiwgZXJyb3JzKQogICAgcnVuX2lkID0gbWFuaWZlc3QuZ2V0KCJydW5faWQiKQoKICAgIGNvZGUgPSBtYW5pZmVzdC5nZXQoImNvZGUiLCB7fSkKICAgIGlmIG5vdCBpc2luc3RhbmNlKGNvZGUsIGRpY3QpOgogICAgICAgIGVycm9ycy5hcHBlbmQoImNvZGUgbXVzdCBiZSBhbiBvYmplY3QiKQogICAgZWxzZToKICAgICAgICBpZiBub3QgY29kZS5nZXQoInJldmlzaW9uIik6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoImNvZGUucmV2aXNpb24gaXMgcmVxdWlyZWQiKQogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKGNvZGUuZ2V0KCJkaXJ0eSIpLCBib29sKToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgiY29kZS5kaXJ0eSBtdXN0IGJlIGJvb2xlYW4iKQogICAgICAgIGlmIG5vdCBTSEEyNTYuZnVsbG1hdGNoKHN0cihjb2RlLmdldCgic291cmNlX3NoYTI1NiIsICIiKSkpOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKCJjb2RlLnNvdXJjZV9zaGEyNTYgbXVzdCBiZSBTSEEtMjU2IikKICAgICAgICBzbmFwc2hvdCA9IGNvZGUuZ2V0KCJzbmFwc2hvdCIpCiAgICAgICAgaWYgY29kZS5nZXQoImRpcnR5IikgYW5kIHNuYXBzaG90IGlzIE5vbmU6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoImRpcnR5IGNvZGUgcmVxdWlyZXMgYSBzb3VyY2Ugc25hcHNob3QvcGF0Y2ggYXJ0aWZhY3QiKQogICAgICAgIGlmIHNuYXBzaG90IGlzIG5vdCBOb25lOgogICAgICAgICAgICBjaGVja19hcnRpZmFjdChyb290LCBzbmFwc2hvdCwgImNvZGUuc25hcHNob3QiLCBlcnJvcnMpCgogICAgZXhlY3V0aW9uID0gbWFuaWZlc3QuZ2V0KCJleGVjdXRpb24iLCB7fSkKICAgIGlmIG5vdCBpc2luc3RhbmNlKGV4ZWN1dGlvbiwgZGljdCk6CiAgICAgICAgZXJyb3JzLmFwcGVuZCgiZXhlY3V0aW9uIG11c3QgYmUgYW4gb2JqZWN0IikKICAgIGVsc2U6CiAgICAgICAgY29tbWFuZCA9IGV4ZWN1dGlvbi5nZXQoImNvbW1hbmQiKQogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKGNvbW1hbmQsIGxpc3QpIG9yIG5vdCBjb21tYW5kIG9yIG5vdCBhbGwoaXNpbnN0YW5jZShwYXJ0LCBzdHIpIGFuZCBwYXJ0IGZvciBwYXJ0IGluIGNvbW1hbmQpOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKCJleGVjdXRpb24uY29tbWFuZCBtdXN0IGJlIGEgbm9uLWVtcHR5IHN0cmluZyBhcnJheSIpCiAgICAgICAgZm9yIGZpZWxkIGluICgid29ya2luZ19kaXJlY3Rvcnlfcm9sZSIsKToKICAgICAgICAgICAgaWYgbm90IGV4ZWN1dGlvbi5nZXQoZmllbGQpOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmImV4ZWN1dGlvbi57ZmllbGR9IGlzIHJlcXVpcmVkIikKICAgICAgICBzdGFydGVkID0gcGFyc2VfZGF0ZXRpbWUoZXhlY3V0aW9uLmdldCgic3RhcnRlZF9hdCIpLCAiZXhlY3V0aW9uLnN0YXJ0ZWRfYXQiLCBlcnJvcnMpCiAgICAgICAgZmluaXNoZWQgPSBwYXJzZV9kYXRldGltZShleGVjdXRpb24uZ2V0KCJmaW5pc2hlZF9hdCIpLCAiZXhlY3V0aW9uLmZpbmlzaGVkX2F0IiwgZXJyb3JzKQogICAgICAgIGlmIHN0YXJ0ZWQgYW5kIGZpbmlzaGVkIGFuZCBmaW5pc2hlZCA8IHN0YXJ0ZWQ6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoImV4ZWN1dGlvbi5maW5pc2hlZF9hdCBjYW5ub3QgcHJlY2VkZSBzdGFydGVkX2F0IikKICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShleGVjdXRpb24uZ2V0KCJlbGFwc2VkX3NlY29uZHMiKSwgKGludCwgZmxvYXQpKSBvciBleGVjdXRpb24uZ2V0KCJlbGFwc2VkX3NlY29uZHMiLCAtMSkgPCAwOgogICAgICAgICAgICBlcnJvcnMuYXBwZW5kKCJleGVjdXRpb24uZWxhcHNlZF9zZWNvbmRzIG11c3QgYmUgbm9uLW5lZ2F0aXZlIikKICAgICAgICBpZiBub3QgaXNpbnN0YW5jZShleGVjdXRpb24uZ2V0KCJleGl0X2NvZGUiKSwgaW50KToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgiZXhlY3V0aW9uLmV4aXRfY29kZSBtdXN0IGJlIGludGVnZXIiKQogICAgICAgIGVsaWYgbm90IHN0cnVjdHVyYWxfb25seSBhbmQgZXhlY3V0aW9uLmdldCgiZXhpdF9jb2RlIikgIT0gMDoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgiZm9ybWFsIHZlcmlmaWNhdGlvbiBnYXRlIHJlcXVpcmVzIGV4aXRfY29kZSAwIikKICAgICAgICBjaGVja19hcnRpZmFjdChyb290LCBleGVjdXRpb24uZ2V0KCJzdGRvdXRfbG9nIiksICJleGVjdXRpb24uc3Rkb3V0X2xvZyIsIGVycm9ycykKICAgICAgICBjaGVja19hcnRpZmFjdChyb290LCBleGVjdXRpb24uZ2V0KCJzdGRlcnJfbG9nIiksICJleGVjdXRpb24uc3RkZXJyX2xvZyIsIGVycm9ycykKCiAgICBlbnZpcm9ubWVudCA9IG1hbmlmZXN0LmdldCgiZW52aXJvbm1lbnQiLCB7fSkKICAgIGlmIG5vdCBpc2luc3RhbmNlKGVudmlyb25tZW50LCBkaWN0KToKICAgICAgICBlcnJvcnMuYXBwZW5kKCJlbnZpcm9ubWVudCBtdXN0IGJlIGFuIG9iamVjdCIpCiAgICBlbHNlOgogICAgICAgIGZvciBmaWVsZCBpbiAoInBsYXRmb3JtIiwgInJ1bnRpbWUiLCAiZGVwZW5kZW5jeV9sb2NrIik6CiAgICAgICAgICAgIGlmIG5vdCBlbnZpcm9ubWVudC5nZXQoZmllbGQpOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmImVudmlyb25tZW50LntmaWVsZH0gaXMgcmVxdWlyZWQiKQogICAgICAgIGxvY2sgPSBsb2NhbF9maWxlKHJvb3QsIHN0cihlbnZpcm9ubWVudC5nZXQoImRlcGVuZGVuY3lfbG9jayIsICIiKSksICJlbnZpcm9ubWVudCBkZXBlbmRlbmN5IGxvY2siLCBlcnJvcnMpCiAgICAgICAgbG9ja19zaGEgPSBzdHIoZW52aXJvbm1lbnQuZ2V0KCJkZXBlbmRlbmN5X2xvY2tfc2hhMjU2IiwgIiIpKQogICAgICAgIGlmIGxvY2sgaXMgbm90IE5vbmUgYW5kIChub3QgU0hBMjU2LmZ1bGxtYXRjaChsb2NrX3NoYSkgb3IgZGlnZXN0KGxvY2spLmxvd2VyKCkgIT0gbG9ja19zaGEubG93ZXIoKSk6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoImVudmlyb25tZW50IGRlcGVuZGVuY3kgbG9jayBoYXNoIGludmFsaWQgb3IgbWlzbWF0Y2hlZCIpCgogICAgcmFuZG9tbmVzcyA9IG1hbmlmZXN0LmdldCgicmFuZG9tbmVzcyIsIHt9KQogICAgaWYgbm90IGlzaW5zdGFuY2UocmFuZG9tbmVzcywgZGljdCkgb3Igbm90IGlzaW5zdGFuY2UocmFuZG9tbmVzcy5nZXQoImRldGVybWluaXN0aWMiKSwgYm9vbCk6CiAgICAgICAgZXJyb3JzLmFwcGVuZCgicmFuZG9tbmVzcy5kZXRlcm1pbmlzdGljIG11c3QgYmUgYm9vbGVhbiIpCiAgICBlbGlmIG5vdCByYW5kb21uZXNzLmdldCgiZGV0ZXJtaW5pc3RpYyIpIGFuZCBub3QgcmFuZG9tbmVzcy5nZXQoInNlZWRzIik6CiAgICAgICAgZXJyb3JzLmFwcGVuZCgibm9uLWRldGVybWluaXN0aWMgcnVuIG11c3QgcmVjb3JkIHNlZWRzIikKCiAgICBjaGVja19hcnRpZmFjdChyb290LCBtYW5pZmVzdC5nZXQoImNvbmZpZyIpLCAiY29uZmlnIiwgZXJyb3JzKQogICAgYXJ0aWZhY3RfZ3JvdXBzOiBkaWN0W3N0ciwgZGljdFtzdHIsIGRpY3RdXSA9IHsiaW5wdXRzIjoge30sICJvdXRwdXRzIjoge30sICJmaWd1cmVzIjoge319CiAgICBmb3IgZ3JvdXAgaW4gYXJ0aWZhY3RfZ3JvdXBzOgogICAgICAgIGl0ZW1zID0gbWFuaWZlc3QuZ2V0KGdyb3VwKQogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKGl0ZW1zLCBsaXN0KToKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZChmIntncm91cH0gbXVzdCBiZSBhbiBhcnJheSIpCiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgZm9yIGluZGV4LCBpdGVtIGluIGVudW1lcmF0ZShpdGVtcyk6CiAgICAgICAgICAgIGFydGlmYWN0X2lkLCBfID0gY2hlY2tfYXJ0aWZhY3Qocm9vdCwgaXRlbSwgZiJ7Z3JvdXB9W3tpbmRleH1dIiwgZXJyb3JzLCBhbGxvd191cmk9KGdyb3VwID09ICJpbnB1dHMiKSkKICAgICAgICAgICAgaWYgYXJ0aWZhY3RfaWQgaW4gYXJ0aWZhY3RfZ3JvdXBzW2dyb3VwXToKICAgICAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoZiJkdXBsaWNhdGUge2dyb3VwfSBpZDoge2FydGlmYWN0X2lkfSIpCiAgICAgICAgICAgIGVsaWYgYXJ0aWZhY3RfaWQgYW5kIGlzaW5zdGFuY2UoaXRlbSwgZGljdCk6CiAgICAgICAgICAgICAgICBhcnRpZmFjdF9ncm91cHNbZ3JvdXBdW2FydGlmYWN0X2lkXSA9IGl0ZW0KCiAgICB2ZXJpZmljYXRpb24gPSBtYW5pZmVzdC5nZXQoInZlcmlmaWNhdGlvbiIsIHt9KQogICAgaWYgbm90IGlzaW5zdGFuY2UodmVyaWZpY2F0aW9uLCBkaWN0KToKICAgICAgICBlcnJvcnMuYXBwZW5kKCJ2ZXJpZmljYXRpb24gbXVzdCBiZSBhbiBvYmplY3QiKQogICAgZWxzZToKICAgICAgICBvdmVyYWxsID0gdmVyaWZpY2F0aW9uLmdldCgib3ZlcmFsbF9zdGF0dXMiKQogICAgICAgIGlmIG92ZXJhbGwgbm90IGluIFZFUklGSUNBVElPTjoKICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgiaW52YWxpZCB2ZXJpZmljYXRpb24ub3ZlcmFsbF9zdGF0dXMiKQogICAgICAgIGlmIG5vdCBzdHJ1Y3R1cmFsX29ubHkgYW5kIG92ZXJhbGwgIT0gInBhc3NlZCI6CiAgICAgICAgICAgIGVycm9ycy5hcHBlbmQoImZvcm1hbCB2ZXJpZmljYXRpb24gZ2F0ZSByZXF1aXJlcyB2ZXJpZmljYXRpb24ub3ZlcmFsbF9zdGF0dXM9cGFzc2VkIikKICAgICAgICByZXBvcnQgPSBsb2NhbF9maWxlKHJvb3QsIHN0cih2ZXJpZmljYXRpb24uZ2V0KCJyZXBvcnRfcGF0aCIsICIiKSksICJ2ZXJpZmljYXRpb24gcmVwb3J0IiwgZXJyb3JzKQogICAgICAgIHJlcG9ydF9zaGEgPSBzdHIodmVyaWZpY2F0aW9uLmdldCgicmVwb3J0X3NoYTI1NiIsICIiKSkKICAgICAgICBpZiByZXBvcnQgaXMgbm90IE5vbmU6CiAgICAgICAgICAgIGlmIG5vdCBTSEEyNTYuZnVsbG1hdGNoKHJlcG9ydF9zaGEpIG9yIGRpZ2VzdChyZXBvcnQpLmxvd2VyKCkgIT0gcmVwb3J0X3NoYS5sb3dlcigpOgogICAgICAgICAgICAgICAgZXJyb3JzLmFwcGVuZCgidmVyaWZpY2F0aW9uIHJlcG9ydCBoYXNoIGludmFsaWQgb3IgbWlzbWF0Y2hlZCIpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICB2YWxpZGF0ZV92YWxpZGF0aW9uX3JlcG9ydCgKICAgICAgICAgICAgICAgICAgICByb290LAogICAgICAgICAgICAgICAgICAgIHJlcG9ydCwKICAgICAgICAgICAgICAgICAgICBydW5faWQsCiAgICAgICAgICAgICAgICAgICAgb3ZlcmFsbCwKICAgICAgICAgICAgICAgICAgICB2ZXJpZmljYXRpb24uZ2V0KCJhY2NlcHRhbmNlIiksCiAgICAgICAgICAgICAgICAgICAgc3RydWN0dXJhbF9vbmx5LAogICAgICAgICAgICAgICAgICAgIGVycm9ycywKICAgICAgICAgICAgICAgICkKCiAgICBiYXNlbGluZSA9IG1hbmlmZXN0LmdldCgiYmFzZWxpbmUiLCB7fSkKICAgIGlmIG5vdCBpc2luc3RhbmNlKGJhc2VsaW5lLCBkaWN0KToKICAgICAgICBlcnJvcnMuYXBwZW5kKCJiYXNlbGluZSBtdXN0IGJlIGFuIG9iamVjdCIpCiAgICBlbGlmIGJhc2VsaW5lLmdldCgicnVuX2lkIikgYW5kIChub3QgYmFzZWxpbmUuZ2V0KCJleHBlY3RlZF90b2xlcmFuY2UiKSBvciBub3QgYmFzZWxpbmUuZ2V0KCJjb21wYXJpc29uX2NvbnRyYWN0IikpOgogICAgICAgIGVycm9ycy5hcHBlbmQoImJhc2VsaW5lIHJ1biByZXF1aXJlcyBleHBlY3RlZF90b2xlcmFuY2UgYW5kIGNvbXBhcmlzb25fY29udHJhY3QiKQoKICAgIHZhbGlkYXRlX2xpbmVhZ2Uocm9vdCwgbWFuaWZlc3QsIHNldChhcnRpZmFjdF9ncm91cHNbIm91dHB1dHMiXSksIGFydGlmYWN0X2dyb3Vwc1siZmlndXJlcyJdLCBlcnJvcnMpCiAgICByZXR1cm4gZXJyb3JzCgoKZGVmIG1haW4oKSAtPiBpbnQ6CiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCJydW5fZGlyZWN0b3J5IiwgdHlwZT1QYXRoKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1zdHJ1Y3R1cmFsLW9ubHkiLCBhY3Rpb249InN0b3JlX3RydWUiKQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKICAgIHJvb3QgPSBhcmdzLnJ1bl9kaXJlY3RvcnkucmVzb2x2ZSgpCiAgICBpZiBub3Qgcm9vdC5pc19kaXIoKToKICAgICAgICBwcmludChmIkVSUk9SOiBydW4gZGlyZWN0b3J5IG5vdCBmb3VuZDoge3Jvb3R9IiwgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgIHJldHVybiAyCiAgICBlcnJvcnMgPSB2YWxpZGF0ZShyb290LCBzdHJ1Y3R1cmFsX29ubHk9YXJncy5zdHJ1Y3R1cmFsX29ubHkpCiAgICBpZiBlcnJvcnM6CiAgICAgICAgZm9yIGVycm9yIGluIGVycm9yczoKICAgICAgICAgICAgcHJpbnQoZiJFUlJPUjoge2Vycm9yfSIsIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICByZXR1cm4gMQogICAgbW9kZSA9ICJzdHJ1Y3R1cmFsIiBpZiBhcmdzLnN0cnVjdHVyYWxfb25seSBlbHNlICJmb3JtYWwgdmVyaWZpY2F0aW9uIgogICAgcHJpbnQoZiJPSzogcnVuIGJ1bmRsZSBwYXNzZWQge21vZGV9IGdhdGU6IHtyb290fSIpCiAgICByZXR1cm4gMAoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICByYWlzZSBTeXN0ZW1FeGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""Validate a scientific run bundle without modifying it."""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import json
+import re
+import sys
+from datetime import date, datetime
+from pathlib import Path
+from urllib.parse import urlparse
+
+SHA256 = re.compile(r"^[0-9a-fA-F]{64}$")
+RUN_KINDS = {"exploratory", "formal", "release"}
+LIFECYCLE = {"planned", "running", "completed", "verified", "released", "failed", "superseded"}
+VERIFICATION = {"passed", "failed", "partial", "not-run"}
+CHECK_STATUSES = VERIFICATION | {"not-applicable"}
+REQUIRED = {
+    "schema_version", "run_id", "run_kind", "lifecycle_status", "created_at",
+    "project_id", "code", "model", "execution", "environment", "randomness",
+    "config", "inputs", "outputs", "figures", "verification", "baseline",
+    "claims_supported", "limitations",
+}
+LINEAGE_HEADER = [
+    "figure_id", "run_id", "figure_path", "figure_sha256", "source_output_ids",
+    "generation_script", "generation_script_sha256", "parameters_json",
+    "claim_ids", "caption", "status", "last_verified",
+]
+
+
+def digest(path: Path) -> str:
+    sha = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            sha.update(chunk)
+    return sha.hexdigest()
+
+
+def is_uri(value: str) -> bool:
+    return urlparse(value).scheme in {"http", "https", "s3", "doi", "zotero"}
+
+
+def local_file(root: Path, rel: str, label: str, errors: list[str]) -> Path | None:
+    if not rel:
+        errors.append(f"{label}: path is required")
+        return None
+    path = (root / rel).resolve()
+    try:
+        path.relative_to(root.resolve())
+    except ValueError:
+        errors.append(f"{label}: path escapes run directory: {rel}")
+        return None
+    if not path.is_file():
+        errors.append(f"{label}: file not found: {rel}")
+        return None
+    return path
+
+
+def check_artifact(
+    root: Path,
+    artifact: object,
+    label: str,
+    errors: list[str],
+    *,
+    allow_uri: bool = False,
+) -> tuple[str | None, str | None]:
+    if not isinstance(artifact, dict):
+        errors.append(f"{label}: must be an object")
+        return None, None
+    for key in ("id", "role", "sha256"):
+        if not artifact.get(key):
+            errors.append(f"{label}: missing {key}")
+    artifact_id = str(artifact.get("id", "")) or None
+    expected = str(artifact.get("sha256", ""))
+    if not SHA256.fullmatch(expected):
+        errors.append(f"{label}: invalid sha256")
+    has_path = bool(artifact.get("path"))
+    has_uri = bool(artifact.get("uri"))
+    if has_path == has_uri:
+        errors.append(f"{label}: specify exactly one of path or uri")
+        return artifact_id, None
+    if has_uri:
+        uri = str(artifact.get("uri"))
+        if not allow_uri or not is_uri(uri):
+            errors.append(f"{label}: unsupported or forbidden uri: {uri}")
+        return artifact_id, uri
+    rel = str(artifact.get("path"))
+    path = local_file(root, rel, label, errors)
+    if path is not None and SHA256.fullmatch(expected) and digest(path).lower() != expected.lower():
+        errors.append(f"{label}: sha256 mismatch: {rel}")
+    return artifact_id, rel
+
+
+def parse_datetime(value: object, label: str, errors: list[str]) -> datetime | None:
+    if not isinstance(value, str):
+        errors.append(f"{label}: date-time string required")
+        return None
+    try:
+        return datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        errors.append(f"{label}: invalid date-time")
+        return None
+
+
+def validate_validation_report(
+    root: Path,
+    report: Path,
+    run_id: object,
+    manifest_status: object,
+    manifest_acceptance: object,
+    structural_only: bool,
+    errors: list[str],
+) -> None:
+    try:
+        payload = json.loads(report.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        errors.append(f"invalid validation report: {exc}")
+        return
+    required = {
+        "schema_version", "run_id", "overall_status", "checks",
+        "calibration_dataset_ids", "validation_dataset_ids",
+        "dataset_overlap_justification", "limitations", "acceptance",
+    }
+    missing = sorted(required - payload.keys()) if isinstance(payload, dict) else sorted(required)
+    if missing:
+        errors.append(f"validation report missing fields: {', '.join(missing)}")
+        return
+    if payload.get("schema_version") != "1.0":
+        errors.append("validation report schema_version must be 1.0")
+    if payload.get("run_id") != run_id:
+        errors.append("validation report run_id does not match manifest")
+    overall = payload.get("overall_status")
+    if overall not in VERIFICATION:
+        errors.append("invalid validation report overall_status")
+    if overall != manifest_status:
+        errors.append("validation report overall_status does not match manifest")
+
+    checks = payload.get("checks")
+    if not isinstance(checks, list) or not checks:
+        errors.append("validation report checks must be a non-empty array")
+        checks = []
+    seen: set[str] = set()
+    nonpassing: list[str] = []
+    has_waiver = False
+    for index, check in enumerate(checks):
+        label = f"validation check[{index}]"
+        if not isinstance(check, dict):
+            errors.append(f"{label}: must be an object")
+            continue
+        for key in ("id", "requirement_ids", "category", "status", "evidence", "message", "not_run_reason"):
+            if key not in check:
+                errors.append(f"{label}: missing {key}")
+        check_id = str(check.get("id", ""))
+        if not check_id:
+            errors.append(f"{label}: id required")
+        elif check_id in seen:
+            errors.append(f"{label}: duplicate id {check_id}")
+        seen.add(check_id)
+        status = check.get("status")
+        if status not in CHECK_STATUSES:
+            errors.append(f"{label}: invalid status")
+        if status in {"failed", "partial", "not-run"}:
+            nonpassing.append(check_id or label)
+        if status == "not-applicable":
+            has_waiver = True
+        reason = check.get("not_run_reason")
+        if status in {"not-run", "not-applicable"} and not reason:
+            errors.append(f"{label}: {status} requires not_run_reason")
+        requirement_ids = check.get("requirement_ids")
+        if not isinstance(requirement_ids, list) or not requirement_ids:
+            errors.append(f"{label}: requirement_ids must be non-empty")
+        evidence = check.get("evidence")
+        if not isinstance(evidence, list):
+            errors.append(f"{label}: evidence must be an array")
+            evidence = []
+        if status == "passed" and not evidence:
+            errors.append(f"{label}: passed check requires evidence")
+        for evidence_path in evidence:
+            if not isinstance(evidence_path, str):
+                errors.append(f"{label}: evidence entries must be strings")
+            elif not is_uri(evidence_path):
+                local_file(root, evidence_path, f"{label} evidence", errors)
+
+    acceptance = payload.get("acceptance")
+    if acceptance != manifest_acceptance:
+        errors.append("validation report acceptance does not match manifest")
+    if has_waiver:
+        if not isinstance(acceptance, dict):
+            errors.append("not-applicable checks require a pre-approved acceptance record")
+        else:
+            for field in ("reviewer", "authority", "rationale", "evidence_path", "accepted_at"):
+                if not isinstance(acceptance.get(field), str) or not acceptance[field].strip():
+                    errors.append(f"acceptance.{field} is required")
+            evidence_path = acceptance.get("evidence_path")
+            if isinstance(evidence_path, str) and evidence_path.strip():
+                local_file(root, evidence_path, "acceptance evidence", errors)
+            parse_datetime(acceptance.get("accepted_at"), "acceptance.accepted_at", errors)
+    elif acceptance is not None:
+        errors.append("acceptance must be null when no check is not-applicable")
+
+    calibration = set(payload.get("calibration_dataset_ids") or [])
+    validation = set(payload.get("validation_dataset_ids") or [])
+    if calibration & validation and not payload.get("dataset_overlap_justification"):
+        errors.append("calibration/validation dataset overlap requires justification")
+    if not structural_only:
+        if overall != "passed":
+            errors.append("formal verification gate requires passed validation report")
+        if nonpassing:
+            errors.append(f"formal verification gate has non-passing checks: {', '.join(nonpassing)}")
+
+
+def validate_lineage(
+    root: Path,
+    manifest: dict,
+    output_ids: set[str],
+    figure_artifacts: dict[str, dict],
+    errors: list[str],
+) -> None:
+    lineage = root / "figure_lineage.csv"
+    if figure_artifacts and not lineage.is_file():
+        errors.append("manifest figures require figure_lineage.csv")
+        return
+    if not lineage.is_file():
+        return
+    seen: set[str] = set()
+    lineage_paths: set[str] = set()
+    with lineage.open("r", encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        if reader.fieldnames != LINEAGE_HEADER:
+            errors.append(f"figure_lineage header must be exactly: {','.join(LINEAGE_HEADER)}")
+            return
+        for line, row in enumerate(reader, start=2):
+            label = f"figure_lineage line {line}"
+            figure_id = row["figure_id"].strip()
+            if not figure_id or figure_id in seen:
+                errors.append(f"{label}: missing or duplicate figure_id")
+            seen.add(figure_id)
+            if row["run_id"].strip() != manifest.get("run_id"):
+                errors.append(f"{label}: run_id mismatch")
+            figure_path = row["figure_path"].strip()
+            lineage_paths.add(figure_path)
+            figure_file = local_file(root, figure_path, f"{label} figure", errors)
+            figure_sha = row["figure_sha256"].strip()
+            if figure_file is not None and (not SHA256.fullmatch(figure_sha) or digest(figure_file).lower() != figure_sha.lower()):
+                errors.append(f"{label}: figure hash invalid or mismatched")
+            manifest_artifact = figure_artifacts.get(figure_id)
+            if manifest_artifact is None:
+                errors.append(f"{label}: figure_id not declared in manifest figures")
+            elif manifest_artifact.get("path") != figure_path or str(manifest_artifact.get("sha256", "")).lower() != figure_sha.lower():
+                errors.append(f"{label}: figure path/hash does not match manifest")
+
+            source_ids = {value.strip() for value in row["source_output_ids"].split("|") if value.strip()}
+            if not source_ids:
+                errors.append(f"{label}: source_output_ids required")
+            unknown_outputs = sorted(source_ids - output_ids)
+            if unknown_outputs:
+                errors.append(f"{label}: unknown source outputs: {', '.join(unknown_outputs)}")
+            script = local_file(root, row["generation_script"].strip(), f"{label} generation script", errors)
+            script_sha = row["generation_script_sha256"].strip()
+            if script is not None and (not SHA256.fullmatch(script_sha) or digest(script).lower() != script_sha.lower()):
+                errors.append(f"{label}: generation script hash invalid or mismatched")
+            try:
+                params = json.loads(row["parameters_json"])
+                if not isinstance(params, dict):
+                    errors.append(f"{label}: parameters_json must be an object")
+            except json.JSONDecodeError:
+                errors.append(f"{label}: parameters_json invalid")
+            claim_ids = {value.strip() for value in row["claim_ids"].split("|") if value.strip()}
+            unknown_claims = sorted(claim_ids - set(manifest.get("claims_supported") or []))
+            if unknown_claims:
+                errors.append(f"{label}: unknown claim IDs: {', '.join(unknown_claims)}")
+            if not row["caption"].strip():
+                errors.append(f"{label}: caption required")
+            if row["status"].strip() not in {"draft", "verified", "released"}:
+                errors.append(f"{label}: invalid status")
+            try:
+                date.fromisoformat(row["last_verified"].strip())
+            except ValueError:
+                errors.append(f"{label}: last_verified must be YYYY-MM-DD")
+    manifest_paths = {str(item.get("path", "")) for item in figure_artifacts.values()}
+    if lineage_paths != manifest_paths:
+        errors.append("figure_lineage rows do not exactly cover manifest figures")
+
+
+def validate(root: Path, structural_only: bool = False) -> list[str]:
+    errors: list[str] = []
+    manifest_path = root / "run_manifest.json"
+    if not manifest_path.is_file():
+        return ["run_manifest.json not found"]
+    try:
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        return [f"invalid run_manifest.json: {exc}"]
+    if not isinstance(manifest, dict):
+        return ["run_manifest.json must contain an object"]
+    missing = sorted(REQUIRED - manifest.keys())
+    if missing:
+        errors.append(f"manifest missing fields: {', '.join(missing)}")
+    if manifest.get("schema_version") != "1.0":
+        errors.append("schema_version must be 1.0")
+    if manifest.get("run_kind") not in RUN_KINDS:
+        errors.append("invalid run_kind")
+    if manifest.get("lifecycle_status") not in LIFECYCLE:
+        errors.append("invalid lifecycle_status")
+    if not structural_only:
+        if manifest.get("run_kind") not in {"formal", "release"}:
+            errors.append("formal verification gate requires formal or release run_kind")
+        if manifest.get("lifecycle_status") not in {"verified", "released"}:
+            errors.append("formal verification gate requires verified or released lifecycle_status")
+    parse_datetime(manifest.get("created_at"), "created_at", errors)
+    run_id = manifest.get("run_id")
+
+    code = manifest.get("code", {})
+    if not isinstance(code, dict):
+        errors.append("code must be an object")
+    else:
+        if not code.get("revision"):
+            errors.append("code.revision is required")
+        if not isinstance(code.get("dirty"), bool):
+            errors.append("code.dirty must be boolean")
+        if not SHA256.fullmatch(str(code.get("source_sha256", ""))):
+            errors.append("code.source_sha256 must be SHA-256")
+        snapshot = code.get("snapshot")
+        if code.get("dirty") and snapshot is None:
+            errors.append("dirty code requires a source snapshot/patch artifact")
+        if snapshot is not None:
+            check_artifact(root, snapshot, "code.snapshot", errors)
+
+    execution = manifest.get("execution", {})
+    if not isinstance(execution, dict):
+        errors.append("execution must be an object")
+    else:
+        command = execution.get("command")
+        if not isinstance(command, list) or not command or not all(isinstance(part, str) and part for part in command):
+            errors.append("execution.command must be a non-empty string array")
+        for field in ("working_directory_role",):
+            if not execution.get(field):
+                errors.append(f"execution.{field} is required")
+        started = parse_datetime(execution.get("started_at"), "execution.started_at", errors)
+        finished = parse_datetime(execution.get("finished_at"), "execution.finished_at", errors)
+        if started and finished and finished < started:
+            errors.append("execution.finished_at cannot precede started_at")
+        if not isinstance(execution.get("elapsed_seconds"), (int, float)) or execution.get("elapsed_seconds", -1) < 0:
+            errors.append("execution.elapsed_seconds must be non-negative")
+        if not isinstance(execution.get("exit_code"), int):
+            errors.append("execution.exit_code must be integer")
+        elif not structural_only and execution.get("exit_code") != 0:
+            errors.append("formal verification gate requires exit_code 0")
+        check_artifact(root, execution.get("stdout_log"), "execution.stdout_log", errors)
+        check_artifact(root, execution.get("stderr_log"), "execution.stderr_log", errors)
+
+    environment = manifest.get("environment", {})
+    if not isinstance(environment, dict):
+        errors.append("environment must be an object")
+    else:
+        for field in ("platform", "runtime", "dependency_lock"):
+            if not environment.get(field):
+                errors.append(f"environment.{field} is required")
+        lock = local_file(root, str(environment.get("dependency_lock", "")), "environment dependency lock", errors)
+        lock_sha = str(environment.get("dependency_lock_sha256", ""))
+        if lock is not None and (not SHA256.fullmatch(lock_sha) or digest(lock).lower() != lock_sha.lower()):
+            errors.append("environment dependency lock hash invalid or mismatched")
+
+    randomness = manifest.get("randomness", {})
+    if not isinstance(randomness, dict) or not isinstance(randomness.get("deterministic"), bool):
+        errors.append("randomness.deterministic must be boolean")
+    elif not randomness.get("deterministic") and not randomness.get("seeds"):
+        errors.append("non-deterministic run must record seeds")
+
+    check_artifact(root, manifest.get("config"), "config", errors)
+    artifact_groups: dict[str, dict[str, dict]] = {"inputs": {}, "outputs": {}, "figures": {}}
+    for group in artifact_groups:
+        items = manifest.get(group)
+        if not isinstance(items, list):
+            errors.append(f"{group} must be an array")
+            continue
+        for index, item in enumerate(items):
+            artifact_id, _ = check_artifact(root, item, f"{group}[{index}]", errors, allow_uri=(group == "inputs"))
+            if artifact_id in artifact_groups[group]:
+                errors.append(f"duplicate {group} id: {artifact_id}")
+            elif artifact_id and isinstance(item, dict):
+                artifact_groups[group][artifact_id] = item
+
+    verification = manifest.get("verification", {})
+    if not isinstance(verification, dict):
+        errors.append("verification must be an object")
+    else:
+        overall = verification.get("overall_status")
+        if overall not in VERIFICATION:
+            errors.append("invalid verification.overall_status")
+        if not structural_only and overall != "passed":
+            errors.append("formal verification gate requires verification.overall_status=passed")
+        report = local_file(root, str(verification.get("report_path", "")), "verification report", errors)
+        report_sha = str(verification.get("report_sha256", ""))
+        if report is not None:
+            if not SHA256.fullmatch(report_sha) or digest(report).lower() != report_sha.lower():
+                errors.append("verification report hash invalid or mismatched")
+            else:
+                validate_validation_report(
+                    root,
+                    report,
+                    run_id,
+                    overall,
+                    verification.get("acceptance"),
+                    structural_only,
+                    errors,
+                )
+
+    baseline = manifest.get("baseline", {})
+    if not isinstance(baseline, dict):
+        errors.append("baseline must be an object")
+    elif baseline.get("run_id") and (not baseline.get("expected_tolerance") or not baseline.get("comparison_contract")):
+        errors.append("baseline run requires expected_tolerance and comparison_contract")
+
+    validate_lineage(root, manifest, set(artifact_groups["outputs"]), artifact_groups["figures"], errors)
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("run_directory", type=Path)
+    parser.add_argument("--structural-only", action="store_true")
+    args = parser.parse_args()
+    root = args.run_directory.resolve()
+    if not root.is_dir():
+        print(f"ERROR: run directory not found: {root}", file=sys.stderr)
+        return 2
+    errors = validate(root, structural_only=args.structural_only)
+    if errors:
+        for error in errors:
+            print(f"ERROR: {error}", file=sys.stderr)
+        return 1
+    mode = "structural" if args.structural_only else "formal verification"
+    print(f"OK: run bundle passed {mode} gate: {root}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

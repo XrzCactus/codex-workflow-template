@@ -1,1 +1,42 @@
-ewogICIkc2NoZW1hIjogImh0dHBzOi8vanNvbi1zY2hlbWEub3JnL2RyYWZ0LzIwMjAtMTIvc2NoZW1hIiwKICAidGl0bGUiOiAiU2NpZW50aWZpYyBWYWxpZGF0aW9uIFJlcG9ydCIsCiAgInR5cGUiOiAib2JqZWN0IiwKICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBmYWxzZSwKICAicmVxdWlyZWQiOiBbInNjaGVtYV92ZXJzaW9uIiwgInJ1bl9pZCIsICJvdmVyYWxsX3N0YXR1cyIsICJjaGVja3MiLCAiY2FsaWJyYXRpb25fZGF0YXNldF9pZHMiLCAidmFsaWRhdGlvbl9kYXRhc2V0X2lkcyIsICJkYXRhc2V0X292ZXJsYXBfanVzdGlmaWNhdGlvbiIsICJsaW1pdGF0aW9ucyIsICJhY2NlcHRhbmNlIl0sCiAgInByb3BlcnRpZXMiOiB7CiAgICAic2NoZW1hX3ZlcnNpb24iOiB7ImNvbnN0IjogIjEuMCJ9LAogICAgInJ1bl9pZCI6IHsidHlwZSI6ICJzdHJpbmcifSwKICAgICJvdmVyYWxsX3N0YXR1cyI6IHsiZW51bSI6IFsicGFzc2VkIiwgImZhaWxlZCIsICJwYXJ0aWFsIiwgIm5vdC1ydW4iXX0sCiAgICAiY2hlY2tzIjogewogICAgICAidHlwZSI6ICJhcnJheSIsCiAgICAgICJpdGVtcyI6IHsKICAgICAgICAidHlwZSI6ICJvYmplY3QiLAogICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IGZhbHNlLAogICAgICAgICJyZXF1aXJlZCI6IFsiaWQiLCAicmVxdWlyZW1lbnRfaWRzIiwgImNhdGVnb3J5IiwgInN0YXR1cyIsICJldmlkZW5jZSIsICJtZXNzYWdlIiwgIm5vdF9ydW5fcmVhc29uIl0sCiAgICAgICAgInByb3BlcnRpZXMiOiB7ImlkIjogeyJ0eXBlIjogInN0cmluZyJ9LCAicmVxdWlyZW1lbnRfaWRzIjogeyJ0eXBlIjogImFycmF5IiwgIml0ZW1zIjogeyJ0eXBlIjogInN0cmluZyJ9fSwgImNhdGVnb3J5IjogeyJ0eXBlIjogInN0cmluZyJ9LCAic3RhdHVzIjogeyJlbnVtIjogWyJwYXNzZWQiLCAiZmFpbGVkIiwgInBhcnRpYWwiLCAibm90LXJ1biIsICJub3QtYXBwbGljYWJsZSJdfSwgImV2aWRlbmNlIjogeyJ0eXBlIjogImFycmF5IiwgIml0ZW1zIjogeyJ0eXBlIjogInN0cmluZyJ9fSwgIm1lc3NhZ2UiOiB7InR5cGUiOiAic3RyaW5nIn0sICJub3RfcnVuX3JlYXNvbiI6IHsidHlwZSI6IFsic3RyaW5nIiwgIm51bGwiXX19CiAgICAgIH0KICAgIH0sCiAgICAiY2FsaWJyYXRpb25fZGF0YXNldF9pZHMiOiB7InR5cGUiOiAiYXJyYXkiLCAiaXRlbXMiOiB7InR5cGUiOiAic3RyaW5nIn19LAogICAgInZhbGlkYXRpb25fZGF0YXNldF9pZHMiOiB7InR5cGUiOiAiYXJyYXkiLCAiaXRlbXMiOiB7InR5cGUiOiAic3RyaW5nIn19LAogICAgImRhdGFzZXRfb3ZlcmxhcF9qdXN0aWZpY2F0aW9uIjogeyJ0eXBlIjogWyJzdHJpbmciLCAibnVsbCJdfSwKICAgICJsaW1pdGF0aW9ucyI6IHsidHlwZSI6ICJhcnJheSIsICJpdGVtcyI6IHsidHlwZSI6ICJzdHJpbmcifX0sCiAgICAiYWNjZXB0YW5jZSI6IHsKICAgICAgImFueU9mIjogWwogICAgICAgIHsidHlwZSI6ICJudWxsIn0sCiAgICAgICAgewogICAgICAgICAgInR5cGUiOiAib2JqZWN0IiwKICAgICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IGZhbHNlLAogICAgICAgICAgInJlcXVpcmVkIjogWyJyZXZpZXdlciIsICJhdXRob3JpdHkiLCAicmF0aW9uYWxlIiwgImV2aWRlbmNlX3BhdGgiLCAiYWNjZXB0ZWRfYXQiXSwKICAgICAgICAgICJwcm9wZXJ0aWVzIjogewogICAgICAgICAgICAicmV2aWV3ZXIiOiB7InR5cGUiOiAic3RyaW5nIiwgIm1pbkxlbmd0aCI6IDF9LAogICAgICAgICAgICAiYXV0aG9yaXR5IjogeyJ0eXBlIjogInN0cmluZyIsICJtaW5MZW5ndGgiOiAxfSwKICAgICAgICAgICAgInJhdGlvbmFsZSI6IHsidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMX0sCiAgICAgICAgICAgICJldmlkZW5jZV9wYXRoIjogeyJ0eXBlIjogInN0cmluZyIsICJtaW5MZW5ndGgiOiAxfSwKICAgICAgICAgICAgImFjY2VwdGVkX2F0IjogeyJ0eXBlIjogInN0cmluZyIsICJmb3JtYXQiOiAiZGF0ZS10aW1lIn0KICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIF0KICAgIH0KICB9Cn0K
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scientific Validation Report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "run_id", "overall_status", "checks", "calibration_dataset_ids", "validation_dataset_ids", "dataset_overlap_justification", "limitations", "acceptance"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "run_id": {"type": "string"},
+    "overall_status": {"enum": ["passed", "failed", "partial", "not-run"]},
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "requirement_ids", "category", "status", "evidence", "message", "not_run_reason"],
+        "properties": {"id": {"type": "string"}, "requirement_ids": {"type": "array", "items": {"type": "string"}}, "category": {"type": "string"}, "status": {"enum": ["passed", "failed", "partial", "not-run", "not-applicable"]}, "evidence": {"type": "array", "items": {"type": "string"}}, "message": {"type": "string"}, "not_run_reason": {"type": ["string", "null"]}}
+      }
+    },
+    "calibration_dataset_ids": {"type": "array", "items": {"type": "string"}},
+    "validation_dataset_ids": {"type": "array", "items": {"type": "string"}},
+    "dataset_overlap_justification": {"type": ["string", "null"]},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "acceptance": {
+      "anyOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["reviewer", "authority", "rationale", "evidence_path", "accepted_at"],
+          "properties": {
+            "reviewer": {"type": "string", "minLength": 1},
+            "authority": {"type": "string", "minLength": 1},
+            "rationale": {"type": "string", "minLength": 1},
+            "evidence_path": {"type": "string", "minLength": 1},
+            "accepted_at": {"type": "string", "format": "date-time"}
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,1 +1,179 @@
-IyBMaXRlcmF0dXJlIEFuYWx5c2lzIENhcmQgVGVtcGxhdGUKClVzZSB0aGlzIHRlbXBsYXRlIGZvciB0aGUgZmluYWwgTWFya2Rvd24gY2FyZC4gS2VlcCB0aGUgdGVuIG51bWJlcmVkIHNlY3Rpb25zLiBBZGQgcGFwZXItc3BlY2lmaWMgc3Vic2VjdGlvbnMgb25seSB3aGVuIHRoZXkgaW1wcm92ZSB0cmFjZWFiaWxpdHkuCgpgYGBtZAojIOaWh+eMruWIhuaekOWNoe+8mjznn63moIfpopg+CgojIyAxLiDln7rmnKzkv6Hmga8KCnwg5a2X5q61IHwg5YaF5a65IHwg5L+h5oGv5p2l5rqQIHwKfCAtLS0gfCAtLS0gfCAtLS0gfAp8IFBhcGVyIElEIHwgfCDpobnnm67liIbphY0gfAp8IOmimOebriB8IHwgUERGIC8g5aSW6YOo5qC46aqMIHwKfCDkvZzogIUgfCB8IHwKfCDmnJ/liIov5Lya6K6uIHwgfCB8Cnwg5Ye654mI5bm05Lu95LiO5pel5pyfIHwgfCB8Cnwg5Y23KOacnynkuI7pobXnoIEgfCB8IHwKfCBET0kvVVJMIHwgfCB8Cnwg5L2c6ICF5py65p6EIHwgfCB8Cnwg5paH54yu6K+t6KiAIHwgfCB8Cnwg5paH5Lu25ZCN5LiO5pys5Zyw6Lev5b6EIHwgfCB8CnwgWm90ZXJvIGtleSAvIGNpdGF0aW9uIGtleSB8IHwgfAp8IOWIhuaekOaXpeacnyB8IHwgfAoKIyMgMi4g5paH54yu5a6a5L2NCgp8IOe7tOW6piB8IOWGheWuuSB8CnwgLS0tIHwgLS0tIHwKfCDnoJTnqbblr7nosaEgfCB8Cnwg56CU56m25Zy65pmv5LiO5bC65bqmIHwgfAp8IOaWueazleexu+WIqyB8IHwKfCDlhajmlofor4Hmja7nirbmgIEgfCBgZnVsbC10ZXh0YCAvIGBhYnN0cmFjdC1vbmx5YCAvIGBleHRyYWN0aW9uLWxpbWl0ZWRgIC8gYOmcgOS6uuW3peWkjeaguGAgfAp8IOWvueW9k+WJjee7vOi/sOeahOivgeaNruexu+WeiyB8IGDnm7TmjqXor4Hmja5gIC8gYOi/geenu+ivgeaNrmAgLyBg6IOM5pmv5p2l5rqQYCAvIGDpnIDkurrlt6XlpI3moLhgIHwKfCDmjqjojZDnlKjpgJQgfCBg6IOM5pmv6ZO65Z6rYCAvIGDmlrnms5XlgJ/pibRgIC8gYOaVsOaNruWvueavlGAgLyBg57uT5p6c5byV55SoYCAvIGDlhpnkvZzlvJXnlKhgIC8gYOWQjue7reeyvuivu2AgfAoKIyMgMy4g56CU56m26IOM5pmvCgojIyMgMy4xIOeglOeptuebruaghwoKLQoKIyMjIDMuMiDkvZzogIXlr7nnoJTnqbbnjrDnirbnmoTmj4/ov7AKCi0KCiMjIyAzLjMg5L2c6ICF5oyH5Ye655qE5bey5pyJ5LiN6LazCgotCgojIyMgMy40IOacrOaWh+ivleWbvuino+WGs+eahOmXrumimAoKLQoKIyMjIDMuNSDog4zmma/or4Hmja4KCjwhLS0g5L2/55SoIGV2aWRlbmNlLWZvcm1hdC5tZOOAguimhuebluaguOW/g+WIpOaWre+8m+S/oeaBr+S4jei2s+aXtuivtOaYjuWOn+WboOOAgiAtLT4KCiMjIDQuIOeglOeptuaWueazlQoKIyMjIDQuMSDmgLvkvZPmlrnms5XmpoLov7AKCi0KCiMjIyA0LjIg56CU56m25a+56LGh5LiO5bel5Ya1CgotIOWHoOS9lS/mqKHlnovlr7nosaHvvJoKLSDov5DooYzlj4LmlbDvvJoKLSDkuLvopoHlj5jph4/vvJoKLSDlr7nmr5Tlt6XlhrXvvJoKCiMjIyA0LjMg5bu65qih44CB5a6e6aqM5oiW5pWw5YC85pa55rOVCgotIOaWueazleS4u+e6v++8mgotIOaguOW/g+aooeWei++8mgotIOWFs+mUruWBh+iuvu+8mgotIOi+ueeVjOadoeS7ti/lrp7pqozmnaHku7bvvJoKLSDmoIflrprmlbDmja7vvJoKLSDpqozor4HmlrnlvI/vvJoKCiMjIyA0LjQg5YWs5byP44CB5Y+Y6YeP5LiO5Y+C5pWwCgp8IOWFrOW8j+e8luWPtyB8IOWFrOW8jyB8IOS9nOeUqCB8IOWPmOmHj+S4juWNleS9jSB8IOWBh+iuvi/pgILnlKjmnaHku7YgfCDljp/lp4vmnaXmupAgfCDpobXnoIEgfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CgojIyMgNC41IOaWueazleefqemYteWwsee7quWtl+autQoKfCDlrZfmrrUgfCDlhoXlrrkgfCDor4Hmja7kvY3nva4gfAp8IC0tLSB8IC0tLSB8IC0tLSB8Cnwg5pa55rOV5pePIHwgfCB8Cnwg54mp55CG6L+H56iLIHwgfCB8Cnwg6L6T5YWlIHwgfCB8Cnwg6L6T5Ye6IHwgfCB8Cnwg5pWw5o2u6ZyA5rGCIHwgfCB8Cnwg6K6h566X6ZyA5rGCIHwgfCB8Cnwg5qCH5a6a5pa55byPIHwgfCB8Cnwg6aqM6K+B5pa55byP5LiO5oyH5qCHIHwgfCB8Cnwg6YCC55So6L6555WMIHwgfCB8CgojIyMgNC42IOaWueazleivgeaNrgoKPCEtLSDkvb/nlKggZXZpZGVuY2UtZm9ybWF0Lm1k44CCIC0tPgoKIyMgNS4g5Li76KaB57uT5p6cCgojIyMgNS4xIOS9nOiAheebtOaOpeaKpeWRiueahOe7k+aenAoKLQoKIyMjIDUuMiDmlbDlgLznu5PmnpzkuI7mnaHku7YKCnwg57uT5p6cIElEIHwg5oyH5qCHL+WPmOmHjyB8IOaVsOWAvOaIlui2i+WKvyB8IOW3peWGteS4juWNleS9jSB8IOS4jeehruWumuaApyB8IOivgeaNruS9jee9riB8CnwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwgLS0tIHwKCiMjIyA1LjMg5Y+v5b2S57qz55qE57uT5p6c6KaB54K5CgotIDwhLS0g5qCH6K6w5Li6IGFuYWx5c3Qgc3ludGhlc2lz77yM5LiU5b+F6aG75Y+v6L+95rqv44CCIC0tPgoKIyMjIDUuNCDnu5Pmnpzor4Hmja4KCjwhLS0g5L2/55SoIGV2aWRlbmNlLWZvcm1hdC5tZOOAgiAtLT4KCiMjIDYuIOe7k+iuugoKIyMjIDYuMSDkvZzogIXnu5PorroKCi0KCiMjIyA2LjIg5Y+v55So5LqO57u86L+w5YaZ5L2c55qE5b2S57qz57uT6K66CgotIDwhLS0g5qCH6K6w5Li6IGFuYWx5c3Qgc3ludGhlc2lz44CCIC0tPgoKIyMjIDYuMyDlr7nlvZPliY3or77popjnmoTov4Hnp7vliKTmlq0KCi0gPCEtLSDmoIforrDkuLogcHJvamVjdC10cmFuc2ZlciBpbmZlcmVuY2XvvIzkuI3lvpfkvKroo4XmiJDkvZzogIXnu5PorrrjgIIgLS0+CgojIyMgNi40IOe7k+iuuuivgeaNrgoKPCEtLSDkvb/nlKggZXZpZGVuY2UtZm9ybWF0Lm1k44CCIC0tPgoKIyMgNy4g5bGA6ZmQ5oCn5LiO5rOo5oSP5LqL6aG5CgotIOaWh+S4reaYjuehrueahOaWueazleWxgOmZkO+8mgotIOaWh+S4reaYjuehrueahOaVsOaNruWxgOmZkO+8mgotIOWIhuaekOiAheivhuWIq+eahOivgeaNruWxgOmZkO+8mgotIOi/geenu+WIsOW9k+WJjeivvumimOeahOmjjumZqe+8mgotIE9DUi/lhazlvI8v5Zu+6KGo6K+G5Yir6Zeu6aKY77yaCi0g6ZyA5Lq65bel5aSN5qC455qE6Zeu6aKY77yaCgojIyA4LiDlhbPplK7mkZjlvZXmsYfmgLsKCiMjIyA4LjEg5YWz6ZSu6KeC54K5CgojIyMgOC4yIOWFs+mUruaWueazlQoKIyMjIDguMyDlhbPplK7nu5PmnpzkuI7nu5PorroKCjwhLS0g5q+P5p2h5L2/55SoIGV2aWRlbmNlLWZvcm1hdC5tZO+8jOmBv+WFjemHjeWkjeaXoOWFs+aRmOW9leOAgiAtLT4KCiMjIDkuIOWPguiAg+aWh+eMruinkuiJsuWIhuexuwoK5YiG5p6Q55qE5piv5Y+C6ICD5paH54yu5Zyo5pys5paH5Lit55qE5L2c55So77yM5LiN5Luj6KGo5bey57uP57K+6K+76KKr5byV5paH54yu44CCCgp8IOe8luWPtyB8IOWPguiAg+aWh+eMruS/oeaBryB8IOinkuiJsuWIhuexuyB8IOWcqOacrOaWh+S4reeahOS9nOeUqCB8IOW8leeUqOS9jee9ri/popHmrKEgfCDpq5jkvJjlhYjnuqfooaXor7sgfCDmnKzlnLDmmKDlsIQgfCDlpIfms6ggfAp8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8IC0tLSB8CgojIyAxMC4g5L+h5oGv5Y+v5L+h5bqm6K+E5LywCgp8IOivhOS8sOe7tOW6piB8IOWPr+S/oeW6piB8IOivtOaYjiB8CnwgLS0tIHwgLS0tIHwgLS0tIHwKfCDln7rmnKzkv6Hmga8gfCDpq5ggLyDkuK0gLyDkvY4gfCB8Cnwg5pa55rOV5oC757uTIHwg6auYIC8g5LitIC8g5L2OIHwgfAp8IOe7k+aenOaAu+e7kyB8IOmrmCAvIOS4rSAvIOS9jiB8IHwKfCDlhazlvI/kuI7lj5jph4/mir3lj5YgfCDpq5ggLyDkuK0gLyDkvY4gfCB8Cnwg5Y+C6ICD5paH54yu5YiG57G7IHwg6auYIC8g5LitIC8g5L2OIHwgfAoKIyMjIOaAu+S9k+Wkh+azqAoKLQpgYGAK
+# Literature Analysis Card Template
+
+Use this template for the final Markdown card. Keep the ten numbered sections. Add paper-specific subsections only when they improve traceability.
+
+```md
+# 文献分析卡：<短标题>
+
+## 1. 基本信息
+
+| 字段 | 内容 | 信息来源 |
+| --- | --- | --- |
+| Paper ID | | 项目分配 |
+| 题目 | | PDF / 外部核验 |
+| 作者 | | |
+| 期刊/会议 | | |
+| 出版年份与日期 | | |
+| 卷(期)与页码 | | |
+| DOI/URL | | |
+| 作者机构 | | |
+| 文献语言 | | |
+| 文件名与本地路径 | | |
+| Zotero key / citation key | | |
+| 分析日期 | | |
+
+## 2. 文献定位
+
+| 维度 | 内容 |
+| --- | --- |
+| 研究对象 | |
+| 研究场景与尺度 | |
+| 方法类别 | |
+| 全文证据状态 | `full-text` / `abstract-only` / `extraction-limited` / `需人工复核` |
+| 对当前综述的证据类型 | `直接证据` / `迁移证据` / `背景来源` / `需人工复核` |
+| 推荐用途 | `背景铺垫` / `方法借鉴` / `数据对比` / `结果引用` / `写作引用` / `后续精读` |
+
+## 3. 研究背景
+
+### 3.1 研究目标
+
+-
+
+### 3.2 作者对研究现状的描述
+
+-
+
+### 3.3 作者指出的已有不足
+
+-
+
+### 3.4 本文试图解决的问题
+
+-
+
+### 3.5 背景证据
+
+<!-- 使用 evidence-format.md。覆盖核心判断；信息不足时说明原因。 -->
+
+## 4. 研究方法
+
+### 4.1 总体方法概述
+
+-
+
+### 4.2 研究对象与工况
+
+- 几何/模型对象：
+- 运行参数：
+- 主要变量：
+- 对比工况：
+
+### 4.3 建模、实验或数值方法
+
+- 方法主线：
+- 核心模型：
+- 关键假设：
+- 边界条件/实验条件：
+- 标定数据：
+- 验证方式：
+
+### 4.4 公式、变量与参数
+
+| 公式编号 | 公式 | 作用 | 变量与单位 | 假设/适用条件 | 原始来源 | 页码 |
+| --- | --- | --- | --- | --- | --- | --- |
+
+### 4.5 方法矩阵就绪字段
+
+| 字段 | 内容 | 证据位置 |
+| --- | --- | --- |
+| 方法族 | | |
+| 物理过程 | | |
+| 输入 | | |
+| 输出 | | |
+| 数据需求 | | |
+| 计算需求 | | |
+| 标定方式 | | |
+| 验证方式与指标 | | |
+| 适用边界 | | |
+
+### 4.6 方法证据
+
+<!-- 使用 evidence-format.md。 -->
+
+## 5. 主要结果
+
+### 5.1 作者直接报告的结果
+
+-
+
+### 5.2 数值结果与条件
+
+| 结果 ID | 指标/变量 | 数值或趋势 | 工况与单位 | 不确定性 | 证据位置 |
+| --- | --- | --- | --- | --- | --- |
+
+### 5.3 可归纳的结果要点
+
+- <!-- 标记为 analyst synthesis，且必须可追溯。 -->
+
+### 5.4 结果证据
+
+<!-- 使用 evidence-format.md。 -->
+
+## 6. 结论
+
+### 6.1 作者结论
+
+-
+
+### 6.2 可用于综述写作的归纳结论
+
+- <!-- 标记为 analyst synthesis。 -->
+
+### 6.3 对当前课题的迁移判断
+
+- <!-- 标记为 project-transfer inference，不得伪装成作者结论。 -->
+
+### 6.4 结论证据
+
+<!-- 使用 evidence-format.md。 -->
+
+## 7. 局限性与注意事项
+
+- 文中明确的方法局限：
+- 文中明确的数据局限：
+- 分析者识别的证据局限：
+- 迁移到当前课题的风险：
+- OCR/公式/图表识别问题：
+- 需人工复核的问题：
+
+## 8. 关键摘录汇总
+
+### 8.1 关键观点
+
+### 8.2 关键方法
+
+### 8.3 关键结果与结论
+
+<!-- 每条使用 evidence-format.md，避免重复无关摘录。 -->
+
+## 9. 参考文献角色分类
+
+分析的是参考文献在本文中的作用，不代表已经精读被引文献。
+
+| 编号 | 参考文献信息 | 角色分类 | 在本文中的作用 | 引用位置/频次 | 高优先级补读 | 本地映射 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+## 10. 信息可信度评估
+
+| 评估维度 | 可信度 | 说明 |
+| --- | --- | --- |
+| 基本信息 | 高 / 中 / 低 | |
+| 方法总结 | 高 / 中 / 低 | |
+| 结果总结 | 高 / 中 / 低 | |
+| 公式与变量抽取 | 高 / 中 / 低 | |
+| 参考文献分类 | 高 / 中 / 低 | |
+
+### 总体备注
+
+-
+```

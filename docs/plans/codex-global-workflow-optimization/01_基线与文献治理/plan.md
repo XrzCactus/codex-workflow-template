@@ -1,1 +1,34 @@
-IyDln7rnur/kuI7mlofnjK7msrvnkIbpmLbmrrXorqHliJIKCiMjIOmYtuauteebruaghwoKLSDlrozmiJDlhajlsYDphY3nva7lkozmqKHmnb/ku5Pln7rnur/vvIzlu7rnq4sgWm90ZXJvL0JldHRlciBCaWJUZVgg5LiO6aG555uu6K+B5o2u6LWE5Lqn55qE5rK755CG5aWR57qm44CCCgojIyDpmLbmrrXovrnnlYwKCiMjIyBJbgoKLSDphY3nva7lkowgc2tpbGwg55uY54K544CB5L+u5pS55YmN5aSH5Lu944CBWm90ZXJvIHN0YXR1c+OAgUJCVCDlronoo4Xpqozor4HjgIHmoIfnrb7kuI4gcmVnaXN0cnkg5qih5p2/44CCCgojIyMgT3V0CgotIOWFqOW6k+aJuemHj+a4hea0l+OAgeWOhuWPsumhueebruW8leeUqOmUruWkp+inhOaooeaUueWQjeOAgeaJuemHj+S4i+i9veWFqOaWh+OAggoKIyMg5a2Q5Lu75YqhCgp8IElEIHwg5Lu75YqhIHwg5a6M5oiQ5Yik5o2uIHwg54q25oCBIHwKfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfAp8IGBUMWAgfCDlhrvnu5Pln7rnur/lkozlpIfku70gfCDphY3nva7jgIHoh6rliqjljJblpIfku73lrZjlnKjvvIzohI/lt6XkvZzmoJHlt7LorrDlvZUgfCBgZG9uZWAgfAp8IGBUMmAgfCDlhpnop4TmoLzkuI7orr7orqEgfCBzcGVjL2Rlc2lnbi92ZXJpZmljYXRpb24gbWF0cml4IOWujOaVtCB8IGBkb25lYCB8CnwgYFQzYCB8IOagoemqjCBab3Rlcm8g5LiO5YeG5aSHIEJCVCB8IEFQSS/ov57mjqXlmajjgIHmianlsZXnirbmgIHlkozlvoXlronoo4XljIXlj6/pqozor4EgfCBgZG9uZWAgfAp8IGBUNGAgfCDlu7rnq4vouqvku73jgIHnirbmgIHlkowgdGFnIOaooeadvyB8IOaooeadv+WPr+ino+aekOS4lOS4jeWkjeWItuWujOaVtOS5puebriB8IGBkb25lYCB8CgojIyDlrozmiJDmnaHku7YKCi0gYEdXRi0wMDEuLjAwNmAg55qE6K6+6K6h5LiO5qih5p2/5b2i5oiQ77ybQkJUIOWumOaWueWMheOAgeWFvOWuueiMg+WbtOWSjOWTiOW4jOW3sumqjOivgeOAgumcgOimgeeUqOaIt+ehruiupOeahCBVSSDlronoo4XkuI7ph43lkK/pqozor4HovazlhaXpmLbmrrUgMDUg5pyA57uI5aSW6YOo6Zeo44CCCgojIyDlpI3nm5jljLoKCi0g5a6M5oiQ5oOF5Ya177yaWm90ZXJvIDkuMC42IOacrOWcsCBBUEkv6L+e5o6l5Zmo5Y+v55So77yb5bu656uLIGNvcnB1cyByZWdpc3RyeeOAgeiOt+WPliBsZWRnZXLjgIHnirbmgIHkuovku7bjgIHlr7zlhaXmibnmrKHlkozlj5fmjqcgdGFnIOWlkee6puOAggotIOWBj+W3ruWOn+WboO+8mkJldHRlciBCaWJUZVgg5Y+q6IO96YCa6L+HIFpvdGVybyDmj5Lku7YgVUkg5a6J6KOF77yM5oyJ6L2v5Lu25a6J6KOF56Gu6K6k562W55Wl5LiN6IO96Z2Z6buY5omn6KGM44CCCi0g5LiL6Zi25q615bu66K6u77ya5YWI5a6M5oiQ5YWo6YOo5Y+v6YCG5bel5L2c77yM5Zyo5pyA57uI6ZuG5oiQ6Zi25q615Y2V54us5a6M5oiQ5o+S5Lu25a6J6KOF5ZKM5a+85Ye66aqM6K+B44CCCg==
+# 基线与文献治理阶段计划
+
+## 阶段目标
+
+- 完成全局配置和模板仓基线，建立 Zotero/Better BibTeX 与项目证据资产的治理契约。
+
+## 阶段边界
+
+### In
+
+- 配置和 skill 盘点、修改前备份、Zotero status、BBT 安装验证、标签与 registry 模板。
+
+### Out
+
+- 全库批量清洗、历史项目引用键大规模改名、批量下载全文。
+
+## 子任务
+
+| ID | 任务 | 完成判据 | 状态 |
+| --- | --- | --- | --- |
+| `T1` | 冻结基线和备份 | 配置、自动化备份存在，脏工作树已记录 | `done` |
+| `T2` | 写规格与设计 | spec/design/verification matrix 完整 | `done` |
+| `T3` | 校验 Zotero 与准备 BBT | API/连接器、扩展状态和待安装包可验证 | `done` |
+| `T4` | 建立身份、状态和 tag 模板 | 模板可解析且不复制完整书目 | `done` |
+
+## 完成条件
+
+- `GWF-001..006` 的设计与模板形成；BBT 官方包、兼容范围和哈希已验证。需要用户确认的 UI 安装与重启验证转入阶段 05 最终外部门。
+
+## 复盘区
+
+- 完成情况：Zotero 9.0.6 本地 API/连接器可用；建立 corpus registry、获取 ledger、状态事件、导入批次和受控 tag 契约。
+- 偏差原因：Better BibTeX 只能通过 Zotero 插件 UI 安装，按软件安装确认策略不能静默执行。
+- 下阶段建议：先完成全部可逆工作，在最终集成阶段单独完成插件安装和导出验证。

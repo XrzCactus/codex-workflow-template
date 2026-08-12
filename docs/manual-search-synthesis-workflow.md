@@ -1,1 +1,151 @@
-IyDmiYvliqjmo4DntKIgKyBDb2RleCDlvZLnurPlt6XkvZzmtYEKCui/meS7veW3peS9nOa1geeUqOS6juS7peS4i+WcuuaZr++8mgoKLSDkvaDnu6fnu63lnKggUGVycGxleGl0eeOAgeaQnOe0ouW8leaTjuOAgeWFrOS8l+WPt+OAgeiuuuaWh+ermeaIluihjOS4mue9keermemHjOaJi+WKqOajgOe0ogotIOS9oOS4jeaDs+S4uuS6huWBtuWPkeajgOe0ouaOpeWFpemineWkliBBUEkKLSDkvaDluIzmnJvmiorigJzmkJzpm4botYTmlpnigJ3lkozigJzmlbTnkIblvZLnurPigJ3mi4blvIDvvIznlLEgQ29kZXgg5om/5o6l5ZCO5Y2K5q61CgrlroPop6PlhrPnmoTpl67popjkuI3mmK/igJzoh6rliqjogZTnvZHmkJzntKLigJ3vvIzogIzmmK/igJzlpoLkvZXmiormiYvliqjmkJzliLDnmoTmnZDmlpnnqLPlrprkuqTmjqXnu5kgQ29kZXjvvIzlubbkuqflh7rlj6/lpI3nlKjnmoTmgLvnu5PjgIHmr5TovoPlkoznu5PorrrigJ3jgIIKCiMjIOS9leaXtuS9v+eUqAoKLSDpnIDopoHlv6vpgJ/mlbTnkIbkuIDmibnkvaDlt7Lnu4/miYvliqjmib7liLDnmoTotYTmlpkKLSDpnIDopoHmiorlpJrkuKrpk77mjqXjgIHmiKrlm77jgIHmkZjlvZXlkIjlubbmiJDkuIDku73nu5PorroKLSDpnIDopoHlgZrlr7nmr5TjgIHlvZLnurPjgIHmj5DngrzjgIHlhrPnrZbor7TmmI7miJbnn6Xor4bljaEKLSDlvZPliY3popHnjofkuI3pq5jvvIzkuI3lgLzlvpfmjqUgQVBJIOaIluiHquWKqOWMluW3peS9nOa1gQoKIyMg5LiN6YCC55So5Zy65pmvCgotIOmcgOimgeaXoOS6uuWAvOWuiOOAgeaJuemHj+OAgeWRqOacn+aAp+aQnOe0ogotIOmcgOimgeiHquWKqOebkeaOp+aWsOmXu+OAgeernuWTgeOAgeaUv+etluaIluS7t+agvOWPmOWKqAotIOmrmOmjjumZqeWcuuaZr+WPque7meS6huS6jOaJi+i9rOi/sO+8jOayoeacieWOn+Wni+adpea6kAotIOmcgOimgeKAnOWunuaXtuiBlOe9kSArIOiHquWKqOihpeaQnOKAneS9nOS4uum7mOiupOiDveWKmwoKIyMg6buY6K6k5YiG5belCgotIOS9oOi0n+i0o+aJi+WKqOaQnOe0ouOAgeaMkemAieWIneWni+adkOaWmeOAgeWIpOaWreWTquS6m+adpea6kOWAvOW+l+S6pOe7mSBDb2RleAotIENvZGV4IOi0n+i0o+aKveWPluS/oeaBr+OAgeWIhue7hOOAgeavlOi+g+OAgeaAu+e7k+OAgeagh+azqOWGsueqgeWSjOW9ouaIkOi+k+WHugotIOiLpeS9oOWPquaPkOS+myBQZXJwbGV4aXR5IOeahOS4gOauteeOsOaIkOetlOahiO+8jOiAjOayoeacieadpea6kOmTvuaOpeaIluaRmOW9le+8jENvZGV4IOS7jeWPr+aVtOeQhu+8jOS9huW6lOaYjuehruivtOaYjuWPr+i/vea6r+aAp+i+g+W8sQoKIyMg5o6o6I2Q5Lqk5o6l5p2Q5paZCgrpu5jorqToh7PlsJHmj5Dkvpvku6XkuIvlh6DpobnvvJoKCi0gYEdvYWxg77ya6L+Z5qyh5pW055CG5pyA57uI6KaB6Kej5Yaz5LuA5LmI6Zeu6aKYCi0gYERlY2lzaW9uIC8gUXVlc3Rpb25g77ya5L2g5oOz6K6p5oiR5Zue562U5LuA5LmI44CB5q+U6L6D5LuA5LmI44CB5Yik5pat5LuA5LmICi0gYFRpbWUgV2luZG93YO+8muS/oeaBr+aXtuaViOiMg+WbtO+8jOS+i+WmguKAnOWPqueciyAyMDI1IOW5tOS7peWQjuKAnQotIGBTb3VyY2VzYO+8mumTvuaOpeWIl+ihqO+8jOacgOWlvemZhOS4gOihjOivtOaYjuavj+S4qumTvuaOpeS4uuS7gOS5iOmHjeimgQotIGBOb3RlcyAvIEV4Y2VycHRzYO+8muS9oOaJi+WKqOaRmOWHuueahOimgeeCueOAgeWOn+aWh+OAgeaIquWbvuivtOaYjuaIlueWkemXrueCuQotIGBDb25zdHJhaW50c2DvvJror63oqIDjgIHmoLzlvI/jgIHnr4fluYXjgIHnq4vlnLrjgIHnpoHljLrjgIHmmK/lkKblj6rln7rkuo7kvaDnu5nnmoTmnZDmlpkKLSBgRG9uZSB3aGVuYO+8mui+vuWIsOS7gOS5iOagh+WHhuaJjeeul+aVtOeQhuWujOaIkAotIGBEZXNpcmVkIE91dHB1dGDvvJrkvaDopoHnmoTmmK/mkZjopoHjgIHlr7nmr5TooajjgIHnu5PorrogbWVtb+OAgeihjOWKqOa4heWNlei/mOaYr+efpeivhuWNoQoKIyMg5qCH5YeG5rWB56iLCgojIyMgMS4g5L2g5YWI5YGa5omL5Yqo5qOA57SiCgotIOWFiOeUqOS9oOeGn+aCieeahOW3peWFt+aQnOS4gOi9ru+8jOS+i+WmgiBQZXJwbGV4aXR5IFBybwotIOS4jeimgeaxguS4gOasoeaQnOWFqO+8jOS9huiHs+Wwkeetm+WHuuesrOS4gOaJueWAmemAieadkOaWmQotIOS8mOWFiOS/neeVmeWOn+Wni+mTvuaOpe+8jOiAjOS4jeaYr+WPquS/neeVmeW5s+WPsOeUn+aIkOeahOS6jOaJi+aRmOimgQoKIyMjIDIuIOaKiuadkOaWmeS6pOaOpee7mSBDb2RleAoKLSDmnIDnkIbmg7PnmoTovpPlhaXmmK/igJzpk77mjqUgKyDkuIDlj6Xor53or7TmmI4gKyDlhbPplK7mkZjlvZXigJ0KLSDlpoLmnpzlj6rmnInmiKrlm77jgIHlpI3liLbmlofmnKzmiJbpm7bmlaPnrJTorrDvvIzkuZ/lj6/ku6XlhYjkuqTvvIzkvYblupTor7TmmI7mnaXmupDnsbvlnosKLSDlpoLmnpzlt7LmnIkgUGVycGxleGl0eSDnmoTmlbTnkIbnu5PmnpzvvIzmnIDlpb3ov57lkIzlroPlvJXnlKjnmoTljp/lp4vpk77mjqXkuIDotbfnu5nlh7oKCiMjIyAzLiBDb2RleCDlgZrnu5PmnoTljJblvZLnurMKCkNvZGV4IOm7mOiupOW6lOWujOaIkO+8mgoKLSDmjInkuLvpopjjgIHop4LngrnjgIHml7bpl7Tnur/miJbmlrnmoYjliIbnu4QKLSDljLrliIYgYOS6i+WuniAvIOaOqOaWrSAvIOW7uuiurmAKLSDmoIflh7rkuIDoh7TngrnjgIHlhrLnqoHngrnjgIHnvLrlj6PlkozkuI3noa7lrprpobkKLSDlnKjnu5Porrrph4zkv53nlZnmnaXmupDmmKDlsITvvIzpgb/lhY3igJzlj6rnu5nnu5PorrrvvIzkuI3nn6Xku47lk6rmnaXigJ0KCiMjIyA0LiDpnIDopoHml7blho3ooaXmoLjpqowKCuS7peS4i+aDheWGteS4jeW6lOWPquS+nei1luaJi+WKqOS6pOaOpeadkOaWmeebtOaOpeS4i+e7k+iuuu+8mgoKLSDkv6Hmga/mmI7mmL7ml7bmlYjmlY/mhJ8KLSDlhrPnrZbmiJDmnKzpq5gKLSDmnaXmupDkuYvpl7TkupLnm7jnn5vnm74KLSDkvaDmmI7noa7opoHmsYLigJzluK7miJHmoLjpqozigJ0KCui/meaXtuW6lOmineWkluivtOaYjui/m+WFpeWTquS4gOenjeaooeW8j++8mgoKLSBg5pW055CG5Y2z5Y+vYO+8muWPquWfuuS6juS9oOe7meeahOadkOaWmeW9kue6swotIGDmlbTnkIYgKyDmoLjpqoxg77ya5Zyo5L2g57uZ55qE5p2Q5paZ5Z+656GA5LiK5qC45a+55Y6f5aeL5p2l5rqQ5oiW6KGl5YWF5bCR6YeP5b+F6KaB5p2l5rqQCi0gYOaVtOeQhiArIOayiea3gGDvvJrlnKjmlbTnkIblkI7nu6fnu63ovpPlh7rnn6Xor4bljaHjgIFGQVEg5oiW6aG555uu5paH5qGj6I2J56i/CgojIyMgNS4g57uT5p6c5oyJ5bGC57qn6JC954K5CgotIOS4gOasoeaAp+S7u+WKoeeKtuaAgeeVmeWcqCBgLmNvZGV4LW1lbW9yeS9gCi0g56iz5a6a44CB6ZW/5pyf5Y+v5aSN55So55qE57uT6K665Y2H57qn5YiwIGBkb2NzL2tub3dsZWRnZS9gCi0g5aaC5p6c6L+Z5p2h5rWB56iL5Zyo5aSa5Liq6aG555uu6YeN5aSN5L2/55So77yM5YaN6ICD6JmR5Y2H5Li6IHNraWxsIOaIluabtOmrmOWxguinhOWImQoKIyMg5Zu65a6a5Lqk5o6l5qih5p2/CgpgYGBtZAojIE1hbnVhbCBTZWFyY2ggSGFuZG9mZgoKIyMgR29hbAoKLSDov5nmrKHmlbTnkIbmnIDnu4jopoHop6PlhrPku4DkuYjpl67popjvvJ8KCiMjIERlY2lzaW9uIC8gUXVlc3Rpb24KCi0g5biM5pybIENvZGV4IOWbnuetlOS7gOS5iOOAgeavlOi+g+S7gOS5iOOAgeWIpOaWreS7gOS5iO+8nwoKIyMgVGltZSBXaW5kb3cKCi0g5Y+q55yL5ZOq5Lqb5pe26Ze06IyD5Zu05YaF55qE5L+h5oGv77yfCgojIyBTb3VyY2VzCgotIFvmoIfpopjmiJbmnaXmupDlkI1dKOmTvuaOpSkgLSDkuLrku4DkuYjlroPph43opoEKCiMjIE5vdGVzIC8gRXhjZXJwdHMKCi0g5L2g5bey57uP5pGY5Ye655qE5YWz6ZSu5YaF5a6544CB5oiq5Zu+6K+05piO5oiW55aR6Zeu54K5CgojIyBDb25zdHJhaW50cwoKLSDkvovlpoLvvJrlj6rln7rkuo7miJHnu5nnmoTmnZDmlpnvvJvkuI3opoHooaXmkJzvvJvovpPlh7rnlKjkuK3mlofvvJvnu5PorrropoHkv53lrogKCiMjIERvbmUgd2hlbgoKLSDmu6HotrPku4DkuYjmnaHku7bmiY3nrpflrozmiJAKCiMjIERlc2lyZWQgT3V0cHV0CgotIOS+i+Wmgu+8mjMwMCDlrZfmkZjopoEgLyDlr7nmr5TooaggLyDlhrPnrZYgbWVtbyAvIOihjOWKqOa4heWNlSAvIOefpeivhuWNoeiNieeovwoKIyMgTW9kZQoKLSBg5pW055CG5Y2z5Y+vYCAvIGDmlbTnkIYgKyDmoLjpqoxgIC8gYOaVtOeQhiArIOayiea3gGAKYGBgCgojIyDmjqjojZDovpPlh7rnsbvlnosKCi0gYOW/q+mAn+aRmOimgWDvvJrpgILlkIjlhYjnnIvlhajosowKLSBg5a+55q+U6KGoYO+8mumAguWQiOWkmuaWueahiOaIluWkmuadpea6kOavlOi+gwotIGDnu5PorrogbWVtb2DvvJrpgILlkIjmlK/mjIHliKTmlq3miJbmsYfmiqUKLSBg6KGM5Yqo5riF5Y2VYO+8mumAguWQiOS4i+S4gOatpeaJp+ihjAotIGDnn6Xor4bljaHojYnnqL9g77ya6YCC5ZCI5rKJ5reA5Yiw6aG555uu5paH5qGjCgojIyDotKjph4/opoHmsYIKCi0g5LyY5YWI57uZ5Y6f5aeL6ZO+5o6l77yM5LiN6KaB5Y+q57uZ5Y2V5Liq5bmz5Y+w57uT6K66Ci0g5YWz6ZSu57uT6K665bC96YeP5Y+v6L+95rqv5Yiw5YW35L2T5p2l5rqQCi0g5Yay56qB5L+h5oGv5b+F6aG75Y2V54us5oyH5Ye677yM5LiN6IO95re35oiQ5LiA5Liq4oCc5bmz5Z2H57uT6K664oCdCi0g5LiN56Gu5a6a55qE5Zyw5pa55bqU5piO56Gu5YaZ5oiQ4oCc5LiN56Gu5a6a4oCd5oiW4oCc5b6F6KGl5p2Q5paZ4oCdCi0g5pe25pWI5pWP5oSf5Li76aKY6KaB5YaZ5riF5qWa5pel5pyf6L6555WMCgojIyDlkoznjrDmnInmlofmoaPnmoTlhbPns7sKCi0g5Lu75Yqh5aaC5L2V5Y+R6LW377yM57un57ut6YG15b6qIFt0YXNrLXRlbXBsYXRlLm1kXSh0YXNrLXRlbXBsYXRlLm1kKQotIOWkjeadguaVtOeQhuS7u+WKoeiLpemcgOimgeWFiOWvuem9kOebruagh+WSjOiMg+WbtO+8jOWPr+WFiOWGmSBbcGxhbi10ZW1wbGF0ZS5tZF0ocGxhbi10ZW1wbGF0ZS5tZCkKLSDnqLPlrprnu5Porrrov5vlhaUgYGRvY3Mva25vd2xlZGdlL2AKLSDlpoLmnpzku6XlkI7lhrPlrprmiorov5nmnaHmtYHnqIvljYfnuqfkuLrplb/mnJ/otYTkuqfvvIznu6fnu63otbAgW3J1bGUtcHJvbW90aW9uLXRlbXBsYXRlLm1kXShydWxlLXByb21vdGlvbi10ZW1wbGF0ZS5tZCkK
+# 手动检索 + Codex 归纳工作流
+
+这份工作流用于以下场景：
+
+- 你继续在 Perplexity、搜索引擎、公众号、论文站或行业网站里手动检索
+- 你不想为了偶发检索接入额外 API
+- 你希望把“搜集资料”和“整理归纳”拆开，由 Codex 承接后半段
+
+它解决的问题不是“自动联网搜索”，而是“如何把手动搜到的材料稳定交接给 Codex，并产出可复用的总结、比较和结论”。
+
+## 何时使用
+
+- 需要快速整理一批你已经手动找到的资料
+- 需要把多个链接、截图、摘录合并成一份结论
+- 需要做对比、归纳、提炼、决策说明或知识卡
+- 当前频率不高，不值得接 API 或自动化工作流
+
+## 不适用场景
+
+- 需要无人值守、批量、周期性搜索
+- 需要自动监控新闻、竞品、政策或价格变动
+- 高风险场景只给了二手转述，没有原始来源
+- 需要“实时联网 + 自动补搜”作为默认能力
+
+## 默认分工
+
+- 你负责手动搜索、挑选初始材料、判断哪些来源值得交给 Codex
+- Codex 负责抽取信息、分组、比较、总结、标注冲突和形成输出
+- 若你只提供 Perplexity 的一段现成答案，而没有来源链接或摘录，Codex 仍可整理，但应明确说明可追溯性较弱
+
+## 推荐交接材料
+
+默认至少提供以下几项：
+
+- `Goal`：这次整理最终要解决什么问题
+- `Decision / Question`：你想让我回答什么、比较什么、判断什么
+- `Time Window`：信息时效范围，例如“只看 2025 年以后”
+- `Sources`：链接列表，最好附一行说明每个链接为什么重要
+- `Notes / Excerpts`：你手动摘出的要点、原文、截图说明或疑问点
+- `Constraints`：语言、格式、篇幅、立场、禁区、是否只基于你给的材料
+- `Done when`：达到什么标准才算整理完成
+- `Desired Output`：你要的是摘要、对比表、结论 memo、行动清单还是知识卡
+
+## 标准流程
+
+### 1. 你先做手动检索
+
+- 先用你熟悉的工具搜一轮，例如 Perplexity Pro
+- 不要求一次搜全，但至少筛出第一批候选材料
+- 优先保留原始链接，而不是只保留平台生成的二手摘要
+
+### 2. 把材料交接给 Codex
+
+- 最理想的输入是“链接 + 一句话说明 + 关键摘录”
+- 如果只有截图、复制文本或零散笔记，也可以先交，但应说明来源类型
+- 如果已有 Perplexity 的整理结果，最好连同它引用的原始链接一起给出
+
+### 3. Codex 做结构化归纳
+
+Codex 默认应完成：
+
+- 按主题、观点、时间线或方案分组
+- 区分 `事实 / 推断 / 建议`
+- 标出一致点、冲突点、缺口和不确定项
+- 在结论里保留来源映射，避免“只给结论，不知从哪来”
+
+### 4. 需要时再补核验
+
+以下情况不应只依赖手动交接材料直接下结论：
+
+- 信息明显时效敏感
+- 决策成本高
+- 来源之间互相矛盾
+- 你明确要求“帮我核验”
+
+这时应额外说明进入哪一种模式：
+
+- `整理即可`：只基于你给的材料归纳
+- `整理 + 核验`：在你给的材料基础上核对原始来源或补充少量必要来源
+- `整理 + 沉淀`：在整理后继续输出知识卡、FAQ 或项目文档草稿
+
+### 5. 结果按层级落点
+
+- 一次性任务状态留在 `.codex-memory/`
+- 稳定、长期可复用的结论升级到 `docs/knowledge/`
+- 如果这条流程在多个项目重复使用，再考虑升为 skill 或更高层规则
+
+## 固定交接模板
+
+```md
+# Manual Search Handoff
+
+## Goal
+
+- 这次整理最终要解决什么问题？
+
+## Decision / Question
+
+- 希望 Codex 回答什么、比较什么、判断什么？
+
+## Time Window
+
+- 只看哪些时间范围内的信息？
+
+## Sources
+
+- [标题或来源名](链接) - 为什么它重要
+
+## Notes / Excerpts
+
+- 你已经摘出的关键内容、截图说明或疑问点
+
+## Constraints
+
+- 例如：只基于我给的材料；不要补搜；输出用中文；结论要保守
+
+## Done when
+
+- 满足什么条件才算完成
+
+## Desired Output
+
+- 例如：300 字摘要 / 对比表 / 决策 memo / 行动清单 / 知识卡草稿
+
+## Mode
+
+- `整理即可` / `整理 + 核验` / `整理 + 沉淀`
+```
+
+## 推荐输出类型
+
+- `快速摘要`：适合先看全貌
+- `对比表`：适合多方案或多来源比较
+- `结论 memo`：适合支持判断或汇报
+- `行动清单`：适合下一步执行
+- `知识卡草稿`：适合沉淀到项目文档
+
+## 质量要求
+
+- 优先给原始链接，不要只给单个平台结论
+- 关键结论尽量可追溯到具体来源
+- 冲突信息必须单独指出，不能混成一个“平均结论”
+- 不确定的地方应明确写成“不确定”或“待补材料”
+- 时效敏感主题要写清楚日期边界
+
+## 和现有文档的关系
+
+- 任务如何发起，继续遵循 [task-template.md](task-template.md)
+- 复杂整理任务若需要先对齐目标和范围，可先写 [plan-template.md](plan-template.md)
+- 稳定结论进入 `docs/knowledge/`
+- 如果以后决定把这条流程升级为长期资产，继续走 [rule-promotion-template.md](rule-promotion-template.md)
