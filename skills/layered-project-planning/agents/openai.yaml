@@ -1,4 +1,4 @@
 interface:
   display_name: "Layered Project Planning"
-  short_description: "Structure long projects by phase and review."
-  default_prompt: "Use $layered-project-planning to create or update a layered project planning workspace with a master plan, stage plans, and stage todo files."
+  short_description: "Structure long projects by responsibility, plan granularity, and milestones."
+  default_prompt: "Use $layered-project-planning to update the existing project plan, responsibility-module plans, and execution lists without creating a parallel planning system."

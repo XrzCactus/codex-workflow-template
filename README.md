@@ -39,6 +39,7 @@
 13. [docs/research-review-to-method-synthesis-workflow.md](docs/research-review-to-method-synthesis-workflow.md)
 14. [docs/file-status-and-material-index-governance.md](docs/file-status-and-material-index-governance.md)
 15. [docs/onboarding.md](docs/onboarding.md)
+16. [docs/modular-project-workflow.md](docs/modular-project-workflow.md)：按职责模块组织对话、计划、工作记忆与成果
 
 ## 当前默认约定
 
@@ -60,6 +61,7 @@
 10. 对需要从文献检索推进到综述和方法方案的长期研究，按 `docs/research-review-to-method-synthesis-workflow.md` 分阶段调用专用 skills
 11. 对存在多版本报告和复杂资料的项目，按 `docs/file-status-and-material-index-governance.md` 维护状态前缀和统一登记表
 12. 对文献到写作闭环调用 `research-corpus-pipeline`，对正式科研结果调用 `scientific-experiment-governance`，对周报和阶段报告调用 `verified-project-reporting`
+13. 项目明确启用模块协作时，调用 `modular-project-coordination`；采用项目与模块两级职责、关键事件同步及逐成果负责，具体见 [模块协作工作流](docs/modular-project-workflow.md) 与 [脱敏示例](examples/modular-project/README.md)
 
 ## 首版非目标
 

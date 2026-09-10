@@ -1,87 +1,62 @@
 # Structure And Governance
 
-## Trigger Checklist
+## Planning Axes
 
-Use layered planning when at least one of these is true:
+Keep two independent axes visible:
 
-- the project is long-cycle or multi-stage
-- phases produce different deliverables
-- each phase has its own completion criteria
-- review or retrospective will matter later
-- the project must stay aligned with external systems
-- the work is a project framework or work system, not a single feature
+| Axis | Answers | Typical record |
+| --- | --- | --- |
+| Responsibility module | Who owns a durable area and which outputs, files, interfaces, and dependencies belong to it? | project module registry and module plan |
+| Milestone or stage | What maturity or acceptance point has a module or deliverable reached? | module status, checkpoint, or review |
 
-Use a simpler single plan when the task is small, one-shot, or unlikely to benefit from stage review.
+Several modules may occupy different milestone states simultaneously. Do not model the whole project as having one current stage when that would hide real parallel progress.
 
-## Default Directory Shape
+## Default Planning Granularity
 
-Treat the chosen planning root as the root of the layered structure.
-
-In repositories using this workflow, prefer an initiative directory under `docs/plans/`:
+Use the following logical relationship:
 
 ```text
-docs/
-  plans/
-    <initiative>/
-      plan.md
-      01_阶段名/
-        plan.md
-        todo.md
-      02_阶段名/
-        plan.md
-        todo.md
-      03_阶段名/
-        plan.md
-        todo.md
+project master plan
+|-- module plan: functional responsibility
+|   `-- execution checklist when useful
+|-- module plan: shared support
+|   `-- execution checklist when useful
+`-- module plan: deliverable ownership
+    `-- execution checklist when useful
 ```
 
-If the project already uses another stable planning root, reuse that location instead of creating a second tree.
+This is a logical model, not a mandatory filesystem tree. A project may keep module sections in one plan, use linked module files, or retain an established stage-directory layout. Create separate files only when they reduce coordination ambiguity or context load.
 
-## Naming Rules
+The organizational default is two levels: project coordination and responsibility modules. Add at most one durable submodule level where a stable responsibility boundary justifies it. Tasks, checklists, temporary agents, review passes, and milestone phases do not add organizational levels.
 
-- Name stage directories as `01_阶段名`, `02_阶段名`, `03_阶段名`
-- Use numeric prefixes to preserve ordering
-- Use readable Chinese stage names unless the project already uses another naming convention
-- Keep one master `plan.md` per planning root
-- Keep one `plan.md` and one `todo.md` per stage directory
+## Ownership Rules
 
-## Writing Strategy
+- Define modules by durable function, shared support, or deliverable responsibility.
+- Record scope, explicit exclusions, owner, owned files or interfaces, deliverables, dependencies, and acceptance criteria.
+- Use a shared workspace by default. Give each file one maintenance owner at a time; contributors coordinate changes through that owner.
+- Give every deliverable one accountable owner and register it in the project plan or project-wide deliverable index.
+- Allow autonomous execution within a module's authorized boundary.
+- Coordinate cross-module dependency, interface, scope, or shared-resource changes at project level.
+- Seek the user's decision before adding, removing, or merging long-lived modules unless that exact change is already authorized. Task decomposition within authorized work remains autonomous.
 
-- Write the current stage concretely
-- Keep future stages skeletal but actionable
-- Do not overfill future stages too early
-- Keep L2 stage planning and L3 execution checklist separate
+## Critical Synchronization Events
 
-## Stage Switching
+Update the project-level coordination record when any module reports:
 
-When entering a new stage, update at least:
+- a deliverable completed or accepted;
+- a blocker that affects schedule, scope, or another module;
+- a dependency or public interface change;
+- a responsibility or file-ownership transfer;
+- a milestone transition that changes downstream readiness.
 
-1. L1 `plan.md` current-stage fields and stage status table
-2. the new stage `plan.md`
-3. the new stage `todo.md`
+Cross-module coordination facts must not live only in an unsynchronized private note or agent memory.
 
-When a stage finishes:
+## Existing Structures and History
 
-- do not clear the old `todo.md`
-- keep it as a frozen execution snapshot
-- add a short retrospective to the stage `plan.md`
-- update stage status in the L1 master file
+Reuse the established planning root and avoid parallel systems. Existing numbered stage directories remain valid when they are the project's chosen structure. Treat completed stage plans and todo files as frozen historical snapshots. Do not automatically move, rename, or rewrite them when introducing module ownership to current plans.
 
-## Governance Rules
-
-- Reuse an existing layered structure before creating a new one
-- Avoid maintaining two competing planning systems for the same initiative
-- Keep planning as the local source of truth for project sequencing
-- Use external systems for synchronization, archival, and long-term knowledge
-- Keep only mapping fields locally, not full duplicated external content
+If one existing plan can record the module registry and milestone state clearly, update it instead of creating separate files. Add module plans only for responsibility areas that need durable independent detail.
 
 ## External-System Coordination
 
-Use placeholders such as:
-
-- external project page
-- knowledge index entry
-- work-document or model-library document ID
-- review record or checkpoint link
-
-Keep stable formal outputs out of the planning files once they belong in a formal document system.
+Plans may include external project pages, knowledge index entries, formal document IDs, and review links. Keep mappings concise. Use the external system as authority only for fields the project explicitly assigns to it; avoid duplicating full external content locally.

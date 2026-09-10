@@ -1,103 +1,67 @@
 ---
 name: layered-project-planning
-description: Create and maintain layered planning workspaces for complex, long-running, multi-stage projects. Use when Codex is handling a project framework, work system, research program, or implementation roadmap that spans phases, has distinct stage deliverables or completion criteria, needs stage review/retrospective, or must stay coordinated with external systems such as Notion, knowledge bases, or work-document libraries. Prefer this skill when a flat single-file plan is no longer enough. Reuse existing layered structures if they already exist, and skip this skill for small one-shot tasks or single-function fixes.
+description: Create and maintain layered planning workspaces for complex, long-running projects. Use when a project needs a durable project plan, responsibility-module plans, short-horizon execution lists, milestone reviews, or coordination with external systems. Reuse existing planning structures and historical stage directories; skip this skill for small one-shot tasks or single-function fixes.
 ---
 
 # Layered Project Planning
 
-## Overview
+Use three planning granularities when the project needs them:
 
-Use this skill to build or maintain a three-layer planning structure:
+- project master plan: overall objective, module map, shared milestones, dependencies, and governance;
+- module plan: one durable responsibility area with its own scope, owner, deliverables, dependencies, and current milestone state;
+- execution checklist: short-horizon actions for a module or deliverable.
 
-- one L1 master `plan.md`
-- one L2 `plan.md` per stage
-- one L3 `todo.md` per stage
-
-Keep the planning structure reusable and reviewable. Reuse an existing layered structure when one already exists instead of creating a second planning system.
+These are planning granularities, not a requirement to create three directory levels. Keep the smallest structure that preserves ownership, traceability, and useful review.
 
 ## Fit Check
 
-Use this skill only when the work is truly complex enough. Good triggers include:
+Use this skill for long-running or multi-stage work with distinct responsibility areas, deliverables, completion criteria, dependencies, reviews, or external-system coordination. Use a single existing plan or direct execution for small tasks, one-round deliveries, isolated fixes, and short spikes.
 
-- long-cycle or multi-stage work
-- clearly different research or implementation phases
-- stage-specific deliverables or completion criteria
-- need for stage reviews or frozen execution snapshots
-- coordination with external systems such as Notion, knowledge bases, or work-document libraries
-- work that is really a project framework, operating system, or roadmap instead of a single feature
-
-Do not force this structure onto:
-
-- small tasks
-- one-round deliveries
-- isolated bug fixes
-- short implementation spikes that do not need stage review
-
-If the fit is unclear, stop and compare the cost of layered planning against a simpler single plan before creating more structure.
+If the fit is unclear, use the simpler existing plan unless concrete coordination needs justify more structure. Do not pause merely to choose a planning format.
 
 ## Planning Root
 
-Choose a planning root that matches the project's existing conventions.
+Choose a planning root that matches existing conventions. Prefer an initiative directory under `docs/plans/` when the project already uses it. Reuse any established planning area and avoid adding a root-level `plan.md` unless the project explicitly plans at repository root.
 
-- If the project already keeps durable plans under `docs/plans/`, create the layered structure under one initiative directory there, such as `docs/plans/<initiative>/`.
-- If the project already has a dedicated planning area, reuse it.
-- Do not drop a new `plan.md` into the repository root unless the project explicitly wants planning at root.
-
-Use the directory and governance rules in [references/structure-and-governance.md](references/structure-and-governance.md) before writing files.
+Read [structure-and-governance.md](references/structure-and-governance.md) before changing the planning layout. Use [file-templates.md](references/file-templates.md) as a menu when the project lacks a stronger house style.
 
 ## Workflow
 
-1. Check whether the task deserves layered planning.
-2. Search for an existing master `plan.md`, numbered stage directories, or stage-local `todo.md` files.
-3. Reuse and update the existing structure if found. Do not create a parallel second system.
-4. Create the skeleton in this order:
-   - L1 master `plan.md`
-   - stage directories
-   - current stage `plan.md`
-   - current stage `todo.md`
-   - future-stage skeleton files
-5. Write the current stage in more detail than future stages.
-6. Keep L1, L2, and L3 separate. Do not merge stage plan content and execution checklist content into one file unless the project is tiny and the user explicitly wants that simplification.
-7. When the stage changes, update:
-   - the L1 master `plan.md` current-stage fields
-   - the new stage `plan.md`
-   - the new stage `todo.md`
-8. Keep finished `todo.md` files as frozen review snapshots instead of clearing them.
+1. Search for the current project plan, module or workstream plans, execution lists, stage directories, milestone records, and historical snapshots.
+2. Identify responsibility modules by function, shared support, or deliverable ownership. Do not turn every phase, task, temporary subagent, or checklist into a module.
+3. Reuse the current plan hierarchy. Add only the missing granularity needed for the present coordination problem; do not create a second planning system.
+4. Record each module's responsibility boundary, owner, deliverables, dependencies, and current milestone state in the project plan or its established registry.
+5. Keep module responsibility and milestone progression orthogonal. Different modules may be in different stages at the same time.
+6. Detail active module plans and execution lists only as far as current work requires. Keep future work concise.
+7. Preserve completed execution lists, milestone reviews, and older stage directories as historical snapshots. Do not rewrite them into the new layout merely for consistency.
+8. Update the project plan and affected module plan when a deliverable, blocker, dependency, interface, or milestone state changes.
 
-## Layer Responsibilities
+## Coordination Boundary
 
-- L1 master `plan.md`: overall objective, stage map, current stage, governance rules, external-system mapping placeholders, and status history
-- L2 stage `plan.md`: stage objective, boundaries, task decomposition, inputs, outputs, completion criteria, dependencies, risks, review section
-- L3 stage `todo.md`: short-horizon execution list organized as `Now / Next / Blocked / Done`
+The default coordination hierarchy is project coordination plus responsibility modules. A third organizational layer is allowed only when a module has a stable, durable submodule boundary. Execution checklists and temporary subagents do not count as organizational layers.
 
-Use the exact templates in [references/file-templates.md](references/file-templates.md) unless the project already has a stronger house style.
+- Module owners advance work autonomously within the recorded scope and acceptance criteria.
+- Cross-module scope, dependency, interface, or shared-resource changes are coordinated through the project-level plan or main coordination thread.
+- Outcome-changing choices beyond existing authority go to the user; unaffected work continues.
+- Adding, removing, or merging long-lived modules requires the user's decision unless that exact change is already authorized. Decomposing already authorized work into tasks does not require another structural decision.
+- Use a shared workspace by default and assign each file one maintenance owner at a time.
+- Assign every deliverable an owner and register it once at project level, even when several modules contribute.
 
-## External Systems
+When `modular-project-coordination` is available, use it for live module coordination and this skill for durable plan structure. The workflow remains executable from the rules above when that skill is unavailable.
 
-Treat the local layered `plan.md` system as the planning source of truth.
+## Source of Truth and External Systems
 
-- Keep only mapping fields and sync hooks in local plan files.
-- Do not copy full Notion pages, full knowledge entries, or full external documents into local planning files unless the project explicitly wants duplication.
-- Move stable formal documents into the work-document system or model library.
-- Move stable atomic knowledge into the knowledge base as complete standalone pages, not as link-only stubs.
+Treat the established local planning system as the source of truth for project sequencing, module responsibility, and recorded execution status unless project rules assign a field elsewhere.
+
+- Keep external-system mappings and synchronization hooks in local plans.
+- Do not copy full external pages or documents into plans without a project-specific reason.
+- Move stable formal outputs to the project document system and stable domain knowledge to the knowledge base.
+- Keep plan/task status, formal decisions, and evidence in their authoritative records. Memory may summarize and link to them but must not become a duplicate ledger.
 
 ## Failure Handling
 
-Stop and discuss before continuing if:
-
-- the task looks too small for layered planning
-- stage boundaries are still unclear
-- the project already has two conflicting planning systems
-- the proposed planning root would violate the project's existing document layout
-- the user asks for full external-system content to be duplicated locally without a clear reason
-
-When you stop, explain the tradeoff and recommend the lower-cost structure if layered planning is not justified.
+Resolve routine names, placement, and task breakdown from project conventions. Ask only when conflicting authoritative plans, module-boundary changes, scope, acceptance, external effects, or irreversible choices require a user decision; continue unaffected work.
 
 ## Non-Goals
 
-This skill does not decide:
-
-- the exact stage names for a specific project
-- the user's fixed research domain
-- a specific Notion database or repository path
-- project-specific governance beyond the general layered-planning workflow
+This skill does not prescribe project-specific module names, milestone names, repository paths, or external databases. It does not require converting a working stage-based plan into a module-based directory tree.

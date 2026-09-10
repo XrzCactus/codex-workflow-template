@@ -11,7 +11,7 @@ Use the lightest process that still makes the requested change safe, testable, a
 
 - `SC-0`: local, reversible change with no public contract or data-semantics impact. Keep a mini-spec in the conversation or internal working notes; do not create files solely for ceremony.
 - `SC-1`: a feature or fix that changes a public interface, schema, persistent data, compatibility boundary, failure behavior, or important algorithm. Create a concise repository spec and design record.
-- `SC-2`: cross-module architecture, migration, core algorithm, safety-critical behavior, or a long-running multi-stage program. Create a spec, design, verification matrix, and layered plans; use `$layered-project-planning` when available.
+- `SC-2`: cross-module architecture, migration, core algorithm, safety-critical behavior, or a long-running multi-stage program. Create a spec, design, verification matrix, and update the established project/module planning structure; use `$layered-project-planning` when available.
 
 If classification is borderline, choose the lower level unless a credible failure mode justifies the higher one.
 
@@ -65,8 +65,9 @@ When one path is clearly best, recommend it directly. If the user's original req
 ### 4. Plan and implement
 
 - `SC-1`: maintain a short implementation sequence and verification matrix in the spec or an existing plan.
-- `SC-2`: maintain `L1 plan -> L2 stage plan -> L3 todo`; update the existing hierarchy instead of creating a parallel one.
-- Keep implementation within the approved contract. If scope, interface, or data semantics change materially, update the spec and realign before continuing.
+- `SC-2`: connect the implementation sequence to the project plan, relevant responsibility-module plan, and short-horizon execution checklist when those granularities are useful. Update the established hierarchy instead of creating a parallel plan or forcing a fixed stage-directory layout.
+- Keep module responsibility independent from milestone stage: a cross-module change may involve modules at different maturity states. Coordinate interface, dependency, and acceptance changes through the project-level plan or main coordination thread.
+- Keep implementation within the authorized contract. If scope, interface, or data semantics change materially, update the spec and realign before continuing.
 
 ### 5. Verify and close
 

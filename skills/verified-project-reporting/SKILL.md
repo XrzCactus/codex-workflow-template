@@ -9,8 +9,8 @@ Create a report from current project evidence, not from conversational plausibil
 
 ## Discover the current sources
 
-1. Read the project `AGENTS.md` chain and the current-state entry such as `.codex-memory/README.md`.
-2. Follow only task-relevant links to the L1 plan, current L2 plan/todo, approved spec/design, verification matrix, run manifests, decision records, and project-wide file index.
+1. Read the project `AGENTS.md` chain and `.codex-memory/README.md` when present. Follow it to the project recovery entry and any relevant module or deliverable recovery entry; new projects commonly use `.codex-memory/current-state.md`, while older indexed names such as `current.md` remain valid.
+2. Follow only task-relevant links to the project plan, affected responsibility-module plans and execution lists, approved spec/design, verification matrix, run manifests, decision records, and project-wide file or deliverable index.
 3. Reuse the project's declared Source of Truth. Do not make an old archive, chat transcript, Notion mirror, or presentation deck authoritative by convenience.
 4. When orientation is unclear, run the read-only inventory:
 
@@ -41,6 +41,8 @@ Use these statuses:
 - `unknown`: evidence is absent, stale, contradictory, or too weak.
 
 Never infer `completed` from a checked todo alone when the required artifact or validation evidence is missing.
+
+For a multi-module report, identify the accountable owner of each deliverable and its contributing modules from the project-level register. Module ownership and milestone status are separate fields: modules may be at different stages, and a project-wide narrative must retain those differences.
 
 Map verification evidence conservatively:
 
@@ -86,4 +88,4 @@ Then verify that:
 - unknowns and stale evidence remain visible;
 - document status, plan status, memory entry, and file index do not contradict the report.
 
-Report the evidence cutoff, covered projects or stages, missing sources, and artifact paths. Do not claim portfolio-wide coverage from a projectless automation that could not access every project.
+Report the evidence cutoff, covered projects, modules, deliverables, or milestones, missing sources, and artifact paths. Do not claim portfolio-wide coverage from a projectless automation that could not access every project.

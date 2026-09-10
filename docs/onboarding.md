@@ -34,10 +34,11 @@
 8. 开始把稳定知识整理到 `docs/knowledge/`
 9. 如果项目已有中长期推进需要，创建 `docs/plans/` 并建立至少一份项目总 plan
 10. 如果项目需要接入 hosted Notion MCP，保留 `.codex/config.toml` 里的 `notion` 配置，并同步 `.codex/NOTION_MCP_RECOVERY.md`
+11. 如果项目采用职责模块协作，按 [模块协作工作流](modular-project-workflow.md) 确认模块职责，使用模块索引与 `templates/module/AGENTS.md`，建立项目与模块接续入口。只实例化活跃且实际需要的文件；已有计划和旧状态入口通过链接接入。
 
 ## 全局层接入步骤
 
-1. 复制 `templates/global/AGENTS.md` 到 `~/.codex/AGENTS.md`
+1. 新环境使用 `templates/global/AGENTS.md`；已有环境先比较差异，再合并本次相关规则，保留用户已有约定
 2. 参考 `templates/global/config.toml` 整理全局配置
 3. 复制 `templates/global/THIRD_PARTY_CATALOG.md` 到 `~/.codex/THIRD_PARTY_CATALOG.md`
 4. 复制 `templates/global/catalog/openai/` 到 `~/.codex/catalog/openai/`
@@ -70,6 +71,7 @@
 6. 文献项目直接调用全局 `research-corpus-pipeline`；只有项目缺少等价契约时，才从 skill 的 `assets/` 实例化 registry 或 tag 模板
 7. 科研计算进入正式报告或决策前，调用 `scientific-experiment-governance` 并在项目约定的 `runs/` 或等价目录实例化 run 模板
 8. 周报和阶段报告调用 `verified-project-reporting`；事实 ledger 放在项目内，skill 本体继续保留在全局目录
+9. 模块协作安装 `modular-project-coordination` 及其需要的计划/上下文能力，项目根规则声明是否启用；它不依赖修改模型、并发或原生记忆参数
 
 ## 私有边界
 
@@ -79,17 +81,6 @@
 
 ## 首次会话建议
 
-新会话进入项目后，建议按以下顺序建立上下文：
+先使用已加载的 AGENTS.md 链，读取存在的 WORKSPACE_RULES.md；从知识索引与当前状态索引仅打开任务相关链接。小型任务直接执行。需要任务说明、计划层级、评审或特定研究治理时，再读取对应模板和工作流，不在每次新会话全量加载所有模板。
 
-1. 全局 `AGENTS.md`
-2. 项目根 `AGENTS.md`
-3. `.codex/WORKSPACE_RULES.md`
-4. `docs/task-template.md`
-5. `docs/plan-template.md`
-6. `docs/plan-hierarchy.md`
-7. `docs/review-checklist.md`
-8. 如果项目依赖外部手动研究，再读 `docs/manual-search-synthesis-workflow.md`
-9. 如果项目需要研究综述到方法归纳，再读 `docs/research-review-to-method-synthesis-workflow.md`
-10. 如果项目存在多版本文档和复杂资料，再读 `docs/file-status-and-material-index-governance.md` 与项目总索引
-11. `docs/knowledge/index.md`
-12. `.codex-memory/README.md`
+模块或成果对话在启动说明中指定角色、负责 ID、规则和计划入口、维护范围。明确读取所负责模块的规则，不能仅靠任务标题、目录名称或 shell 中切换目录推断已加载指令。对话 ID 等本机映射留在未提交的接续记录中；共享决定和验收依据必须能从参与工作区访问。新项目使用 `current-state.md`，旧 `current.md` 通过索引继续读取；需要更名时同步修复引用。

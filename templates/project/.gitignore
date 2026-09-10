@@ -6,7 +6,8 @@ Thumbs.db
 .codex/local/*
 !.codex/local/README.md
 
-# Commit only the working-memory skeleton
+# Commit only the working-memory skeleton. Dynamic state, module summaries,
+# task summaries, and local thread IDs remain untracked.
 .codex-memory/*
 !.codex-memory/README.md
 !.codex-memory/spec/
@@ -25,4 +26,3 @@ Thumbs.db
 # Temporary files
 *.log
 *.tmp
-

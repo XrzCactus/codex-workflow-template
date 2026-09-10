@@ -37,6 +37,8 @@
 - `skills/research-corpus-pipeline/`
 - `skills/scientific-experiment-governance/`
 - `skills/verified-project-reporting/`
+- `skills/project-context-governance/`
+- `skills/modular-project-coordination/`
 
 `notion-mcp-connect` 负责可复用的 Notion MCP 工作流：
 
@@ -95,12 +97,27 @@
 - 生成可直接进入方法矩阵的标准字段
 - 按标准或详尽模式对论文参考文献做角色分类
 
-`layered-project-planning` 负责复杂、长周期、多阶段项目的分层计划工作流：
+`modular-project-coordination` 负责项目明确启用后的职责模块协作：
+
+- 区分主协调、功能/共享支撑模块及成果任务，默认两级组织，最多三级
+- 建立角色入口、文件责任、关键事件交接与消费者采用记录
+- 模块约定内自主，主对话协调跨模块影响；长期结构调整由用户决定
+- 逐成果指定主源负责人，并以来源证据完成整体验收
+
+`project-context-governance` 负责项目与模块的上下文恢复：
+
+- 按相关入口检索计划、决定和证据，保持项目与模块摘要短小
+- 工作记忆指向权威记录，不形成第二份计划或验收台账
+- 将稳定知识、长期边界和重复方法分别晋升到对应层
+
+`layered-project-planning` 负责复杂、长周期、多模块或多阶段项目的分层计划工作流：
 
 - 判断何时从单文档 plan 升级为分层计划
-- 建立 L1 总计划、L2 阶段计划、L3 阶段 todo 结构
-- 约束当前阶段与后续阶段的书写粒度
+- 区分总计划、模块或阶段计划与执行清单，计划粒度不等于组织层级
+- 分别表达职责模块、跨模块里程碑和当前执行，复用有效的阶段式计划
 - 保留阶段执行快照，支持阶段复盘
+
+模块协作的接入和技能分工见 [modular-project-workflow.md](modular-project-workflow.md)。项目声明启用后再组织模块，不因安装技能自动改造所有项目。
 
 `search-scholarly-literature` 负责学术检索与筛选：
 

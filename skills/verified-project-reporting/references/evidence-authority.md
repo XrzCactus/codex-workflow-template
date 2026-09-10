@@ -5,15 +5,17 @@
 Use the nearest project-specific rule first, then:
 
 1. Approved specification, data contract, signed/frozen source, or authoritative external record.
-2. Current L1/L2/L3 plan for intended and execution status.
+2. Current project plan, relevant responsibility-module plan, and execution checklist for intended and execution status.
 3. Verification matrix, test output, run manifest, validation report, and artifact hash for achieved behavior.
 4. Project-wide file/material index for document identity and successor relationships.
-5. Current-state memory entry for navigation and short-lived status.
+5. Indexed project, module, or deliverable recovery entry for navigation and short-lived status.
 6. Stable project knowledge for established interpretation and terminology.
 7. Notion or another collaboration mirror when the project declares it authoritative for that field.
 8. Conversation or old archive only as a pointer requiring current verification.
 
 An implementation file proves what code currently contains, not that a scientific model is validated. A report proves what was written, not that its underlying claim is true. A checked todo proves a recorded status action, not necessarily the acceptance result.
+
+Plan/task status, formal decisions, and accepted evidence remain authoritative in their assigned records. Memory entries summarize and point to those records; they are not duplicate ledgers. Native memory is a recall aid rather than a real-time synchronization channel. Cross-module delivery, blocker, dependency, and interface facts require a shared project-level record.
 
 ## Conflicts
 

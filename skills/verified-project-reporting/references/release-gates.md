@@ -3,7 +3,9 @@
 ## Status gate
 
 - Reporting period and evidence cutoff are explicit.
-- L1, current L2/L3, specification, verification, file index, and current-state entry agree or conflicts are recorded.
+- Project plan, affected module plans and execution lists, specification, verification, file or deliverable index, and indexed recovery entries agree or conflicts are recorded.
+- Every included deliverable has an accountable owner, and contributing modules are identified when responsibility is shared.
+- Module responsibility and milestone status are reported independently; mixed module stages remain visible.
 - Every material completion claim has direct evidence.
 - Any waiver identifies authorized reviewer, scope, rationale, date, and evidence; the report states the resulting limitation.
 

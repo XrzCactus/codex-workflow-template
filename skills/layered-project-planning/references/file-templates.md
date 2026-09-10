@@ -1,132 +1,104 @@
 # File Templates
 
-## L1 Master `plan.md`
+Use these sections as a menu. Merge them into an existing plan when separate files would duplicate the same state.
+
+If a module map or project-wide artifact index already owns a table below, link to that record instead of maintaining a second copy. The master plan owns project milestones; module plans own their execution details and link acceptance evidence.
+
+## Project Master Plan
 
 ```md
 # <项目名> 总计划
 
-## 项目一句话目标
+## 项目目标与范围
 
-- <一句话说明项目最终目标>
+- 目标：<最终结果>
+- 范围：<边界>
 
-## 当前阶段
+## 模块责任表
 
-- 阶段ID：`01`
-- 阶段名称：`阶段名`
-- 阶段状态：`active`
+| 模块ID | 类型 | 责任边界 | 负责人 | 主要成果 | 当前里程碑 | 依赖 | 计划入口 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `M1` | `功能/共享支撑/成果交付` | `<范围>` | `<负责人>` | `<成果>` | `<状态>` | `<依赖>` | `<链接或本文件章节>` |
 
-## L1 阶段总表
+## 项目级里程碑
 
-| 阶段ID | 阶段名称 | 阶段目标 | 主要产物 | 状态 | 阶段目录 |
+| 里程碑 | 达成条件 | 涉及模块 | 状态 | 证据 |
+| --- | --- | --- | --- | --- |
+| `<名称>` | `<条件>` | `M1, M2` | `planned/active/blocked/completed` | `<路径或ID>` |
+
+## 成果登记
+
+| 成果ID | 成果 | 负责人 | 贡献模块 | 验收条件 | 状态 | 权威文件/证据 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `D1` | `<成果>` | `<负责人>` | `M1, M2` | `<条件>` | `<状态>` | `<路径或ID>` |
+
+## 跨模块依赖与接口
+
+| 事项 | 发起模块 | 受影响模块 | 协调结论 | 状态 | 记录 |
 | --- | --- | --- | --- | --- | --- |
-| `01` | `<阶段名>` | `<目标>` | `<产物>` | `active` | [`01_阶段名/`](./01_阶段名/) |
-| `02` | `<阶段名>` | `<目标>` | `<产物>` | `planned` | [`02_阶段名/`](./02_阶段名/) |
+| `<事项>` | `M1` | `M2` | `<结论或待决策>` | `<状态>` | `<链接>` |
 
-## 计划治理规则
+## 治理规则
 
-- 本文件只管理 L1 总体阶段计划
-- 当前阶段写实，后续阶段先写骨架
-- 阶段切换时同步更新本文件与新阶段目录
-- 不为同一 initiative 维护第二套平行计划体系
-
-## 外部系统映射占位
-
-- 外部项目页：`<链接或占位>`
-- 知识库索引：`<链接或占位>`
-- 工作文档 / 型号库：`<链接或占位>`
-
-## 状态变更记录
-
-| 日期 | 变更 | 说明 |
-| --- | --- | --- |
-| `YYYY-MM-DD` | `创建计划` | `<说明>` |
+- 模块在已授权范围与验收条件内自主推进
+- 跨模块变化在项目级协调并同步受影响计划
+- 长期模块增删合并由用户确认，既有工作的任务拆解自主完成
+- 共享工作区中文件同一时刻只有一个维护负责人
 ```
 
-## L2 Stage `plan.md`
+## Module Plan
 
 ```md
-# <阶段名> 阶段计划
+# <模块名> 模块计划
 
-## 阶段目标
+## 责任与边界
 
-- <本阶段要达成的结果>
+- 负责人：<负责人>
+- In：<负责范围>
+- Out：<明确不负责>
+- 所有文件或接口：<路径/接口>
 
-## 阶段边界
+## 成果与验收
 
-### In
+| 成果ID | 输出 | 验收条件 | 当前里程碑 | 证据 |
+| --- | --- | --- | --- | --- |
+| `D1` | `<输出>` | `<条件>` | `<状态>` | `<路径或ID>` |
 
-- <本阶段包含的工作>
+## 依赖与接口
 
-### Out
+- 上游：<模块、输入、版本>
+- 下游：<模块、输出、接口>
+- 需项目级协调：<事项或无>
 
-- <本阶段明确不做的工作>
+## 执行入口
 
-## L2 子任务拆解表
-
-| 任务ID | 任务名称 | 输入 | 输出 | 完成判据 | 状态 |
-| --- | --- | --- | --- | --- | --- |
-| `T1` | `<任务名>` | `<输入>` | `<输出>` | `<判据>` | `active` |
-| `T2` | `<任务名>` | `<输入>` | `<输出>` | `<判据>` | `planned` |
-
-## 阶段产物清单
-
-- <产物 1>
-- <产物 2>
-
-## 风险与依赖
-
-- 风险：<说明>
-- 依赖：<说明>
-
-## 外部系统映射占位
-
-- 外部阶段页：`<链接或占位>`
-- 关联知识页：`<链接或占位>`
-
-## 复盘区
-
-- 完成情况：<待补>
-- 偏差原因：<待补>
-- 下阶段建议：<待补>
+- 当前清单：<链接或本文件章节>
+- 最近检查点：<链接>
 ```
 
-## L3 Stage `todo.md`
+## Execution Checklist
 
 ```md
-# <阶段名> 执行清单
+# <模块或成果> 执行清单
 
 ## Now
 
-- [ ] `P0` 动作：<动作>
-  预期产物：<产物>
-  前置依赖：<依赖或无>
-  状态：`doing`
+- [ ] <动作>
+  - 负责人：<负责人>
+  - 预期输出：<输出>
+  - 前置依赖：<依赖或无>
 
 ## Next
 
-- [ ] `P1` 动作：<动作>
-  预期产物：<产物>
-  前置依赖：<依赖或无>
-  状态：`next`
+- [ ] <动作>
 
 ## Blocked
 
-- [ ] `P0` 动作：<动作>
-  预期产物：<产物>
-  前置依赖：<依赖>
-  状态：`blocked`
+- [ ] <动作> — 阻塞：<原因与解除条件>
 
 ## Done
 
-- [x] `P1` 动作：<动作>
-  预期产物：<产物>
-  前置依赖：<依赖或无>
-  状态：`done`
+- [x] <动作> — 证据：<路径或ID>
 ```
 
-## Usage Notes
-
-- Keep `todo.md` focused on short-horizon execution
-- Move finished items to `Done`, but do not delete them at stage end
-- Keep `todo.md` as a frozen snapshot for retrospective use
-- If the project is tiny and the user explicitly wants less structure, simplify only after checking the tradeoff
+Keep completed checklists and milestone reviews as historical snapshots. An older stage-based `plan.md`/`todo.md` directory may continue unchanged; link it from the current project or module plan when it remains relevant.
