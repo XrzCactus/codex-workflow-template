@@ -1,7 +1,7 @@
 interface:
   display_name: "Spec Coding"
-  short_description: "Risk-scaled specification-driven coding workflow"
-  default_prompt: "Use $spec-coding to frame and execute this code change at the appropriate risk level."
+  short_description: "Guide software design, delivery and independent review"
+  default_prompt: "Use $spec-coding to identify the current development stage and guide the requested work through verification and acceptance."
 
 policy:
   allow_implicit_invocation: true

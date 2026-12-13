@@ -1,97 +1,38 @@
 ---
 name: spec-coding
-description: Apply risk-scaled specification-driven development to code changes. Use for public API or schema changes, data migrations, cross-module contracts, core algorithms, significant compatibility or failure-strategy changes, and long-running implementation work that needs traceable requirements and verification. Skip the formal workflow for small local reversible edits unless the user explicitly asks for a spec.
+description: Guide new programs, feature development, recurring defects, refactoring and software acceptance from requirements through independent review. Use for software design, public interfaces, schemas, migrations, cross-module contracts, core algorithms and consequential behavior changes. Keep small reversible edits lightweight and design-only requests read-only.
 ---
 
 # Spec Coding
 
-Use the lightest process that still makes the requested change safe, testable, and reviewable. Project rules and the user's stated scope take precedence.
+Lead the work from the user's request. Infer the current phase and the smallest adequate process. The user need not name a skill, remember a sequence, activate a client mode or repeat an earlier instruction.
 
-## Classify the task
+## Start or resume
 
-- `SC-0`: local, reversible change with no public contract or data-semantics impact. Keep a mini-spec in the conversation or internal working notes; do not create files solely for ceremony.
-- `SC-1`: a feature or fix that changes a public interface, schema, persistent data, compatibility boundary, failure behavior, or important algorithm. Create a concise repository spec and design record.
-- `SC-2`: cross-module architecture, migration, core algorithm, safety-critical behavior, or a long-running multi-stage program. Create a spec, design, verification matrix, and update the established project/module planning structure; use `$layered-project-planning` when available.
+1. Identify the requested outcome and authority. Design, diagnosis, planning, review and acceptance alone are read-only. Verification does not authorize repairs, production writes or external actions. Return the requested analysis in chat unless a document was requested. A request to write a spec authorizes that artifact only. A request to implement, fix or refactor authorizes work within its stated scope. Respect active client restrictions and project rules.
+2. Inspect the relevant instructions, existing requirements, design, plan, code, tests and evidence. Resume at the earliest **affected** gap. Reuse valid work and prior decisions. For review or acceptance of an existing program, go directly to the corresponding checks.
+3. For substantial work, briefly explain the current stage, known basis, next verifiable outcome and any material decision at kickoff, meaningful transitions or a change of direction. Omit empty fields. Present real tradeoffs with a recommendation. Only pause dependent work for unresolved choices that change scope, technical meaning, public behavior, compatibility, failure policy, acceptance, external effects or irreversible actions. Continue independent work.
 
-If classification is borderline, choose the lower level unless a credible failure mode justifies the higher one.
+## Choose the scope
 
-## Establish authority and source of truth
+| Level | Decision | Work product |
+| --- | --- | --- |
+| SC-0 | Clear, local and reversible, with no material contract or data impact. Includes a simple one-off script. | Use the request as the mini-spec, inspect relevant code, implement the smallest complete change if authorized, run focused checks and report. No compulsory file, plan or delegation. |
+| SC-1 | A bounded new tool, feature or refactor with meaningful design choices, or a change to a public API, schema, data semantics, compatibility or failure behavior. | Use one concise specification with design, runnable increments and verification mapping, or extend the existing equivalent. |
+| SC-2 | Core algorithm, data migration, cross-module architecture, high-consequence behavior or a long, multi-stage system. | Link requirements, design, verification matrix and milestones in the established project records. Use `$layered-project-planning` when needed. |
 
-1. Read the applicable `AGENTS.md` chain and only the project files relevant to this change.
-2. Identify the implementation, tests, data contracts, runtime constraints, and authoritative project documents.
-3. Treat a request to diagnose, review, explain, or draft a spec as read-only. Treat an explicit request to fix, implement, update, or refactor as implementation authority within the stated scope.
-4. Pause only when a missing choice would materially change a public interface, data meaning, compatibility, failure strategy, acceptance result, external side effect, or irreversible operation.
+Choose by impact. A short patch to a critical calculation can be SC-2. File count alone never requires escalation. Prefer the lower level when the extra risk is speculative. Explicit requests for review, testing or a particular deliverable still apply at every level.
 
-## SC-0 workflow
+## Guide development
 
-1. State the intended behavior and non-goals only when they are not already obvious.
-2. Inspect the relevant implementation and tests.
-3. Make the smallest complete change.
-4. Run focused checks proportional to risk.
-5. Report the outcome, verification, and only material residual risk.
+For SC-1/2 use the applicable parts of [Development lifecycle](references/development-lifecycle.md). Combine steps and stop at the requested boundary. These are engineering checks. They add no approval gates. Keep any required record in the project's existing format or adapt [Spec template](references/spec-template.md).
 
-Do not create a formal spec, design document, plan tree, or learning artifact for routine SC-0 work.
+- **Define and design (01–05).** Establish the problem, testable requirements and independent acceptance basis before coding. Set architecture, data semantics and failure behavior. Check uncertain technical assumptions, then break the work into runnable user-visible increments.
+- **Build and verify (06–07).** With authority, proceed through implementation and targeted tests. Adapt internals to evidence. Simplify as you go. For any recurring failure, including a small fix, apply [root-cause checks](references/development-lifecycle.md#when-a-problem-returns) before adding another workaround.
+- **Review and accept (08–10).** Arrange [independent review](references/independent-review.md) for explicit requests, material SC-1 risks and significant SC-2 milestones including delivery. Repair supported findings within scope and recheck affected behavior. Trace the delivered result to the original requirements and authorized changes. Distinguish self-checks, independent review and actual acceptance.
 
-## SC-1 and SC-2 workflow
+For scientific computing, read [Scientific computing](references/scientific-computing.md). Link each relevant physical and numerical check to evidence. Use `$scientific-experiment-governance` for formal runs when available. Separate software verification from model validity. Enable learning or pairing only for a requested or agreed learning objective.
 
-### 1. Discover
+## Close the requested scope
 
-Record current behavior and concrete evidence. Inventory only resources that affect this change.
-
-### 2. Draft the specification
-
-Use [spec-template.md](references/spec-template.md) as a menu, deleting sections that do not apply. Requirements must use testable wording and stable IDs. Include:
-
-- goal, context, scope, non-goals, constraints, and source of truth;
-- interfaces, identities, schemas, units, versions, and compatibility boundaries;
-- failure, retry, fallback, and rollback behavior where relevant;
-- risks and open questions that genuinely affect the result;
-- a requirement-to-verification mapping.
-
-For scientific models, simulations, optimization, calibration, or validation code, read [scientific-computing.md](references/scientific-computing.md). Apply only the checks supported by credible model and numerical failure modes. Use `$scientific-experiment-governance` for formal run artifacts; keep code-change specification and run governance as linked but distinct responsibilities.
-
-### 3. Align the design
-
-Discuss only decisions with real alternatives, in this order:
-
-1. architecture and module boundaries;
-2. domain objects, fields, types, units, and invariants;
-3. functions, interfaces, and data flow;
-4. algorithms, edge conditions, and failure paths;
-5. tests and acceptance evidence.
-
-When one path is clearly best, recommend it directly. If the user's original request already authorized implementation, design approval is the final gate; do not ask for a duplicate implementation confirmation.
-
-### 4. Plan and implement
-
-- `SC-1`: maintain a short implementation sequence and verification matrix in the spec or an existing plan.
-- `SC-2`: connect the implementation sequence to the project plan, relevant responsibility-module plan, and short-horizon execution checklist when those granularities are useful. Update the established hierarchy instead of creating a parallel plan or forcing a fixed stage-directory layout.
-- Keep module responsibility independent from milestone stage: a cross-module change may involve modules at different maturity states. Coordinate interface, dependency, and acceptance changes through the project-level plan or main coordination thread.
-- Keep implementation within the authorized contract. If scope, interface, or data semantics change materially, update the spec and realign before continuing.
-
-### 5. Verify and close
-
-- Map every key requirement to a passing check or explicit evidence.
-- Run focused tests plus established lint, type, format, and integration checks required by the affected boundary.
-- Update only documents, examples, plans, indexes, and status records made inaccurate by the change.
-- Leave explicit placeholders for unavailable evidence; never convert assumptions into completed claims.
-- For scientific changes, map relevant dimensional, invariant, limiting-case, convergence, determinism, calibration/validation, and applicability-domain checks to verification IDs.
-
-## Definition of Ready for SC-1/SC-2
-
-- Goal, scope, non-goals, contracts, units, failure behavior, resources, and risks are clear.
-- Architecture, data structures, interfaces, algorithms, and verification mapping have been discussed at the depth their impact requires.
-- No outcome-changing question remains unresolved.
-- The design is approved; implementation is authorized either by the original request or an explicit later instruction.
-
-## Definition of Done
-
-- Implementation matches the approved requirements and design.
-- Relevant tests and quality checks pass with traceable evidence.
-- Public behavior, configuration, examples, and authoritative documentation are consistent.
-- Plans and status records are closed without inventing follow-up work.
-- Residual risks are reported only when they affect use or a later decision.
-
-## Optional learning track
-
-Enable learning-oriented pairing only when the user asks to learn or the project has an active learning plan. Then agree on a user-owned implementation or test slice, prerequisite knowledge, review method, and learning Done When. Do not change production structure or comment density merely to make it instructional.
+Report what was delivered, what actually ran, which requirements passed, failed or remain unverified, and material limitations. Missing required review or evidence stays open. Reuse current evidence and stop after the applicable checks pass. Update only affected authoritative records, instructions, examples and handoff pointers. Do not invent follow-up work.

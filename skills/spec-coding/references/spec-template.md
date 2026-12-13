@@ -1,13 +1,13 @@
 # `{task name}` technical specification
 
-Delete sections that do not affect the task. Do not fill fields with invented content.
+Reuse the existing record where possible. Keep only applicable fields. Link the original request and known evidence. Record an expectation before coding and the actual outcome after testing. Status values do not introduce approval steps.
 
 ## Metadata
 
 | Field | Value |
 | --- | --- |
 | Spec ID | `{SPEC-ID}` |
-| Status | `DRAFT / REVIEW / APPROVED / IMPLEMENTING / VERIFYING / DONE` |
+| Status | `DRAFT / IMPLEMENTING / VERIFYING / OPEN / DONE` |
 | Risk level | `SC-1 / SC-2` |
 | Version | `{version}` |
 | Source of truth | `{links}` |
@@ -50,17 +50,29 @@ Delete sections that do not affect the task. Do not fill fields with invented co
 - Algorithm and edge conditions: `{...}`
 - Alternatives and tradeoffs: `{...}`
 
+## Technical feasibility when uncertain
+
+| Assumption | Smallest useful check | Success criterion | Observed evidence | Design decision |
+| --- | --- | --- | --- | --- |
+| `{risk}` | `{trial or existing evidence}` | `{expected}` | `{result or pending}` | `{keep or revise}` |
+
 ## Implementation plan
 
 - Existing plan links: `{...}`
-- Ordered implementation steps: `{...}`
+- Runnable increments, real entry point and observable result for each: `{...}`
 - Migration or rollback sequence: `{...}`
 
 ## Verification matrix
 
-| Verification ID | Requirement ID | Level | Method | Passing condition | Evidence |
+| Check | Requirement | Method and level | Independent basis and pass condition | Actual outcome and evidence | Status |
 | --- | --- | --- | --- | --- | --- |
-| `VT-001` | `FR-001` | `unit / integration / system / review` | `{...}` | `{...}` | `{path or result}` |
+| `VT-001` | `FR-001` | `{caller, input, check}` | `{reference, expected result, tolerance}` | `{observed value, revision, evidence link}` | `pass / fail / unverified` |
+
+## Review, repair and acceptance
+
+- Record the review type, reviewer independence, revision, coverage and evidence gaps.
+- Link material findings to their root cause, correction and focused recheck. Reference unchanged coverage where valid.
+- Summarize the original scope, authorized changes, user-path result, remaining limits and acceptance decision. Leave pending review or user sign-off explicit.
 
 ## Risks and decisions
 

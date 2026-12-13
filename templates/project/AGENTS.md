@@ -71,7 +71,7 @@
 
 ## Workflow Routes
 
-- 高风险代码改动使用 `$spec-coding`。
+- 程序开发、反复故障修复、重构与软件验收按 `$spec-coding` 分级，从已有成果继续。小改动聚焦验证，重要里程碑独立审查，最终对照原始需求验收。
 - 文档版本和资料总索引治理使用 `$file-status-governance`。
 - 长期文献语料、Zotero、证据卡和引用闭环使用 `$research-corpus-pipeline`。
 - 进入比较、报告或决策的科研计算使用 `$scientific-experiment-governance`。
