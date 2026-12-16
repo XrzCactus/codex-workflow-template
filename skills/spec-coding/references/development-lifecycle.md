@@ -22,7 +22,7 @@ Identify the assumption most likely to invalidate the design. Use existing evide
 
 ### 05 · Break down the work
 
-Choose the smallest runnable path from a real entry point through the core behavior to observable output. Give each subsequent increment an expected result and check. Keep later milestones coarse. Reuse the current plan. In modular projects, coordinate shared contracts, affected consumers and integration ownership through the existing project structure. A delivery phase does not create a new module.
+Choose the smallest runnable path from a real entry point through the core behavior to observable output. Give each subsequent increment an expected result and check. Keep later milestones coarse. Reuse the current plan. Where SC-1/SC-2 work has real module or sequencing dependencies, record the blockers, write ownership boundaries and acceptance checks in that plan. Link to authoritative evidence so the plan can track acceptance without duplicating evidence. Parallelize only independent work. In modular projects, coordinate shared contracts, affected consumers and integration ownership through the existing project structure. Do not create a separate ticket ledger. A delivery phase does not create a new module.
 
 ## Implement and verify
 
